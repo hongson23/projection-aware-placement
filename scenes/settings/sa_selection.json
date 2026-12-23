@@ -1,0 +1,14 @@
+{
+ "D1": {
+  "sa": "--un_T1 0.000401 --un_p0 0.1 --un_buoc_t 0.2452 0.007197 --un_buoc_r 0.1915 0.005621 --un_ti_le_lon 0.4 --un_p_doi 0.792 --un_lam_moi 25",
+  "saL": false
+ },
+ "D5": {
+  "sa": "--un_T1 0.000401 --un_p0 0.1 --un_buoc_t 0.2452 0.007197 --un_buoc_r 0.1915 0.005621 --un_ti_le_lon 0.4 --un_p_doi 0.792 --un_lam_moi 25",
+  "saL": false
+ },
+ "real": {
+  "sa": "--un_T1 0.000401 --un_p0 0.1 --un_buoc_t 0.2452 0.007197 --un_buoc_r 0.1915 0.005621 --un_ti_le_lon 0.4 --un_p_doi 0.792 --un_lam_moi 25",
+  "saL": false
+ }
+}

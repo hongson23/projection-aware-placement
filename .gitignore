@@ -1,0 +1,27 @@
+# run outputs, caches and large binaries
+runs/
+cache/
+__pycache__/
+*.pyc
+*.npy
+*.blend
+*.obj
+*.ply
+*.stl
+*.glb
+*.tif
+*.tiff
+*.npz
+!scenes/templates/*.npz
+# builder variants are rebuilt from parpack/variants/ by parpack/build_variants.py
+/parpack/*.py
+!/parpack/parpack_animal.py
+!/parpack/parpack_n14.py
+!/parpack/parpack_plant.py
+!/parpack/place_animal_v122u5e.py
+!/parpack/local_grid.py
+!/parpack/local_grid_plant.py
+!/parpack/igl_worker.py
+!/parpack/cpu_runner.py
+!/parpack/build_variants.py
+.DS_Store

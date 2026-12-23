@@ -1,0 +1,90 @@
+--- parpack_n14.py
++++ parpack_allen15.py
+@@ -70,5 +70,4 @@
+ ap.add_argument("--sa_reloc_C", type=float, default=20.0, help="HP-R: refresh D̂ when the small-stage penalty evaluations since the last refresh ≥ C·n (each refresh counts n)")
+ ap.add_argument("--sa_reloc_weight", choices=["dhat", "phat"], default="dhat", help="A2: weight for choosing parts to relocate: dhat = (D̂ − h1)₊ (HP-R); phat = the part's current hard penalty")
+-ap.add_argument("--un_p_nhay", type=float, default=0.0, help="SA-J: probability that a small-part proposal is a long jump (new pose from mau_tu_the, like PLACE's reset); 0 = off")
+ ap.add_argument("--sa_large_frac", type=float, default=0.2, help="u_nhiet (SA): budget fraction per configuration for large parts")
+ ap.add_argument("--sa_refresh_every", type=int, default=50, help="u_nhiet (SA): number of rounds between redraws of the fixed sample set")
+@@ -77,4 +76,6 @@
+ ap.add_argument("--hybrid_steps", type=int, default=-1, help="HP: number of Adam refinement steps (J with U) from the SA pose per restart; −1 = off")
+ ap.add_argument("--conv_T", type=float, default=0.0, help="HP: budget T; > 0 ⇒ log P, Ĝ every 10 %% of T/K per restart (logging only)")
++ap.add_argument("--save_all_k", action="store_true", help="PF/u5g: write tu_the_cac_k.json (pose + P + Ĝ + dgp_sau for every restart; logging only)")
++ap.add_argument("--k_load", type=int, default=-1, help="PF/u5g: with --pose_from <tu_the_cac_k.json>: load restart k")
+ ap.add_argument("--so_lo", type=int, default=0, help="ngau_nhien (rejection sampling): overrides thu_loai_so_lo (rejection budget knob)")
+ ap.add_argument("--chieu", default="kkt", choices=["kkt", "cu"], help="kkt: PROJECT v12 (KKT stopping, re-project from ψ); cu: as in botri_chung 802cf6f0")
+@@ -108,4 +109,6 @@
+ if ARG.u5_a1 and ARG.u5_a_nua: ap.error("--u5_a1 and --u5_a_nua are mutually exclusive")
+ if ARG.u5 and ((ARG.method != "tu_dong" and not (ARG.method == "u_nhiet" and ARG.hybrid_steps >= 0)) or ARG.pose_from): ap.error("--u5 only with --method tu_dong, without --pose_from")
++if ARG.k_load >= 0 and not ARG.pose_from: ap.error("--k_load requires --pose_from")
++if ARG.save_all_k and ARG.pose_from: ap.error("--save_all_k cannot be used with --pose_from")
+ if ARG.method == "u_nhiet" and ARG.budget_sec <= 0 and not SA_BY_ROUNDS: ap.error("--method u_nhiet requires --budget_sec > 0 or --sa_rounds_large/--sa_rounds_small > 0")
+ 
+@@ -942,12 +945,4 @@
+     up = dE[dE > 0]
+     return float(up.mean()) / math.log(1 / p0) if up.numel() else ARG.sa_T1
+-def _jump(a, tn, Rn, t_cand, rbS, mt, nh, gen, slack):
+-    j = torch.rand(a.numel(), generator=gen, device=DEV, dtype=F64) < ARG.un_p_nhay; jk = torch.zeros_like(j)
+-    if not bool(j.any()): return tn, Rn, jk, 0, 0
+-    ij = j.nonzero().flatten(); tj, rj, _ = sample_pose(nh, a[ij].tolist(), g); Rj = rot6(rj); ra = rbS[a]
+-    xd = torch.cdist(tj, t_cand[a]) < (ra[ij][:, None] + ra[None, :] + S_FILT + DEL + slack + mt[a][None, :]); xd[torch.arange(ij.numel(), device=DEV), ij] = False
+-    xn = torch.cdist(tj, tj) < (ra[ij][:, None] + ra[ij][None, :] + S_FILT + DEL + slack); xn.fill_diagonal_(False)
+-    giu = ~(xd.any(1) | xn.any(1)); k_ = ij[giu]; tn = tn.clone(); Rn = Rn.clone(); tn[k_] = tj[giu]; Rn[k_] = Rj[giu]; jk[k_] = True
+-    return tn, Rn, jk, int(ij.numel()), int((~giu).sum())
+ 
+ RELOC_KEYS = ("reloc_slot", "reloc_khong_ung_vien", "reloc_ung_vien", "reloc_bo_xung_dot", "reloc_de_xuat", "reloc_nhan", "reloc_bo_thanh_vien", "reloc_bo_slot", "reloc_danh_gia_ung_vien")
+@@ -1127,7 +1122,4 @@
+             if vong and vong % ARG.sa_refresh_every == 0: Ls, Pb = mau(); Pc = diem(t_cand, Rc, Ls)
+             a = indep_set(3 * schedule(u, ARG.sa_step_t) * rbS); tn, Rn = propose_batch(a, u)
+-            if ARG.un_p_nhay > 0:
+-                tn, Rn, jk, n_cand_, n_drop_ = _jump(a, tn, Rn, t_cand, rbS, 3 * schedule(u, ARG.sa_step_t) * rbS, nh, gen, slack)
+-                s2["nhay_ung_vien"] = s2.get("nhay_ung_vien", 0) + n_cand_; s2["nhay_bo_xung_dot"] = s2.get("nhay_bo_xung_dot", 0) + n_drop_; s2["nhay_de_xuat"] = s2.get("nhay_de_xuat", 0) + int(jk.sum())
+             if ARG.sa_p_reloc > 0:
+                 if COUNTERS["danh_gia"] - RELOC_PRED["moc"] >= ARG.sa_reloc_C * n:
+@@ -1142,5 +1134,4 @@
+             ac = a[ok]; t_cand[ac] = tn[ok]; Rc[ac] = Rn[ok]; Pc[ac] = Pn[ok]
+             if ARG.sa_p_reloc > 0: s2["reloc_nhan"] += int((ok & jr).sum()); RELOC_PRED["Dh"][a[ok & jr]] = 0.0
+-            if ARG.un_p_nhay > 0: s2["nhay_nhan"] = s2.get("nhay_nhan", 0) + int((ok & jk).sum()); s2["p_nhay"] = ARG.un_p_nhay
+             s2["de_xuat"] += a.numel(); s2["nhan"] += int(ok.sum()); s2["co_tap"] += a.numel(); vong += 1
+             if ARG.conv_T > 0: _conv_check(lon, nh, COUNTERS["danh_gia"], "sa", t_cand, Rc)
+@@ -1228,4 +1219,16 @@
+     torch.cuda.synchronize()
+     HYBRID_LOG.append({"k": k, "P_sa": P_sa, "danh_gia_truoc_tinh": d0_, "danh_gia_tinh": COUNTERS["danh_gia"] - d0_, "giay_cham_sa": round(t1_ - t0_, 3), "giay_tinh": round(time.time() - t1_, 3), "P1": _P1_HYBRID})
++ALL_K = {}
++def _pose_current(lon, nh):
++    with torch.no_grad():
++        S_ = nh.sc(); R_ = nh.R(); t_ = nh.t.cpu().numpy().round(7); Rn_ = R_.cpu().numpy().round(9)
++        tt = {b.ten: {"khuon": b.khuon, "t": b.t.cpu().numpy().round(7).tolist(), "s": round(float(b.sc()), 7), "R": b.R().cpu().numpy().round(9).tolist()} for b in lon}
++        Sl = S_.tolist()
++        for i in range(nh.n): tt[nh.ten[i]] = {"khuon": TEN_K[int(nh.tid[i])], "t": t_[i].tolist(), "s": round(float(Sl[i]), 7), "R": Rn_[i].tolist()}
++    return tt
++def _info_from_all_k(T_, k):
++    assert "cac_k" in T_, "--k_load requires the file tu_the_cac_k.json"
++    c = T_["cac_k"][str(k)]
++    return {**{k_: T_[k_] for k_ in ("seed", "cach", "thu_vien", "khoi_tao", "so_luong")}, "tu_the": c["tu_the"], "bao_cao_bo_tri": {"cau_hinh_chon": k, "phat_cung_day_du": c["P"]}}
+ for k in range(0 if ARG.pose_from else ARG.K):
+     lon, nh, g = khoi_tao(k); HT = {b.loai: b for b in lon if b.loai in DON}
+@@ -1287,8 +1290,16 @@
+         if tot is None or _sel_key < U5["ky"]: tot = (L, lon, nh, k, pl, pn); U5["ky"] = _sel_key
+     elif tot is None or L < tot[0]: tot = (L, lon, nh, k, pl, pn)
++    if ARG.save_all_k:
++        _g5 = U5["ghi"][-1] if (ARG.u5 and U5.get("ghi")) else {}
++        ALL_K[k] = {"P": L, "G_du_bao": _g5.get("G_du_bao"), "n_tren_h": _g5.get("n_tren_h"), "dgp_sau": int(COUNTERS["danh_gia"]), "tu_the": _pose_current(lon, nh)}
++if ARG.save_all_k and not ARG.pose_from:
++    json.dump({"ban": "botri_chung_v122u5n14_lai_k", "seed": ARG.seed, "cach": ARG.method, "thu_vien": ARG.thu_vien, "khoi_tao": ARG.khoi_tao, "so_luong": {l: COUNT[l] for l in LARGE_TYPES + SMALL_TYPES},
++               "cau_hinh_chon": tot[3], "dgp_tong": int(COUNTERS["danh_gia"]), "cac_k": {str(k_): v_ for k_, v_ in ALL_K.items()}}, open(f"{OUT}/tu_the_cac_k.json", "w"), ensure_ascii=False)
+ E3_REPORT = {"tu_the_tu": ARG.pose_from, "eval_dung": ARG.eval_fixed, "eval_dung_tu_dau": ARG.eval_fixed_from_start, "G2": E3["G2"], "GB2": E3["GB2"]}
+ if ARG.pose_from:
+     import hashlib as _hl2
+-    _LOADED_INFO = json.load(open(ARG.pose_from)); k_n = int(_LOADED_INFO["bao_cao_bo_tri"]["cau_hinh_chon"])
++    _LOADED_INFO = json.load(open(ARG.pose_from))
++    if ARG.k_load >= 0: _LOADED_INFO = _info_from_all_k(_LOADED_INFO, ARG.k_load)
++    k_n = int(_LOADED_INFO["bao_cao_bo_tri"]["cau_hinh_chon"])
+     assert _LOADED_INFO["seed"] == ARG.seed and _LOADED_INFO["cach"] == ARG.method and _LOADED_INFO["thu_vien"] == ARG.thu_vien and _LOADED_INFO.get("khoi_tao", "luat") == ARG.khoi_tao, "command differs from the original run"
+     assert _LOADED_INFO["so_luong"] == {l: COUNT[l] for l in LARGE_TYPES + SMALL_TYPES}, "counts differ from the original run"
+@@ -1328,4 +1339,5 @@
+     if ARG.u5: bao["u5"] = {"lambda": ARG.u5_lambda, "kappa": ARG.u5_kappa, "chon": ARG.u5_select, "h1": h1, "cau_hinh": U5["ghi"], "giay_du_bao": round(U5["giay_du_bao"], 2), "giay_vanh": round(U5["giay_vanh"], 2), "ma": "botri_chung_v122u5f", "a1": ARG.u5_a1, "a_nua": ARG.u5_a_nua, "wv": ARG.u5_wv, "tam": ARG.u5_tam, "u5_er": ARG.u5_er, "kappa_mong": ARG.u5_kappa_mong, "kappa_er": KER}
+     bao["ban_hp"] = {"ma": "botri_chung_v122u5n14_lai.py", "nguon": "botri_chung_v122u5n14.py", "md5_nguon": "e3f4c2b6937cb649128ea13ec130fcdf"}
++    bao["ban_luu_k"] = {"ma": "bo_dung_chung/ma3/botri_chung_v122u5n14_lai_k.py", "nguon": "bo_dung_chung/ma3/botri_chung_v122u5n14_lai.py", "md5_nguon": "baa6fd824479e3a1722bc03cb398e51c", "luu_cac_k": ARG.save_all_k, "k_nap": ARG.k_load}
+     if ARG.hybrid_steps >= 0: bao["lai"] = {"lai_buoc": ARG.hybrid_steps, "ghi": HYBRID_LOG}
+     if ARG.conv_T > 0: bao["hoi_tu"] = {"T": ARG.conv_T, "ghi": CONV_LOG, "giay_ghi_tong": round(CONV_STATE["giay"], 3), "giay_dat_tru_ghi": round(PLACE_SEC - CONV_STATE["giay"], 3)}

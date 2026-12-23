@@ -1,0 +1,2219 @@
+# Glossary: Vietnamese names of the run version -> English names of this release. One table for every file.
+# kind = module | identifier | flag | file. Names not listed are the same in both versions; 'kept' rows list Vietnamese names
+# deliberately left as run (data keys, names reached by string, names of the verbatim cellPACK patch) with the reason.
+# Strings that are data at run time (choice values, sub-commands, server paths, output file names, labels, markers,
+# environment variables) are never renamed and are not listed.
+kind	old	new
+module	bang_a2x	table_parpack
+module	bang_ab22_tebao	table_ablation_cells
+module	bang_dogio	table_timing
+module	bang_dp	table_dp
+module	bang_e7l	table_rigid_box
+module	bang_e7l_ab22	table_rigid_box_ablation
+module	bang_hp2	table_nr2
+module	bang_hpr_dd	table_dr_full
+module	bang_kiem_1219	table_checker_parpack
+module	botri_chung_v122e3	builder_n1_v122e3
+module	botri_chung_v122u5e	place_animal_v122u5e
+module	botri_chung_v122u5f	place_animal_v122u5f
+module	botri_chung_v122u5g	place_animal_v122u5g
+module	botri_chung_v122u5g_dp	dp_animal
+module	botri_chung_v122u5g_e7	place_ribbed
+module	botri_chung_v122u5g_e7lai	nr_animal
+module	botri_chung_v122u5g_e7lai_hpr	dr_animal
+module	botri_chung_v122u5g_e7lai_hpr_a2	parpack_animal
+module	botri_chung_v122u5g_e7lai_hpr_a2_e2a2	parpack_animal_dhat_calib
+module	botri_chung_v122u5g_e7lai_log	builder_animal_log
+module	botri_chung_v122u5g_e7lai_log_vm	builder_ch
+module	botri_chung_v122u5g_e7lai_log_vm_cert_e7l	builder_rigid_box_cert
+module	botri_chung_v122u5g_e7lai_log_vm_e7l	builder_rigid_box
+module	botri_chung_v122u5g_e7lai_log_vm_hpr	dr_ch
+module	botri_chung_v122u5g_e7lai_log_vm_hpr_a2	parpack_ch
+module	botri_chung_v122u5g_e7lai_log_vm_hpr_a2_e7l	parpack_rigid_box
+module	botri_chung_v122u5g_e7lai_log_vm_hpr_e7l	dr_rigid_box
+module	botri_chung_v122u5g_e7sa	sa_ribbed
+module	botri_chung_v122u5n14	builder_n14
+module	botri_chung_v122u5n14_lai	nr_n14
+module	botri_chung_v122u5n14_lai_hpr	dr_n14
+module	botri_chung_v122u5n14_lai_hpr_a2	parpack_n14
+module	botri_chung_v122u5n14_lai_k	nr_allen15
+module	botri_chung_v122u5n14_lai_k_hpr	dr_allen15
+module	botri_chung_v122u5n14_lai_k_hpr_a2	parpack_allen15
+module	botri_chung_v122u5x	cx_animal
+module	botri_chung_v123u5c	builder_plant
+module	botri_chung_v123u5c_lai	nr_plant
+module	botri_chung_v123u5c_lai_hpr	dr_plant
+module	botri_chung_v123u5c_lai_hpr_a2	parpack_plant
+module	botri_chung_v123u5d	dhat_calib_plant
+module	botri_chung_v123u5d_e2a2b	dhat_calib_plant_parpack
+module	botri_cucbo_v121	local_grid
+module	botri_cucbo_v123u5b	local_grid_plant
+module	cau_noi_cp_e3	bridge_cellpack
+module	cau_noi_pk_e3	bridge_packmol
+module	cham_mot	score_one
+module	chay	ch_fit_n50
+module	chay_cp_gpu	run_cellpack_gpu
+module	chay_cpu	cpu_runner
+module	chay_cpu_thu	cpu_dry_run
+module	chay_v2	ch_fit_n50_v2
+module	chon_cap_e3	select_equiv_pairs
+module	chon_tune	select_tuning
+module	chuan_bi_dc_1219	prep_baseline_scoring
+module	chuan_bi_kiem_1219	prep_parpack_scoring
+module	chuan_bi_n14	prep_n14_container
+module	chuan_bi_n14_moi	prep_allen15_container
+module	chung_nhan_e7l	certify_rigid_box
+module	chung_u5tv	u5_plant_common
+module	dd_chung	dr_full_common
+module	do_e7	measure_parts
+module	do_khuon	measure_template
+module	do_vomay_them	measure_ch_extra
+module	doc_lap_bs	checker_records_supp
+module	dung_n14_moi	build_allen15_cells
+module	dung_sai_cong	gate_tolerance
+module	e7_chon	select_parts
+module	e7l	rigid_box_jobs
+module	e7l_ab22	rigid_box_jobs_ablation
+module	gan_e7l	assign_compartments_rigid_box
+module	hd_bs	hausdorff_supp
+module	hd_e3b	hausdorff_n1
+module	hieu_chinh_a2	analyze_dhat_calib_parpack
+module	hp	nr
+module	hpr	dr
+module	igl_tho	igl_worker
+module	ketqua_haipha	two_phase_results
+module	kha_thi_n14d5	n14_feasibility
+module	kiem2	check_v2
+module	kiem3	check_v3
+module	kiem_bs2	verify_run_v2
+module	kiem_cau_noi_e3	verify_bridge_cellpack
+module	kiem_chi_tiet_e7l	verify_part_set
+module	kiem_dp_cpu	dry_run_dp_cpu
+module	kiem_e7	verify_run_ribbed
+module	kiem_e7l_cpu	dry_run_rigid_box_cpu
+module	kiem_te_bao_da_dung	select_allen15_cells
+module	kiem_thucvat	check_plant
+module	lap_viec	make_fit_jobs
+module	luat_v12	rules_v12
+module	mat_do_n14_moi	allen15_organelle_counts
+module	n2_tv	measure_n2_plant
+module	phan_tich_ab22	analyze_ablation_rigid_box
+module	phan_tich_bs	analyze_batch1
+module	phan_tich_chi_tiet	diagnose_ribbed_parts
+module	phan_tich_chinh_dv	analyze_main_animal
+module	phan_tich_doc_lap_u5	checker_records_u5
+module	phan_tich_dot2	analyze_batch2
+module	phan_tich_e2a	analyze_dhat_calib
+module	phan_tich_n1	analyze_n1
+module	phan_tich_n14d5	analyze_n14_density
+module	phan_tich_rong	analyze_wide_run
+module	phan_tich_tdg	analyze_extended
+module	phan_tich_tv_u5	analyze_u5_plant
+module	pk2k_buoc	packmol_nloop2000_steps
+module	pk_dau_vao	write_packmol_input
+module	pk_doc	read_packmol_output
+module	rs_dieu_kien_m	check_prune_condition
+module	rs_e1	review_e1
+module	rs_e2a	review_dhat_calib
+module	rs_e2a_b	review_dhat_calib_b
+module	rs_ff	review_place_ff
+module	rs_s5	review_s5
+module	so_sanh	compare_cellpack_runs
+module	sua_mesh_dn	mesh_repair
+module	tang_toc	check_speedup
+module	tao_ban_mu	make_blind_copy
+module	tao_dac_ta_bs	make_spec_k10
+module	tao_dac_ta_e7	make_spec_ribbed
+module	tao_dac_ta_e7l	make_spec_rigid_box
+module	tao_dac_ta_k09	make_spec_k09
+module	tao_dac_ta_v12	make_specs_v12
+module	tao_dac_ta_vomay	make_spec_ch
+module	thuoc_bs	measures_batch1
+module	v4_gpu_tang_toc	gpu_speedup_v4
+module	ve_sinh_luoi	mesh_sanitation
+module	ve_te_bao_moi	plot_allen15_cells
+module	vm_chung	ch_common
+module	vua_ngan	compartment_fit
+module	vua_ngan_e7l	compartment_fit_rigid_box
+identifier	ARGV_BD	ARGV_BUILDER
+identifier	A_VI_MO	A_TINY
+identifier	A_tv	A_plant
+identifier	BAM	HASHES
+identifier	BANG_MO	UNBLIND_TABLE
+identifier	BAN_MA	CODE_VERSION
+identifier	BC	REPORT
+identifier	BDS	DISAGREEMENTS
+identifier	BG	RECORDS
+identifier	BH	TBL_NR2
+identifier	BO_QUA	SKIP_KEYS
+identifier	BP	PARTS
+identifier	BP_	PART_
+identifier	BUOC_CHIA	STEP_DIV
+identifier	BUOC_UN	SA_BY_ROUNDS
+identifier	BX	TBL_A2X
+identifier	B_khoi	B_block
+identifier	B_tv	B_plant
+identifier	BoLuat	RuleSet
+identifier	BoPhan	Part
+identifier	BoPhanCoDinh	FixedPart
+identifier	Bp	PartStub
+identifier	CACH_KB	VACUOLE_METHOD
+identifier	CAC_K	ALL_K
+identifier	CAM	FORBID
+identifier	CAMR	FORBID_RULES
+identifier	CAN_DUOI	LOWER_BOUND
+identifier	CAP_A	PAIRS_A
+identifier	CAP_B	PAIRS_B
+identifier	CAU_NOI_GOC	BRIDGE_ORIG
+identifier	CC	MAIN_SCORE_DIR
+identifier	CD_G	FIXED_G
+identifier	CD_NUT	FIXED_NODES
+identifier	CD_TEN	FIXED_NAMES
+identifier	CELL_QD	CELL_DECIDED
+identifier	CH	OCC
+identifier	CHAM_RA	SCORE_OUT_DIR
+identifier	CHAM_T	TOUCHED
+identifier	CHE	MODE
+identifier	CHEO	DIAG_RANGE
+identifier	CHI_VP	VIOL_NODES
+identifier	CHO_DUYET	PENDING_REVIEW
+identifier	CHO_DUYET_TV	PENDING_REVIEW_PLANT
+identifier	CHO_SAN	GIVEN_TYPES
+identifier	CH_	PARENT_OF
+identifier	CONG_DB	GATE_PRED
+identifier	CO_DINH	FIXED_TYPES
+identifier	CU	OLD_CELLS
+identifier	CX_MA	CX_MAX_SAMPLES
+identifier	CX_MA_LON	CX_MAX_SAMPLES_LARGE
+identifier	CX_bat_dau_cau_hinh	CX_start_config
+identifier	CX_boc	CX_wrap
+identifier	CX_chon_gc	CX_select_gc
+identifier	CX_huy_neo	CX_drop_anchor
+identifier	DAI	SIZE_RANGE
+identifier	DAI_CO	SIZE_RANGE_BY_TMPL
+identifier	DAI_K	SIZE_RANGE_K
+identifier	DAI_LOAI	SIZE_RANGE_BY_TYPE
+identifier	DAI_T	size_from_z
+identifier	DAI_TRUC	AXIS_LEN
+identifier	DANG	RUNNING
+identifier	DAYNG	PUSHBACK
+identifier	DAY_MANG	MEMBRANE_THICKNESS
+identifier	DAY_VACH	WALL_THICKNESS
+identifier	DB	PRED
+identifier	DCA	SIZE_RANGE_AI
+identifier	DEM	COUNTERS
+identifier	DEM_SO	COUNT_KEYS
+identifier	DK	MEAS_TMPL
+identifier	DK_NHAN	NUCLEUS_DIAM
+identifier	DK_NHAN_CON	NUCLEOLUS_DIAM
+identifier	DK_PE_VE	PEROX_DIAM_DRAW
+identifier	DLN	INDEP_NEW
+identifier	DL_RAW	INDEP_RAW
+identifier	DL_RAW_NEW	INDEP_RAW_NEW
+identifier	DL_SB	INDEP_SB
+identifier	DL_SB_NEW	INDEP_SB_NEW
+identifier	DN	NUC_DIAM
+identifier	DO	MEASURE
+identifier	DOI_CHUNG	BASELINES
+identifier	DOI_MA	CODE_SWAP
+identifier	DONGVAT	ANIMAL
+identifier	DONG_BANG	FROZEN
+identifier	DO_THI	GRAPH
+identifier	DPH	LOCAL_H
+identifier	DPH_	LOCAL_H_
+identifier	DR	RELOC_PRED
+identifier	DS_SANG_LOC	SCREEN_LIST
+identifier	DS_SANG_LOC_THU_MUC	SCREEN_DIRS
+identifier	DT	SPEC
+identifier	DT0	SPEC0
+identifier	DTL	REJ_PARTNERS
+identifier	DTN	PARTNERS
+identifier	DUOI	EXTS
+identifier	D_VO	D_SHELL
+identifier	E3_BC	E3_REPORT
+identifier	ER_VE	ER_DRAW
+identifier	E_HAN	E_WELD
+identifier	E_cung	E_hard
+identifier	E_dau1	E_first1
+identifier	E_lon	E_large
+identifier	E_mot	E_single
+identifier	FLD_NUT	FLD_NODES
+identifier	GAN	ASSIGN
+identifier	GAN_MANG_NHAN	NEAR_MEMBRANE_NUCLEUS
+identifier	GAN_PE_LL	NEAR_PEROX_CHLORO
+identifier	GIAY_CHAM	SCORE_SEC
+identifier	GIAY_DAT	PLACE_SEC
+identifier	GIAY_L	L_SEC
+identifier	GOC	ROOT
+identifier	GOC_QUET	SCAN_ROOT
+identifier	GOC_SV	SERVER_ROOT
+identifier	GOC_TEN	NAME_ROOTS
+identifier	G_dem_goc	G_count_orig
+identifier	G_ngoai	G_outside
+identifier	Gc_goc	Gc_orig
+identifier	HANG	ROW_IDS
+identifier	HAT	SEED_BASE
+identifier	HD_TS	HD_BEFORE_AFTER
+identifier	HD_VUNG	HD_REGION
+identifier	HINH_GT	ANALYTIC_SHAPES
+identifier	HOI_TU	CONV_LOG
+identifier	HPR_CO	DR_FLAGS
+identifier	HS_	COEF_
+identifier	HS_M	COEF_M
+identifier	HTD	CONV_DATA
+identifier	HT_CD	FIXED_BY_TYPE
+identifier	HT_ST	CONV_STATE
+identifier	H_DAY	H_THICK
+identifier	H_VAT	H_BY_ORGANISM
+identifier	IGLP	IGL_AUX
+identifier	IGL_BC	IGL_REPORT
+identifier	KAD	NOT_APPLICABLE
+identifier	KC	TMPL_PICK
+identifier	KCAP_C	PAIR_GAP_C
+identifier	KCAP_NN	PAIR_GAP_SS
+identifier	KCL	SAME_TYPE_GAP
+identifier	KCL_C	SAME_TYPE_GAP_C
+identifier	KCL_TV	SAME_TYPE_GAP_PLANT
+identifier	KCLt	SAME_TYPE_GAP_T
+identifier	KCTS	NO_PARAM
+identifier	KD	TMPL_SPECS
+identifier	KD4	AVAIL_D4
+identifier	KDIR	CHECKER_DIR
+identifier	KHE	GAPS
+identifier	KHE_CC	GAP_PART_PART
+identifier	KHE_CUNG_LOAI_DV	SAME_TYPE_GAP_ANIMAL
+identifier	KHE_ER_NHAN	GAP_ER_NUCLEUS
+identifier	KHE_GOLGI	GAP_GOLGI
+identifier	KHE_LL_MANG	GAP_CHLORO_MEMBRANE
+identifier	KHE_MANG_VACH	GAP_MEMBRANE_WALL
+identifier	KHE_MT_LAP	GAP_INNER_MEM_CHLORO
+identifier	KHE_NHAN_MANG	GAP_NUCLEUS_MEMBRANE
+identifier	KHE_ROI	GAP_DISJOINT
+identifier	KHE_TRONG_LL	GAP_INSIDE_CHLORO
+identifier	KHI	CAV_HI
+identifier	KHL	TMPLS_BY_TYPE
+identifier	KHO	REPO_MODE
+identifier	KHOANG	RANGE
+identifier	KHOI	BLOCK
+identifier	KH_	TMPL_
+identifier	KHc	ROW_CHUNK_c
+identifier	KIEM_CHIEU	CHECK_PROJECT
+identifier	KIEM_TRUOC	PRECHECK
+identifier	KKD	UNCHECKABLE
+identifier	KLO	CAV_LO
+identifier	KQ1	RESULTS1
+identifier	KQ3	RESULTS3
+identifier	KQF	RESULTS_F
+identifier	KQS	RESULTS_S
+identifier	KQ_BS	RESULTS_SUPP
+identifier	KQ_CHINH	RESULTS_MAIN
+identifier	KQ_CU	RESULTS_OLD
+identifier	KQ_DB	RESULTS_PRED
+identifier	KQ_cu	RESULTS_old
+identifier	KR	GAP_DISJOINT
+identifier	KTS	PARAM_CHECKS
+identifier	KTT	FF
+identifier	KTT_OK	FF_OK
+identifier	KT_LL_VE	CHLORO_SIZE_MODEL
+identifier	KT_TT_VE	MITO_SIZE_MODEL
+identifier	KT_VACH	WALL_SIZE
+identifier	KV3	CHECKER_V3
+identifier	KY	KEYS
+identifier	LAI	HYBRID_LOG
+identifier	LAI_TT	HYBRID_POSES
+identifier	LANG	NEIGHBORS
+identifier	LAPK	CHECK_EVERY
+identifier	LAPK_KKT	KKT_CHECK_EVERY
+identifier	LDD	LARGE_MOVABLE
+identifier	LE	PAD
+identifier	LECH_LL	CHLORO_ORIENT_DEV
+identifier	LE_	TUBE_PAD
+identifier	LH	PAIR_FILT_H
+identifier	LH_	PAIR_FILT_H_
+identifier	LIEN_KHOI_MIEN	CONNECTED_EXEMPT
+identifier	LIEN_KHOI_MIEN_TV	CONNECTED_EXEMPT_PLANT
+identifier	LKM	CONN_EXEMPT
+identifier	LL	CHLORO
+identifier	LOAI	PART_TYPES
+identifier	LOAI_CHA	PARENT_TYPE
+identifier	LOAI_LOP10	TYPES_GRADE10
+identifier	LON	LARGE_TYPES
+identifier	LOP10_LOAI	GRADE10_TYPES
+identifier	LOP_CTB	CYTOPLASM_LAYER
+identifier	LOP_VO	SHELL_LAYERS
+identifier	LO_	TYPE_BY_NAME_
+identifier	LO_NHAN_VE	NUCLEAR_PORE_MODEL
+identifier	LU	RULEBOOK
+identifier	LUAT	RULES
+identifier	LUAT_CUNG_KP	HARD_RULES_KP
+identifier	LUAT_MAT_MD	RULE_LOST_DEF
+identifier	LUAT_MAT_MEM	RULE_LOST_SOFT
+identifier	LUOI	GRID
+identifier	LUOI_VO	MESH_SHELL
+identifier	L_NC	L_NUCLEOLUS
+identifier	MANG_NHAN_VE	NUCLEAR_ENVELOPE_MODEL
+identifier	MAO_VE	CRISTAE_MODEL
+identifier	MAX_MAT	MAX_FACES
+identifier	MAX_VONG	MAX_ROUNDS
+identifier	MAY	MACHINE_DIR
+identifier	MA_A2	CODE_A2
+identifier	MA_CERT	CODE_CERT
+identifier	MA_GOC	CODE_ORIG
+identifier	MA_MD5	CODE_MD5
+identifier	MA_R	CODE_R
+identifier	MAc	CODE_CELL
+identifier	MCAP	PAIR_EXEMPT
+identifier	MCUNG	SAME_EXEMPT_PROJ
+identifier	MD5_BD	MD5_BUILDER
+identifier	MD5_CAU_NOI	MD5_BRIDGE
+identifier	MD5_DONG_BANG	MD5_FROZEN
+identifier	MD5_MA	MD5_CODE
+identifier	MEM	SOFT_IDS
+identifier	MEMT	SOFT_IDS_T
+identifier	MIEN	EXEMPT
+identifier	MIEN_GAN	ASSIGNED_REGION
+identifier	MIEN_K1	EXEMPT_K1
+identifier	MIEN_NHO	SMALL_EXEMPT
+identifier	MN	M_SMALL
+identifier	MO	UNBLINDED
+identifier	MOC_A	ANCHOR_A
+identifier	MOC_C	ANCHOR_C
+identifier	MOC_L0	ANCHOR_L0
+identifier	MOC_L1	ANCHOR_L1
+identifier	MOI	NEW
+identifier	MOI_GPU	PER_GPU
+identifier	MO_TA_THEM	EXTRA_DESC
+identifier	MP	PARTIAL
+identifier	MU	BLIND
+identifier	MUC	LEVELS
+identifier	M_NUT	M_NODE
+identifier	M_du_bao	M_pred
+identifier	MoiTruong	Env
+identifier	NC	HALF_EXTENTS
+identifier	NG	PENALTY_THR
+identifier	NGAN	COMPARTMENTS
+identifier	NGO	PROJ_TYPES
+identifier	NGOAI_HOP	OUTSIDE_BOX
+identifier	NGUON	SOURCES
+identifier	NGUONG_DV	THR_ANIMAL
+identifier	NG_CL	SOURCE_SAME_TYPE
+identifier	NG_MC0	THR_MC0
+identifier	NH	ARMS
+identifier	NHAN	LABEL
+identifier	NHIEU_KHOI	MULTI_COMPONENT
+identifier	NHO	SMALL_TYPES
+identifier	NHOM	GROUPS
+identifier	NM	N_SURF
+identifier	NS_	BUDGET_
+identifier	NTRL	N_INTERIOR_BATCH
+identifier	N_CHON	N_CHOSEN
+identifier	Nh	SmallGroupLite
+identifier	OUT_MOI	OUT_NEW
+identifier	O_CHUOI	O_CHAIN
+identifier	O_TAT	O_ALL
+identifier	PHIEN_BAN	VERSION
+identifier	PHU	DEPENDENT_TYPES
+identifier	PHU_T	DEPENDENT_COLS
+identifier	PHU_THUOC_T2	DEPS_T2
+identifier	PM	REGION_SPLIT
+identifier	PPB	METHODS_B
+identifier	PSI_VO_NUT	PSI_SHELL_NODES
+identifier	PT	AMA
+identifier	PTD	AEXT
+identifier	P_khop	P_match
+identifier	QH	REL
+identifier	QT	QUALITY_TIME
+identifier	QUANH	REGION_BY_HOST
+identifier	RA	OUT_DIR
+identifier	RAN	SOLID_TYPES
+identifier	RBO	FILLET_R
+identifier	RCH	PROJ_DISJOINT
+identifier	RCH_	PROJ_DISJOINT_
+identifier	RELOC_KHOA	RELOC_KEYS
+identifier	RIENG	SEPARATE
+identifier	RL	DISJOINT_LARGE_TYPES
+identifier	ROI_LON	DISJOINT_LARGE
+identifier	RTAM	ROW_CENTER
+identifier	RTAMc	ROW_CENTER_c
+identifier	RTAMl	ROW_CENTER_l
+identifier	RTR	R_INNER
+identifier	RUT_MD5	DRAW_MD5
+identifier	R_DONG_MAX	R_CLOSE_MAX
+identifier	R_VO	R_SHELL
+identifier	R_mat	R_lost
+identifier	R_nc	R_nucleolus
+identifier	SAN	FLOOR
+identifier	SAN_P_NAP	FLOOR_P_LOAD
+identifier	SAU	DEEPEST
+identifier	SA_MOC	SA_ANCHOR
+identifier	SDF_KHOA	SDF_KEY
+identifier	SDF_TEP	SDF_FILE
+identifier	SO	COUNT
+identifier	SO_CU	COUNTS_OLD
+identifier	SO_GOLGI	N_GOLGI
+identifier	SO_GRANUM	N_GRANUM
+identifier	SO_LL	N_CHLOROPLAST
+identifier	SO_LYSOSOME	N_LYSOSOME
+identifier	SO_MS	CMP_MEASURES
+identifier	SO_NHAN_CON	N_NUCLEOLUS
+identifier	SO_PE	N_PEROXISOME
+identifier	SO_TAM_NOI_MAX	N_LINK_SHEETS_MAX
+identifier	SO_THYL_VE	N_THYL_MODEL
+identifier	SO_TI_THE	N_MITO
+identifier	SO_TT	N_MITO
+identifier	SOa	NUM_a
+identifier	SOt	NUM_t
+identifier	S_LOC	S_FILT
+identifier	S_NHO	S_SMALL
+identifier	S_RL	S_DISJOINT_LARGE
+identifier	S_ROI	S_DISJOINT
+identifier	TDG	EVAL_TIER
+identifier	TEN	NAMES
+identifier	TEN_LOAI	TYPE_NAMES
+identifier	TEP	FILES
+identifier	TGIO	TIMES
+identifier	THAM_SO	PARAMS
+identifier	THAM_SO_CHUOI	STRING_PARAMS
+identifier	THAT	REAL_CELLS
+identifier	THAY	REPLACED
+identifier	THUOC_CAP	PAIR_MEASURES
+identifier	THU_MUC	FOLDER
+identifier	TI	MITO
+identifier	TI_THE_LOP6	MITO_LAYER6
+identifier	TK	FIELD_CHUNK
+identifier	TKC	PROJ_STATS
+identifier	TKc	FIELD_CHUNK_c
+identifier	TL_K	REJ_K
+identifier	TL_KCAL	REJ_KCAL
+identifier	TL_LO_CAL	REJ_LO_CAL
+identifier	TOL_P_NAP	TOL_P_LOAD
+identifier	TONG	TOTAL
+identifier	TOT_KEY	BEST_KEY
+identifier	TO_TIEN_DV	ANCESTORS_ANIMAL
+identifier	TREN	ON_SURFACE
+identifier	TRUOC	BEFORE
+identifier	TRUONG	FIELDS
+identifier	TRUONG_DUOC_DOC	FIELDS_READ
+identifier	TRUY	TRACE
+identifier	TS	PARAMS
+identifier	TT	POSES
+identifier	TT_	ORDER_
+identifier	TT_LOP6	MITO_LAYER6
+identifier	TU	POSED
+identifier	TU_CAT_TOL	SELF_INTERSECT_TOL
+identifier	TVENV	PLANT_ENV
+identifier	TVMOT	PLANT_ONE
+identifier	TVSRC	PLANT_SRC
+identifier	TX	CONTACT_MAX
+identifier	T_DOI_LOI	T_CORE_SWITCH
+identifier	T_MANG	T_MEMBRANE
+identifier	T_NHANCON	T_NUCLEOLUS
+identifier	T_NHAN_MANG	T_NUCLEUS_MEMBRANE
+identifier	T_VO	T_SHELL
+identifier	TeBao	Cell
+identifier	TeBaoTV	PlantCell
+identifier	U5G_BC	U5G_REPORT
+identifier	U5KTT	U5FF
+identifier	V1T	V1_MITO
+identifier	VB	ENVS
+identifier	VB0	ENVS0
+identifier	VBL	ENV_PAD
+identifier	VBm	ENVS_M
+identifier	VMD	CH_DIR
+identifier	VM_BC	HOUSING_REPORT
+identifier	VO	SHELL
+identifier	VONG	ROUNDS
+identifier	VO_TEN	SHELL_NAME
+identifier	VP	VIOL
+identifier	VPT	DEP_REGIONS
+identifier	VUNG	REGIONS
+identifier	VUNG0	REGIONS0
+identifier	VUNG_ER	REGION_ER
+identifier	VUNG_TAM	SHEET_JOIN_REGION
+identifier	V_HOP	V_BOX
+identifier	V_KHOANG_MIN	V_CAVITY_MIN
+identifier	V_TRONG	V_INTERIOR
+identifier	V_do_ed	V_measure_ed
+identifier	V_hop	V_box
+identifier	V_hop2	V_box2
+identifier	V_tv	V_plant
+identifier	Viec	Job
+identifier	Vm_goc	Vm_orig
+identifier	Vm_tu	Vm_posed
+identifier	Vnh	V_nucleus
+identifier	Vo	Shell
+identifier	Vsau	V_after
+identifier	Vt_tu	Vt_posed
+identifier	Vtb	V_cell
+identifier	Vtr	V_interior
+identifier	W_CD	W_FIXED
+identifier	XAU	WORST
+identifier	_DEM	_COUNTERS
+identifier	_DangChay	_Running
+identifier	_Dem	_Cache
+identifier	_GT	_ASSIGN_TBL
+identifier	_IglPhu	_IglAux
+identifier	_KHI	_CAV_HI
+identifier	_KHI_T	_CAV_HI_T
+identifier	_KLO	_CAV_LO
+identifier	_KLO_T	_CAV_LO_T
+identifier	_LV	_RULES
+identifier	_L_mang	_L_membrane
+identifier	_NG	_SUBCOMPARTMENTS
+identifier	_NGU_CANH	_CONTEXT
+identifier	_P1_LAI	_P1_HYBRID
+identifier	_PL	_PEN_LARGE
+identifier	_PN	_PEN_SMALL
+identifier	_R_lon	_R_large
+identifier	_SO	_NUM_RE
+identifier	_TEN_M	_CMPT_NAMES
+identifier	_TG0	_TIMING0
+identifier	_THONG_KE	_STATS
+identifier	_TS	_PARAMS_RAW
+identifier	_TT	_LOADED_INFO
+identifier	_TT0	_LOADED_INFO0
+identifier	_ai_luoi	_ai_mesh
+identifier	_bam_luoi	_hash_mesh
+identifier	_bm	_mem_margin
+identifier	_boc_du_phong	_wrap_fallback
+identifier	_boc_ket_qua	_wrap_results
+identifier	_boc_kiem	_wrap_check
+identifier	_boc_the_tich	_wrap_volume
+identifier	_bp	_part_by_name
+identifier	_bu5	_u5b_info
+identifier	_cap_ung_vien_gpu	_candidate_pairs_gpu
+identifier	_cas	_cases
+identifier	_cd	_large_desc
+identifier	_cha	_parent
+identifier	_chay_khuc	_run_chunk
+identifier	_chieu	_project
+identifier	_chua_khoi	_not_started
+identifier	_chuoi	_rule_snippet
+identifier	_cn	_forbid_small
+identifier	_co_dinh_dat	_fixed_place
+identifier	_cu	_old
+identifier	_cx_doi	_cx_shift
+identifier	_cx_neo_lon	_cx_anchor_large
+identifier	_cx_neo_nho	_cx_anchor_small
+identifier	_cx_phap	_cx_normal
+identifier	_cx_phat_neo	_cx_anchor_penalty
+identifier	_cx_su_kien	_cx_event
+identifier	_cx_su_kien_	_cx_event_
+identifier	_dau_van_tay	_fingerprint
+identifier	_dg	_penalty_evals
+identifier	_dhat_nho	_dhat_small
+identifier	_dl	_max_slope
+identifier	_do	_measure
+identifier	_doan_doan_t	_seg_seg_t
+identifier	_doc_luat	_read_rules
+identifier	_doi_cho	_relocate
+identifier	_dp_chan_doan	_dp_diagnose
+identifier	_dp_kiem	_dp_check
+identifier	_er_ngoai	_er_outside
+identifier	_eval_at_goc	_eval_at_orig
+identifier	_eval_luoi	_eval_grid
+identifier	_ghi	_write
+identifier	_ghi_nho	_memo
+identifier	_ghi_vm	_write_housing
+identifier	_gt	_gpu_speedup
+identifier	_gv	_rng_region
+identifier	_gv0	_rng_region0
+identifier	_hang	_rank
+identifier	_hd_vung_truoc	_hd_region_before
+identifier	_hs_lai	_hybrid_coef
+identifier	_ht	_conv
+identifier	_ht_bd	_conv_start
+identifier	_ht_ghi	_conv_log
+identifier	_ht_kiem	_conv_check
+identifier	_hv	_seed_shell
+identifier	_kc	_dist
+identifier	_kc_cat	_dist_clip
+identifier	_kg	_keep_ids
+identifier	_kh	_chunk
+identifier	_kh_	_lock_fd
+identifier	_khoa_bp	_part_key
+identifier	_kich_thuoc	_calc_size
+identifier	_kiem_long_nhau	_check_nested
+identifier	_kiem_sdf_truoc	_check_sdf_first
+identifier	_km	_no_soft
+identifier	_kn	_small_gaps
+identifier	_ky	_sel_key
+identifier	_lam_kc_mat_mat	_make_dist_surf_surf
+identifier	_lam_nong	_warmup
+identifier	_lam_nong_nhanh	_warmup_fast
+identifier	_lat	_flip
+identifier	_luoi_g	_grid_g
+identifier	_luoi_init_nhanh	_mesh_init_fast
+identifier	_mau_lon_M	_sample_large_M
+identifier	_mg	_orig_regions
+identifier	_ml	_soft_large
+identifier	_mn	_soft_small
+identifier	_ng	_pen_small_orig
+identifier	_ng_reloc	_thr_reloc
+identifier	_nhay	_jump
+identifier	_non	_cone
+identifier	_nut	_nodes
+identifier	_okm	_ok_region
+identifier	_pg	_pen_large_orig
+identifier	_phan_mien	_region_split
+identifier	_phang	_flatten
+identifier	_phat_lon_goc	_penalty_large_orig
+identifier	_phat_lon_infl	_penalty_large_infl
+identifier	_phat_nho_goc	_penalty_small_orig
+identifier	_phat_nho_infl	_penalty_small_infl
+identifier	_phi_luoi	_phi_grid
+identifier	_pl	_pen_large
+identifier	_pn	_pen_small
+identifier	_pt	_pen_all
+identifier	_quan_nhanh	_winding_fast
+identifier	_sau	_depth
+identifier	_sd_hop_e7	_sd_box_e7
+identifier	_sd_tru_e7	_sd_cyl_e7
+identifier	_sdf_elip	_sdf_ellipsoid
+identifier	_t_db	_t_pred
+identifier	_t_hv	_t_hd_region
+identifier	_tang_toc	_speedup
+identifier	_tg0	_t_prev
+identifier	_thay	_set_value
+identifier	_thay_quy_uoc	_replace_convention
+identifier	_thu	_folder
+identifier	_tinh_lai	_hybrid_refine
+identifier	_tm	_tmp
+identifier	_tn	_small_hosts
+identifier	_trong_luoi	_in_grid
+identifier	_tt	_pose_centers
+identifier	_tt_tu_cac_k	_info_from_all_k
+identifier	_tu_the_hien	_pose_current
+identifier	_van_tay_luoi	_grid_fingerprint
+identifier	_xay_xa	_build_far
+identifier	_xoay	_rotate
+identifier	a_db	a_pred
+identifier	a_nc	a_nucleolus
+identifier	ai_do	ai_measured
+identifier	an	safe
+identifier	anh	snapshot
+identifier	b_sao	b_star
+identifier	bam2id	hash2id
+identifier	ban_do	mapping
+identifier	ban_ghi	record
+identifier	bangA	tableA
+identifier	bao_quan	organelles
+identifier	bc	rpt
+identifier	bi_chan	is_blocked
+identifier	bien0	boundary0
+identifier	bien1	boundary1
+identifier	bien_mang	membrane_margin
+identifier	bo_cap_trung_nguoc	drop_dup_reversed_pairs
+identifier	bo_dung	builder
+identifier	bo_qua_ids	skip_ids
+identifier	bo_ti	fillet_ratio
+identifier	bo_tl	skip_rs
+identifier	bon	quads
+identifier	bq	orgs
+identifier	buoc2	step2
+identifier	buoc_diem	point_step
+identifier	buoc_mo	unblind_step
+identifier	buoc_mu	blind_step
+identifier	buoc_tat	brief
+identifier	buoc_thong_ke	step_stats
+identifier	c_tb	c_cell
+identifier	ca_mat	cases_missing
+identifier	cac	others
+identifier	cach	method
+identifier	cache_canh	scene_cache
+identifier	cai	install
+identifier	cai_tv	install_plant
+identifier	cam_g	forbid_g
+identifier	cam_min	forbid_min
+identifier	camr	forbid_r
+identifier	camy	forbid_y
+identifier	can_r2	needs_r2
+identifier	cap1	pair1
+identifier	cap_	pairs_
+identifier	cap_lan_can	neighbor_pairs
+identifier	cap_lon	pair_large
+identifier	cap_ung_vien	candidate_pairs
+identifier	cay	tree
+identifier	cay_cau	sphere_tree
+identifier	cd	diag
+identifier	cd_	fixed_
+identifier	ch_	chosen_
+identifier	cha_ds	parent_list
+identifier	cha_suy	parent_inferred
+identifier	chac_roi	surely_disjoint
+identifier	cham_bp	scored_parts
+identifier	cham_dir	score_dir
+identifier	chay_ham	run_fn
+identifier	chay_viec	run_jobs
+identifier	cheo_khung	frame_diag
+identifier	cheo_mm	diag_mm
+identifier	chi	sub_idx
+identifier	chi_P	only_P
+identifier	chi_atlas	atlas_only
+identifier	chi_dat	place_only
+identifier	chi_du_bao	predict_only
+identifier	chi_giu	keep_only
+identifier	chi_luoi	grid_only
+identifier	chieu_diem	project_points
+identifier	chieu_diem_cb	project_points_base
+identifier	chieu_mat	project_surface
+identifier	cho_bd	waiting
+identifier	chon_	chosen_
+identifier	chon_s	chosen_s
+identifier	chu	owner
+identifier	chu_fn	owner_fn
+identifier	chu_lon	owner_large
+identifier	chu_nho	owner_small
+identifier	chua_phu	covers
+identifier	chuan_bi_cham	prepare_scoring
+identifier	chuan_bi_hang	prepare_rows
+identifier	ci_tv	ci_median
+identifier	cl	same_type
+identifier	cl_	same_type_
+identifier	cl_cung	same_type_pairs
+identifier	co8	has_k8
+identifier	co_	core_
+identifier	co_all	size_all
+identifier	co_d	size_d
+identifier	co_do	has_measure
+identifier	co_khoang	has_cavity
+identifier	co_kiem	with_check
+identifier	co_nho	with_small
+identifier	co_phan_khong_kiem	has_unchecked_part
+identifier	co_s	size_s
+identifier	con_cpu	left_cpu
+identifier	con_lai	remaining
+identifier	con_loai	children_of_type
+identifier	con_max	viol_left_max
+identifier	con_theo_loai	remaining_by_kind
+identifier	con_vp	n_viol_left
+identifier	cong_	bend_
+identifier	cong_nap_pose	gate_load_pose
+identifier	cong_qua	gate_pass
+identifier	cp_	cov_
+identifier	cts	parts_info
+identifier	cu_	old_
+identifier	cu_meas	old_meas
+identifier	cua_ta	ours
+identifier	cung	same
+identifier	cung_chieu	same_orientation
+identifier	cung_k	same_k
+identifier	cuoi_khoi	block_end
+identifier	cx_chieu	cx_project
+identifier	cx_chon	cx_select
+identifier	cx_do_gio	cx_timing
+identifier	cx_lap	cx_iters
+identifier	cx_lon	cx_large
+identifier	cx_neo	cx_anchor
+identifier	d_te_bao	cell_dir
+identifier	da_bat_dau	has_started
+identifier	dac	solid_man
+identifier	dac_cach	solid_method
+identifier	dac_loi	solid_error
+identifier	dac_luoi	solid_mesh
+identifier	dac_mat	solid_surf
+identifier	dang_chay	running
+identifier	danh_gia_dv	eval_animal
+identifier	danh_gia_tv	eval_plant
+identifier	dat2	passed2
+identifier	dat_co_dinh	place_fixed
+identifier	dat_het	all_pass
+identifier	dat_hop	fits_box
+identifier	dat_lai_psi	reset_psi
+identifier	dat_mot	place_one
+identifier	dat_sx	passed_sorted
+identifier	dat_theo_tu_the	place_by_pose
+identifier	dau_dd	has_marker_dd
+identifier	dau_r	has_marker_r
+identifier	day_q	thick_q
+identifier	dd	into
+identifier	de_xuat_lo	propose_batch
+identifier	ded	spec_src
+identifier	delta_cay	delta_tree
+identifier	dem_canh	count_edges
+identifier	dem_lop	count_classes
+identifier	dem_tach	fail_split_counts
+identifier	dg	penalty_evals
+identifier	dia	free_disk
+identifier	dia_trong	free_disk_gb
+identifier	dich_bo_phan	shift_parts
+identifier	diem_hop	box_points
+identifier	diem_idx	point_idx
+identifier	diem_tren_vo	points_on_shell
+identifier	dien_tich_cay	tree_area
+identifier	dinh	vertices_of
+identifier	dinh_ngoai	outer_vertices
+identifier	dk	cond
+identifier	dl_cu	data_old
+identifier	dl_moi	data_new
+identifier	dnc	nucleolus_len
+identifier	do_cell	meas_cell
+identifier	do_dac	solidity
+identifier	do_day	thickness
+identifier	do_e7_viec	measure_e7_job
+identifier	do_ed	measure_ed
+identifier	do_lom	measure_concavity
+identifier	do_mot	measure_one
+identifier	do_sau_giao	intersection_depth
+identifier	do_sau_xuyen	penetration_depth
+identifier	do_te_bao	measure_cell
+identifier	do_vo	in_shell_band
+identifier	doc_k	read_k
+identifier	doc_k_goc	read_k_orig
+identifier	doc_kiem	read_check
+identifier	doc_log	read_log
+identifier	doc_tho	read_raw
+identifier	doi_dem	pair_count
+identifier	doi_pb	replace_pb
+identifier	don_vi_ket	unit_done
+identifier	dong	rows
+identifier	ds2	entries2
+identifier	dsv	job_list
+identifier	dsx	pen_depth
+identifier	dtren	d_upper
+identifier	dtt	centrosome_len
+identifier	du	slack
+identifier	du_bang	table_ready
+identifier	du_bao_chi_tiet	predict_detailed
+identifier	du_bao_gc	predict_gc
+identifier	du_kien	expected
+identifier	dung_canh	build_scene
+identifier	dung_lo	build_batch
+identifier	dung_tang2	build_tier2
+identifier	duoi	tail
+identifier	duoi_h	below_h
+identifier	duong_luat	rules_path
+identifier	dv_path	input_path
+identifier	dvm	spec_housing
+identifier	eval_dung	eval_fixed
+identifier	eval_dung_tu_dau	eval_fixed_from_start
+identifier	f_cam	f_forbid
+identifier	f_gan	f_near
+identifier	gac	checkpoint
+identifier	gan_	near_
+identifier	gan_do	near_checks
+identifier	gan_mau	assign_samples
+identifier	gan_ngan_tep	compartment_assign_file
+identifier	gan_vo	near_shell
+identifier	gan_vua	assign_fit
+identifier	gdl	g_indep
+identifier	ghi_	log_
+identifier	ghi_do	log_measure
+identifier	ghi_doc_quyen	log_exclusive
+identifier	ghi_lai	write_back
+identifier	ghi_trang_thai	write_status
+identifier	giai	resolve
+identifier	giay_pk	pk_sec
+identifier	giu_dinh	kept_vertices
+identifier	giu_dinh1	kept_vertices1
+identifier	giu_truoc	keep_before
+identifier	goc_bang	orig_table
+identifier	goc_giao	orig_intersect
+identifier	goc_he	orig_system
+identifier	goc_lenh	orig_cmd
+identifier	gom_	gathered
+identifier	gpu_cua	gpu_of
+identifier	gsv	saved_sec
+identifier	gt	val
+identifier	gv	near_max
+identifier	h_luoi_ngan	h_cmpt_grid
+identifier	hai_phia	two_sided
+identifier	hai_phia2	two_sided2
+identifier	ham	objective
+identifier	han_vi_mo	weld_micro
+identifier	hang_cap	pair_row
+identifier	hd_bd	hd_builder
+identifier	hd_dinh	hd_vertex
+identifier	hd_hai_chieu	hd_bidir
+identifier	hd_mau	hd_sampled
+identifier	hd_truoc_sau	hd_before_after
+identifier	hd_vung	hd_region
+identifier	hd_vung_truoc	hd_region_before
+identifier	he_	system_
+identifier	het_gpu	gpu_idle
+identifier	hit_tho	hit_raw
+identifier	ho_ok	family_ok
+identifier	hoa_HD	ties_HD
+identifier	hoi_tu_T	conv_T
+identifier	hop_cach	box_gap
+identifier	hop_cua	bboxes_of
+identifier	hop_le	valid
+identifier	hop_le_hpr	valid_dr
+identifier	hop_loai	fits_type
+identifier	hopf	near_mask_f
+identifier	hp_nguon	nr_source
+identifier	ht	conv
+identifier	hts	hd_ba
+identifier	ids_chon	ids_chosen
+identifier	ids_st	fact_ids
+identifier	idx_dau	idx_first
+identifier	im_lang	quiet
+identifier	in_tom_tat	print_summary
+identifier	infl_long	infl_nested
+identifier	k_muot	k_smooth
+identifier	k_nap	k_load
+identifier	kc_den	dist_to
+identifier	kc_doan_doan	dist_seg_seg
+identifier	kc_gan_mau	dist_near_sampled
+identifier	kc_hai	dist_pair
+identifier	kc_vf	dist_vf
+identifier	kc_vo	dist_shell
+identifier	kcl	same_type_gap
+identifier	kdl	not_rebuildable
+identifier	kdn	nuc_not_genus0
+identifier	ke	adjacent
+identifier	ket_qua_cp	results_cp
+identifier	kha	feasible
+identifier	kha_thi_dong	feasible_closed
+identifier	khe_c	proj_gap
+identifier	khe_mat	surf_gap
+identifier	khoang_max	range_max
+identifier	khoi	launch
+identifier	khoi_cua	block_of
+identifier	khoi_n	nucleus_solid
+identifier	khoi_tao_do_thi	init_graph
+identifier	khong_chieu	no_project
+identifier	khong_do	no_measure
+identifier	khong_do_st	no_measure_fact
+identifier	khong_do_ts	no_measure_param
+identifier	khong_kha_thi	infeasible
+identifier	khong_mem	no_soft
+identifier	khong_tu_do	no_self_measure
+identifier	khuon_don_vi	unit_template
+identifier	kiem_chieu	check_project
+identifier	kiem_hinh	check_shape
+identifier	kiem_khoi	check_launch
+identifier	kiem_lenh	check_cmd
+identifier	kiem_lenh_cu	check_cmd_old
+identifier	kiem_loai	check_type
+identifier	kiem_long_nhau	check_nested
+identifier	kiem_mesh	check_mesh
+identifier	kiem_nhiem	check_interference
+identifier	kiem_tham_so_cu	check_params_old
+identifier	kiem_tu_cat	check_self_intersect
+identifier	kiem_tv	check_plant
+identifier	kkd	uncheckable
+identifier	kkd_luat	uncheckable_rules
+identifier	kkd_nhan	uncheckable_nucleus
+identifier	kkd_st	uncheckable_fact
+identifier	klm	gap_chl_mem
+identifier	knm	gap_nuc_mem
+identifier	kq1	result1
+identifier	ktt	ff
+identifier	ktt_J_mem	ff_J_soft
+identifier	ktt_buoc	ff_steps
+identifier	ktt_cau_hinh	ff_config
+identifier	ktt_do	ff_probe
+identifier	ktt_gd2	ff_stage2
+identifier	ktt_kiem	ff_check
+identifier	ktt_phat_tung	ff_penalty_each
+identifier	lA	type_a
+identifier	lB	type_b
+identifier	la_q	is_q
+identifier	lai_buoc	hybrid_steps
+identifier	lam_day	solidify
+identifier	lam_xong	mark_done
+identifier	lan2	second_try
+identifier	lap_kkt	iter_kkt
+identifier	lapn	iters
+identifier	lat	crop
+identifier	lay	sdf_at
+identifier	lay_mau_lon	sample_large
+identifier	le	border
+identifier	lech_L	dev_L
+identifier	lech_R	dev_R
+identifier	lech_nl	dev_nl
+identifier	lenh_a2	cmd_a2
+identifier	lenh_cal_d4a2	cmd_cal_d4a2
+identifier	lenh_chieu_lai	cmd_reproject
+identifier	lenh_gate	cmd_gate
+identifier	lenh_gdb	cmd_gdb
+identifier	lenh_hpr	cmd_dr
+identifier	lenh_p4_k09	cmd_p4_k09
+identifier	lenh_probe_cu	cmd_probe_old
+identifier	lenh_sa	cmd_sa
+identifier	lenh_viec	cmd_job
+identifier	lich	schedule
+identifier	lo_cn	cert_batches
+identifier	lo_d	types_d
+identifier	lo_dir	pore_dirs
+identifier	lo_s	types_s
+identifier	loai_	ptype_
+identifier	loai_cua	type_of
+identifier	loais	ptypes
+identifier	lom	concavity
+identifier	lon2	larges2
+identifier	lon_nhat	largest
+identifier	lon_tot	larger_better
+identifier	lop_	layers_
+identifier	lop_khai	declared_grade
+identifier	lop_luat	rule_grades
+identifier	lop_pb	most_common_class
+identifier	luat_C	rule_C
+identifier	luat_id	rule_id
+identifier	lui	inset
+identifier	luoi_day_du	full_grid
+identifier	luoi_tu	grid_from
+identifier	luoi_tu_truong	mesh_from_field
+identifier	luoi_xoay	rotated_grid
+identifier	luot_cu	n_passes_prev
+identifier	luu_bang	saved_tables
+identifier	luu_cac_k	save_all_k
+identifier	luu_he	saved_systems
+identifier	luu_truong	save_field
+identifier	ly	why
+identifier	ly_do_45a	reason_45a
+identifier	ly_do_48a	reason_48a
+identifier	m_do	read_measure
+identifier	m_phay	m_prime
+identifier	matK	lost_K
+identifier	mat_	lost_
+identifier	mat_a	lost_a
+identifier	mat_all	samples_all
+identifier	mat_b	lost_b
+identifier	mat_chua	containment_surf
+identifier	mat_kc	dist_surfs
+identifier	mat_khuon	tmpl_surf
+identifier	mat_nhieu	surfaces_multi
+identifier	mat_theo_loai	missing_by_type
+identifier	mat_tl	missing_per_type
+identifier	mats	touched_faces
+identifier	mau_tu_the	sample_pose
+identifier	mc_hop	mc_box
+identifier	mc_tren_luoi	mc_on_grid
+identifier	mc_vung	mc_region
+identifier	md5_dt	md5_spec
+identifier	md5_dv	md5_input
+identifier	md5_moi	md5_new
+identifier	mem	soft
+identifier	mesh_hop	mesh_box
+identifier	mesh_tu_mat_na	mesh_from_mask
+identifier	mien_	exempt_
+identifier	mien_bo_phan	part_region
+identifier	mien_lid1	exempt_lid1
+identifier	mien_np	region_np
+identifier	mien_t	region_t
+identifier	moi_l	new_l
+identifier	moi_n	new_n
+identifier	moi_truong	env
+identifier	mong	thin
+identifier	mot_hang	single_row
+identifier	mota	desc
+identifier	msv	saved_desc
+identifier	mu_map	blind_map
+identifier	n43_dl	n43_subgrid
+identifier	n_cham	n_touch
+identifier	n_chong	n_overlap
+identifier	n_cl	n_same_type
+identifier	n_do	n_measured
+identifier	n_doc	n_read
+identifier	n_gan0	n_ribs0
+identifier	n_lop2	n_two_layer
+identifier	n_ly	n_lyso
+identifier	n_ti	n_mito
+identifier	n_tia	n_rays
+identifier	n_tt	n_centrioles
+identifier	n_va	n_collide
+identifier	n_xet	n_checked
+identifier	n_xuyen	n_pierce
+identifier	nap	load
+identifier	nap_mesh_npz	load_mesh_npz
+identifier	nap_spec	load_spec
+identifier	nbo_	n_drop_
+identifier	nen	compress
+identifier	ng	cmpt
+identifier	ng_	thr_
+identifier	ng_er	outside_er
+identifier	ngan_md	subcmpts
+identifier	ngan_ok	cmpt_ok
+identifier	ngan_sach_giay	budget_sec
+identifier	nghi	suspect
+identifier	ngoai_any	outside_any
+identifier	ngop	n_merged
+identifier	nguon_cac_k	source_all_k
+identifier	nguon_raw	source_raw
+identifier	nguon_sb	source_sb
+identifier	nguong_s	threshold_s
+identifier	nguong_truong	threshold_field
+identifier	nh_chuoi	arm_chain
+identifier	nhan_	labels
+identifier	nhan_khong_giong0	nucleus_not_genus0
+identifier	nhan_list	nuclei
+identifier	nhan_mien	label_region
+identifier	nhanh_cua	arms_of
+identifier	nhat	trace
+identifier	nhat2	trace2
+identifier	nhat_ky	log
+identifier	nhn	in_nucleus
+identifier	nhn_	in_nucleus_
+identifier	nho_	small_
+identifier	nhoms	groups
+identifier	nhs	neighbors
+identifier	nhs_vec	neighbors_vec
+identifier	nhy	in_nucleus_y
+identifier	nlap	n_iter
+identifier	nsao	n_star
+identifier	nthanh	n_components
+identifier	ntl	n_interior_batch
+identifier	nut	node
+identifier	nuv_	n_cand_
+identifier	nyc	n_requested
+identifier	ok_cn	ok_cert
+identifier	ok_dai	ok_length
+identifier	ok_dep	ok_flat
+identifier	ok_kb	ok_vacuole
+identifier	ok_w_chac	ok_w_sure
+identifier	p_nap	p_load
+identifier	pha2	phase2
+identifier	pha2_cham	phase2_score
+identifier	pha2_s6	phase2_s6
+identifier	phan_loai	classify
+identifier	phap_vo	shell_normal
+identifier	phat_day_du	penalty_full
+identifier	phat_lon	penalty_large
+identifier	phat_lon_u5	penalty_large_u5
+identifier	phat_mem_lon	soft_penalty_large
+identifier	phat_mem_nho	soft_penalty_small
+identifier	phat_nho	penalty_small
+identifier	phat_nho_u5_dp	penalty_small_u5_dp
+identifier	phat_truoc	penalty_before
+identifier	phi_ten	phi_by_name
+identifier	phi_vanh	phi_rim
+identifier	phi_vo_goc	phi_shell_orig
+identifier	phi_vo_np	phi_shell_np
+identifier	pk_sai	pk_wrong
+identifier	pl0	pen_large0
+identifier	pl1	pen_large1
+identifier	pn0	pen_small0
+identifier	pn1	pen_small1
+identifier	ppA	method_A
+identifier	ppB	method_B
+identifier	psi_bp	psi_part
+identifier	psi_lon	psi_large
+identifier	psi_vo	psi_shell
+identifier	psi_vo_c	psi_shell_c
+identifier	ql	decision_rules
+identifier	qua0	nonmanifold0
+identifier	qua1	nonmanifold1
+identifier	quan	winding
+identifier	quet_chu	scan_text
+identifier	r_den	r_to
+identifier	r_ngan_sach	r_budget
+identifier	r_ong	r_tube
+identifier	r_tu	r_from
+identifier	ra_dir	out_dir
+identifier	ra_mesh	export_mesh
+identifier	re_so	re_num
+identifier	res_khoi	block_residual
+identifier	rtam	row_center
+identifier	rut	draws
+identifier	rut_co_dinh	draw_fixed
+identifier	rut_tien_to	strip_prefix
+identifier	s6_luot	s6_runs
+identifier	s_cl	s_same_type
+identifier	s_ln	s_nested
+identifier	s_ntt	s_n_centriole
+identifier	s_nut	s_nodes
+identifier	s_vo	s_shell
+identifier	sach_r	n_clean
+identifier	sai0	wrong0
+identifier	sai1	wrong1
+identifier	sai_co	wrong_size
+identifier	sai_r	wrong_r
+identifier	sau_	after_
+identifier	sau_max	depth_max
+identifier	sau_truoc	after_before
+identifier	sd_cat	sd_clipped
+identifier	sd_hop	sd_box
+identifier	sd_tru	sd_cylinder
+identifier	sd_tru_z	sd_cylinder_z
+identifier	sdf_elip	sdf_ellipsoid
+identifier	sdf_hinh	sdf_shape
+identifier	sdf_hop	sdf_box
+identifier	sdf_luoi	sdf_grid
+identifier	sinh_hoc_truot	bio_failed
+identifier	sl_d	screened_dir
+identifier	snc	n_nucleolus
+identifier	so_	cmp_
+identifier	so_bd	builder_metrics
+identifier	so_dem	n_counts
+identifier	so_gate	compare_gate
+identifier	so_gdraw	compare_gdraw
+identifier	so_gid	compare_gid
+identifier	so_glog	compare_glog
+identifier	so_gma	compare_gma
+identifier	so_gop	n_merged
+identifier	so_luot	n_passes
+identifier	so_muc	count_flags
+identifier	so_sau	compare_deep
+identifier	stc	fact_cases
+identifier	stv	n_golgi_sacs
+identifier	sua_cap	repair_pair
+identifier	sua_hang	edit_queue
+identifier	t_bd	t_start
+identifier	t_botri	t_layout
+identifier	t_cap	t_pairs
+identifier	t_cb	t_base
+identifier	t_dat0	t_place0
+identifier	t_day_du	t_full
+identifier	t_giay	t_sec
+identifier	t_het	t_end
+identifier	t_khac	t_other
+identifier	t_ll	t_chloroplast
+identifier	t_lon	t_large
+identifier	t_luoi	t_grid
+identifier	t_nhan	t_nucleus
+identifier	t_ra	t_exit
+identifier	tach	split
+identifier	tach_ten	split_name
+identifier	tam_all	center_all
+identifier	tam_d	center_d
+identifier	tam_s	center_s
+identifier	tang_cua	stratum_of
+identifier	tao_dac_ta	make_spec
+identifier	tao_manifold	make_manifold
+identifier	tap_doc_lap	indep_set
+identifier	tat	all_names
+identifier	tatca_doi	all_changes
+identifier	tc	t_cand
+identifier	te	t_exits
+identifier	ten_	name_
+identifier	ten_ban	instance_name
+identifier	ten_con	child_names
+identifier	ten_l	name_l
+identifier	ten_luot	pass_name
+identifier	ten_mot	single_name
+identifier	ten_nhanh	arm_name
+identifier	ten_tp	comp_names
+identifier	ten_truong	field_name
+identifier	tep_	file_
+identifier	tep_mesh	mesh_file
+identifier	tg	tag
+identifier	th_h	win_broken
+identifier	tham_26f	ref_26f
+identifier	tham_5_2	ref_5_2
+identifier	thang_	wins_
+identifier	thang_vung	wins_by_region
+identifier	thay_khoi	replace_block
+identifier	the_tich_giao	intersection_volume
+identifier	the_tich_hieu	volume_diff
+identifier	the_tich_mien	region_volume
+identifier	them_hang	add_row
+identifier	them_khuon	add_template
+identifier	theo	by_type
+identifier	thiet_bi	device
+identifier	thieu_	missing_
+identifier	thoang	is_clear
+identifier	thong_ke_khuon	template_stats
+identifier	thu	trial
+identifier	thu_lai_loi	retry_on_error
+identifier	thu_loai_nho	reject_small
+identifier	thu_tu_tang	strata_order
+identifier	ti_	ratio_
+identifier	ti_gio	time_ratio
+identifier	ti_r	radius_ratio
+identifier	ti_truc	axis_ratio
+identifier	tim	find
+identifier	tim_dl	find_indep
+identifier	tinh	compute
+identifier	tinh_KT	compute_KT
+identifier	tinh_KT_ED1	compute_KT_ED1
+identifier	tinh_chinh	refine
+identifier	tinh_vong	compute_rounds
+identifier	tl1	rej1
+identifier	tl4	rej4
+identifier	to_tien	is_ancestor
+identifier	toi_uu	optimize
+identifier	tom_tat_chieu	project_summary
+identifier	tot_	total_
+identifier	tot_dau	best_first
+identifier	tot_dau_goc	best_first_orig
+identifier	tot_r	n_best
+identifier	tra	guard_stats
+identifier	tra_D	lookup_D
+identifier	tra_D_luoi	lookup_D_grid
+identifier	trang	status
+identifier	trn_l	ceil_l
+identifier	trn_n	ceil_n
+identifier	trong_hop_mien	sample_in_region
+identifier	trong_khoang	in_range
+identifier	trong_mang	inside_membrane
+identifier	tru_	subtracted_
+identifier	tru_cua	subtracted_of
+identifier	truc_pca	pca_axes
+identifier	trung0	dup0
+identifier	trung1	dup1
+identifier	truoc_sau	before_after
+identifier	truong_vung	region_field
+identifier	ts_	params_
+identifier	tt_	info_
+identifier	tt_cam	t_init_forbid
+identifier	tt_g	t_init_golgi
+identifier	tt_info	centrosome_info
+identifier	tt_luat	rule_stats
+identifier	tt_nn1x	info_rej1x
+identifier	tt_td	info_place
+identifier	tt_trong	t_init_interior
+identifier	tt_tt	t_init_centrosome
+identifier	tu_cat	self_intersect
+identifier	tu_doi	posed_changes
+identifier	tu_h	loss_broken
+identifier	tu_mu	pose_blind
+identifier	tu_ok	self_ok
+identifier	tu_the_tu	pose_from
+identifier	tuv	posed_vals
+identifier	tv0	plant0
+identifier	tvA	plantA
+identifier	tv_base	plant_base
+identifier	tv_rtilde	plant_rtilde
+identifier	tv_vong	plant_rounds
+identifier	tva	plant_a
+identifier	tvy	median_y
+identifier	u5_chon	u5_select
+identifier	u5_dp_doc_lap	u5_dp_indep
+identifier	u5_dp_kiem	u5_dp_check
+identifier	u5_tinh_vanh	u5_compute_rims
+identifier	u_kh	u_notch
+identifier	un_T1	sa_T1
+identifier	un_buoc_r	sa_step_r
+identifier	un_buoc_t	sa_step_t
+identifier	un_lam_moi	sa_refresh_every
+identifier	un_p0	sa_p0
+identifier	un_p_doi	sa_p_move
+identifier	un_p_reloc	sa_p_reloc
+identifier	un_reloc_C	sa_reloc_C
+identifier	un_reloc_M	sa_reloc_M
+identifier	un_reloc_trong	sa_reloc_weight
+identifier	un_ti_le_lon	sa_large_frac
+identifier	un_vong_lon	sa_rounds_large
+identifier	un_vong_nho	sa_rounds_small
+identifier	ung	cand
+identifier	ung_all	cand_all
+identifier	up_dp	update_dep_pred
+identifier	uu_tien	priority
+identifier	v_bao	v_hull
+identifier	v_ct	v_cyto
+identifier	vach_cua	wall_of
+identifier	vao	in_path
+identifier	ve	draw
+identifier	ve_sinh	sanitize
+identifier	vg	region
+identifier	viec_can	needed_jobs
+identifier	viet_lai_dac_ta	rewrite_spec
+identifier	vmat	v_lost
+identifier	vo_cache	shell_cache
+identifier	vo_csg	shell_csg
+identifier	vobao	envelope
+identifier	vol_bp	vol_part
+identifier	vol_lon	vol_large
+identifier	vols_tp	vols_comp
+identifier	vong_chinh	main_round
+identifier	vong_k08	rounds_k08
+identifier	vong_n1	rounds_n1
+identifier	vong_tl	rounds_rej
+identifier	vp	viol
+identifier	vp_ref	viol_ref
+identifier	vt	dep_type
+identifier	vt_50	pos_50
+identifier	vt_ns	pos_ns
+identifier	vtb	v_cell
+identifier	vung_do	region_measures
+identifier	xac	checked_pairs
+identifier	xam_nhap	penetration
+identifier	xay_ong	build_tube
+identifier	xet_G1	eval_G1
+identifier	xet_lambda	eval_lambda
+identifier	xong_	done_
+identifier	xong_het	all_done
+identifier	xong_o	cell_done
+identifier	xu	exported
+identifier	ydl	y_indep
+flag	--M-du-bao	--M-pred
+flag	--M_du_bao	--M_pred
+flag	--bien-mang	--membrane-margin
+flag	--bien_mang	--membrane_margin
+flag	--bo-dung	--builder
+flag	--bo_dung	--builder
+flag	--buoc-diem	--point-step
+flag	--buoc_diem	--point_step
+flag	--cach	--method
+flag	--chi	--sub_idx
+flag	--chi-P	--only-P
+flag	--chi-atlas	--atlas-only
+flag	--chi-dat	--place-only
+flag	--chi-du-bao	--predict-only
+flag	--chi-giu	--keep-only
+flag	--chi-luoi	--grid-only
+flag	--chi_P	--only_P
+flag	--chi_atlas	--atlas_only
+flag	--chi_dat	--place_only
+flag	--chi_du_bao	--predict_only
+flag	--chi_giu	--keep_only
+flag	--chi_luoi	--grid_only
+flag	--cx-chon	--cx-select
+flag	--cx-do-gio	--cx-timing
+flag	--cx-lap	--cx-iters
+flag	--cx-lon	--cx-large
+flag	--cx-neo	--cx-anchor
+flag	--cx_chon	--cx_select
+flag	--cx_do_gio	--cx_timing
+flag	--cx_lap	--cx_iters
+flag	--cx_lon	--cx_large
+flag	--cx_neo	--cx_anchor
+flag	--delta-cay	--delta-tree
+flag	--delta_cay	--delta_tree
+flag	--dien-tich-cay	--tree-area
+flag	--dien_tich_cay	--tree_area
+flag	--eval-dung	--eval-fixed
+flag	--eval-dung-tu-dau	--eval-fixed-from-start
+flag	--eval_dung	--eval_fixed
+flag	--eval_dung_tu_dau	--eval_fixed_from_start
+flag	--gan-ngan-tep	--compartment-assign-file
+flag	--gan_ngan_tep	--compartment_assign_file
+flag	--giay-pk	--pk-sec
+flag	--giay_pk	--pk_sec
+flag	--giu-truoc	--keep-before
+flag	--giu_truoc	--keep_before
+flag	--h-luoi-ngan	--h-cmpt-grid
+flag	--h_luoi_ngan	--h_cmpt_grid
+flag	--hd-truoc-sau	--hd-before-after
+flag	--hd-vung-truoc	--hd-region-before
+flag	--hd_truoc_sau	--hd_before_after
+flag	--hd_vung_truoc	--hd_region_before
+flag	--hoi-tu-T	--conv-T
+flag	--hoi_tu_T	--conv_T
+flag	--infl-long	--infl-nested
+flag	--infl_long	--infl_nested
+flag	--k-nap	--k-load
+flag	--k_nap	--k_load
+flag	--ket-qua-cp	--results-cp
+flag	--ket_qua_cp	--results_cp
+flag	--khong-chieu	--no-project
+flag	--khong-mem	--no-soft
+flag	--khong-tu-do	--no-self-measure
+flag	--khong_chieu	--no_project
+flag	--khong_mem	--no_soft
+flag	--khong_tu_do	--no_self_measure
+flag	--kiem-chieu	--check-project
+flag	--kiem_chieu	--check_project
+flag	--ktt	--ff
+flag	--ktt-buoc	--ff-steps
+flag	--ktt-kiem	--ff-check
+flag	--ktt_buoc	--ff_steps
+flag	--ktt_kiem	--ff_check
+flag	--lai-buoc	--hybrid-steps
+flag	--lai_buoc	--hybrid_steps
+flag	--lap-kkt	--iter-kkt
+flag	--lap_kkt	--iter_kkt
+flag	--luoi-day-du	--full-grid
+flag	--luoi-tu	--grid-from
+flag	--luoi_day_du	--full_grid
+flag	--luoi_tu	--grid_from
+flag	--luu-cac-k	--save-all-k
+flag	--luu-truong	--save-field
+flag	--luu_cac_k	--save_all_k
+flag	--luu_truong	--save_field
+flag	--nen	--compress
+flag	--ngan-sach-giay	--budget-sec
+flag	--ngan_sach_giay	--budget_sec
+flag	--nguong-truong	--threshold-field
+flag	--nguong_truong	--threshold_field
+flag	--nhat-ky	--log
+flag	--nhat_ky	--log
+flag	--ra-dir	--out-dir
+flag	--ra_dir	--out_dir
+flag	--rut-co-dinh	--draw-fixed
+flag	--rut-tien-to	--strip-prefix
+flag	--rut_co_dinh	--draw_fixed
+flag	--rut_tien_to	--strip_prefix
+flag	--thiet-bi	--device
+flag	--thiet_bi	--device
+flag	--tt-nn1x	--info-rej1x
+flag	--tt-td	--info-place
+flag	--tt_nn1x	--info_rej1x
+flag	--tt_td	--info_place
+flag	--tu-the-tu	--pose-from
+flag	--tu_the_tu	--pose_from
+flag	--u5-chon	--u5-select
+flag	--u5-dp-doc-lap	--u5-dp-indep
+flag	--u5-dp-kiem	--u5-dp-check
+flag	--u5_chon	--u5_select
+flag	--u5_dp_doc_lap	--u5_dp_indep
+flag	--u5_dp_kiem	--u5_dp_check
+flag	--un-T1	--sa-T1
+flag	--un-buoc-r	--sa-step-r
+flag	--un-buoc-t	--sa-step-t
+flag	--un-lam-moi	--sa-refresh-every
+flag	--un-p-doi	--sa-p-move
+flag	--un-p-reloc	--sa-p-reloc
+flag	--un-p0	--sa-p0
+flag	--un-reloc-C	--sa-reloc-C
+flag	--un-reloc-M	--sa-reloc-M
+flag	--un-reloc-trong	--sa-reloc-weight
+flag	--un-ti-le-lon	--sa-large-frac
+flag	--un-vong-lon	--sa-rounds-large
+flag	--un-vong-nho	--sa-rounds-small
+flag	--un_T1	--sa_T1
+flag	--un_buoc_r	--sa_step_r
+flag	--un_buoc_t	--sa_step_t
+flag	--un_lam_moi	--sa_refresh_every
+flag	--un_p0	--sa_p0
+flag	--un_p_doi	--sa_p_move
+flag	--un_p_reloc	--sa_p_reloc
+flag	--un_reloc_C	--sa_reloc_C
+flag	--un_reloc_M	--sa_reloc_M
+flag	--un_reloc_trong	--sa_reloc_weight
+flag	--un_ti_le_lon	--sa_large_frac
+flag	--un_vong_lon	--sa_rounds_large
+flag	--un_vong_nho	--sa_rounds_small
+flag	--vao	--in_path
+flag	--ve-sinh	--sanitize
+flag	--ve_sinh	--sanitize
+flag	-M_du_bao	-M_pred
+flag	-bien_mang	-membrane_margin
+flag	-bo_dung	-builder
+flag	-buoc_diem	-point_step
+flag	-cach	-method
+flag	-chi	-sub_idx
+flag	-chi_P	-only_P
+flag	-chi_atlas	-atlas_only
+flag	-chi_dat	-place_only
+flag	-chi_du_bao	-predict_only
+flag	-chi_giu	-keep_only
+flag	-chi_luoi	-grid_only
+flag	-cx_chon	-cx_select
+flag	-cx_do_gio	-cx_timing
+flag	-cx_lap	-cx_iters
+flag	-cx_lon	-cx_large
+flag	-cx_neo	-cx_anchor
+flag	-delta_cay	-delta_tree
+flag	-dien_tich_cay	-tree_area
+flag	-eval_dung	-eval_fixed
+flag	-eval_dung_tu_dau	-eval_fixed_from_start
+flag	-gan_ngan_tep	-compartment_assign_file
+flag	-giay_pk	-pk_sec
+flag	-giu_truoc	-keep_before
+flag	-h_luoi_ngan	-h_cmpt_grid
+flag	-hd_truoc_sau	-hd_before_after
+flag	-hd_vung_truoc	-hd_region_before
+flag	-hoi_tu_T	-conv_T
+flag	-infl_long	-infl_nested
+flag	-k_nap	-k_load
+flag	-ket_qua_cp	-results_cp
+flag	-khong_chieu	-no_project
+flag	-khong_mem	-no_soft
+flag	-khong_tu_do	-no_self_measure
+flag	-kiem_chieu	-check_project
+flag	-ktt	-ff
+flag	-ktt_buoc	-ff_steps
+flag	-ktt_kiem	-ff_check
+flag	-lai_buoc	-hybrid_steps
+flag	-lap_kkt	-iter_kkt
+flag	-luoi_day_du	-full_grid
+flag	-luoi_tu	-grid_from
+flag	-luu_cac_k	-save_all_k
+flag	-luu_truong	-save_field
+flag	-nen	-compress
+flag	-ngan_sach_giay	-budget_sec
+flag	-nguong_truong	-threshold_field
+flag	-nhat_ky	-log
+flag	-ra_dir	-out_dir
+flag	-rut_co_dinh	-draw_fixed
+flag	-rut_tien_to	-strip_prefix
+flag	-thiet_bi	-device
+flag	-tt_nn1x	-info_rej1x
+flag	-tt_td	-info_place
+flag	-tu_the_tu	-pose_from
+flag	-u5_chon	-u5_select
+flag	-u5_dp_doc_lap	-u5_dp_indep
+flag	-u5_dp_kiem	-u5_dp_check
+flag	-un_T1	-sa_T1
+flag	-un_buoc_r	-sa_step_r
+flag	-un_buoc_t	-sa_step_t
+flag	-un_lam_moi	-sa_refresh_every
+flag	-un_p0	-sa_p0
+flag	-un_p_doi	-sa_p_move
+flag	-un_p_reloc	-sa_p_reloc
+flag	-un_reloc_C	-sa_reloc_C
+flag	-un_reloc_M	-sa_reloc_M
+flag	-un_reloc_trong	-sa_reloc_weight
+flag	-un_ti_le_lon	-sa_large_frac
+flag	-un_vong_lon	-sa_rounds_large
+flag	-un_vong_nho	-sa_rounds_small
+flag	-vao	-in_path
+flag	-ve_sinh	-sanitize
+file	analysis/n14d5/he_so_steiner_khuon.json	analysis/coef_steiner_template.json
+file	analysis/n14d5/kha_thi.json	analysis/feasible.json
+file	analysis/n14d5/kha_thi_n14d5.py	analysis/n14_feasibility.py
+file	analysis/n14d5/phan_tich_n14d5.py	analysis/analyze_n14_density.py
+file	analysis/n14d5/so_luong_n14d5.json	analysis/count_n14d5.json
+file	analysis/tang_dg/bs1208/abl22/ma/bang_ab22_tebao.py	analysis/table_ablation_cells.py
+file	analysis/tang_dg/bs1208/abl22/ma/bang_e7l_ab22.py	analysis/table_rigid_box_ablation.py
+file	analysis/tang_dg/bs1208/abl22/ma/e7l_ab22.py	analysis/rigid_box_jobs_ablation.py
+file	analysis/tang_dg/bs1208/abl22/ma/phan_tich_ab22.py	analysis/analyze_ablation_rigid_box.py
+file	analysis/tang_dg/bs1208/bosung1219/ma/bang_dogio.py	analysis/table_timing.py
+file	analysis/tang_dg/bs1208/bosung1219/ma/bang_kiem_1219.py	analysis/table_checker_parpack.py
+file	analysis/tang_dg/bs1208/bosung1219/ma/hieu_chinh_a2.py	analysis/analyze_dhat_calib_parpack.py
+file	analysis/tang_dg/bs1208/dot1/chon_tune.py	analysis/select_tuning.py
+file	analysis/tang_dg/bs1208/dot1/dung_sai_cong.py	analysis/gate_tolerance.py
+file	analysis/tang_dg/bs1208/dot1/phan_tich_bs.py	analysis/analyze_batch1.py
+file	analysis/tang_dg/bs1208/dot1/phan_tich_e2a.py	analysis/analyze_dhat_calib.py
+file	analysis/tang_dg/bs1208/dot1/thuoc_bs.py	analysis/measures_batch1.py
+file	analysis/tang_dg/bs1208/dot2/phan_tich_dot2.py	analysis/analyze_batch2.py
+file	analysis/tang_dg/bs1208/dp/ma/bang_dp.py	analysis/table_dp.py
+file	analysis/tang_dg/bs1208/e7/chan_doan/phan_tich_chi_tiet.py	analysis/diagnose_ribbed_parts.py
+file	analysis/tang_dg/bs1208/e7l/ma/bang_e7l.py	analysis/table_rigid_box.py
+file	analysis/tang_dg/bs1208/e7l/ma/e7l.py	analysis/rigid_box_jobs.py
+file	analysis/tang_dg/bs1208/hp/ketqua/ma/ketqua_haipha.py	analysis/two_phase_results.py
+file	analysis/tang_dg/bs1208/hp/ma/hp.py	analysis/nr.py
+file	analysis/tang_dg/bs1208/hp2/ma/bang_hp2.py	analysis/table_nr2.py
+file	analysis/tang_dg/bs1208/hpr/a2x/ma/bang_a2x.py	analysis/table_parpack.py
+file	analysis/tang_dg/bs1208/hpr/dd/ma/bang_hpr_dd.py	analysis/table_dr_full.py
+file	analysis/tang_dg/bs1208/hpr/dd/ma/dd_chung.py	analysis/dr_full_common.py
+file	analysis/tang_dg/bs1208/hpr/ma/hpr.py	analysis/dr.py
+file	analysis/tang_dg/bs1208/ra_soat_0812/rs_e1.py	analysis/review_e1.py
+file	analysis/tang_dg/bs1208/ra_soat_0812/rs_e2a.py	analysis/review_dhat_calib.py
+file	analysis/tang_dg/bs1208/ra_soat_0812/rs_e2a_b.py	analysis/review_dhat_calib_b.py
+file	analysis/tang_dg/bs1208/ra_soat_0812/rs_ff.py	analysis/review_place_ff.py
+file	analysis/tang_dg/bs1208/ra_soat_0812/rs_s5.py	analysis/review_s5.py
+file	analysis/tang_dg/bs1208/vm_vua50_1219_sao/chay.py	analysis/ch_fit_n50.py
+file	analysis/tang_dg/bs1208/vm_vua50_1219_sao/chay_v2.py	analysis/ch_fit_n50_v2.py
+file	analysis/tang_dg/phan_tich_tdg.py	analysis/analyze_extended.py
+file	analysis/tang_dg/u5tv/chung_u5tv.py	analysis/u5_plant_common.py
+file	analysis/tang_dg/u5tv/phan_tich_tv_u5.py	analysis/analyze_u5_plant.py
+file	analysis/tang_dg/u5v2/n1/phan_tich_n1.py	analysis/analyze_n1.py
+file	analysis/tang_dg/u5v2/phan_tich_rong.py	analysis/analyze_wide_run.py
+file	analysis/tmp_cd_sc/lap_viec.py	analysis/make_fit_jobs.py
+file	analysis/tmp_cd_sc/viec_all.json	analysis/jobs_all.json
+file	analysis/tmp_cd_sc/vua_ngan.py	analysis/compartment_fit.py
+file	builder/e7mini/chay_cpu.py	parpack/cpu_runner.py
+file	builder/ma3/botri_chung_v122e3.py	parpack/builder_n1_v122e3.py
+file	builder/ma3/botri_chung_v122u5e.py	parpack/place_animal_v122u5e.py
+file	builder/ma3/botri_chung_v122u5f.py	parpack/place_animal_v122u5f.py
+file	builder/ma3/botri_chung_v122u5g.py	parpack/place_animal_v122u5g.py
+file	builder/ma3/botri_chung_v122u5g_dp.py	parpack/dp_animal.py
+file	builder/ma3/botri_chung_v122u5g_e7.py	parpack/place_ribbed.py
+file	builder/ma3/botri_chung_v122u5g_e7lai.py	parpack/nr_animal.py
+file	builder/ma3/botri_chung_v122u5g_e7lai_hpr.py	parpack/dr_animal.py
+file	builder/ma3/botri_chung_v122u5g_e7lai_hpr_a2.py	parpack/parpack_animal.py
+file	builder/ma3/botri_chung_v122u5g_e7lai_hpr_a2_e2a2.py	parpack/parpack_animal_dhat_calib.py
+file	builder/ma3/botri_chung_v122u5g_e7lai_log.py	parpack/builder_animal_log.py
+file	builder/ma3/botri_chung_v122u5g_e7lai_log_vm.py	parpack/builder_ch.py
+file	builder/ma3/botri_chung_v122u5g_e7lai_log_vm_cert_e7l.py	parpack/builder_rigid_box_cert.py
+file	builder/ma3/botri_chung_v122u5g_e7lai_log_vm_e7l.py	parpack/builder_rigid_box.py
+file	builder/ma3/botri_chung_v122u5g_e7lai_log_vm_hpr.py	parpack/dr_ch.py
+file	builder/ma3/botri_chung_v122u5g_e7lai_log_vm_hpr_a2.py	parpack/parpack_ch.py
+file	builder/ma3/botri_chung_v122u5g_e7lai_log_vm_hpr_a2_e7l.py	parpack/parpack_rigid_box.py
+file	builder/ma3/botri_chung_v122u5g_e7lai_log_vm_hpr_e7l.py	parpack/dr_rigid_box.py
+file	builder/ma3/botri_chung_v122u5g_e7sa.py	parpack/sa_ribbed.py
+file	builder/ma3/botri_chung_v122u5n14.py	parpack/builder_n14.py
+file	builder/ma3/botri_chung_v122u5n14_lai.py	parpack/nr_n14.py
+file	builder/ma3/botri_chung_v122u5n14_lai_hpr.py	parpack/dr_n14.py
+file	builder/ma3/botri_chung_v122u5n14_lai_hpr_a2.py	parpack/parpack_n14.py
+file	builder/ma3/botri_chung_v122u5n14_lai_k.py	parpack/nr_allen15.py
+file	builder/ma3/botri_chung_v122u5n14_lai_k_hpr.py	parpack/dr_allen15.py
+file	builder/ma3/botri_chung_v122u5n14_lai_k_hpr_a2.py	parpack/parpack_allen15.py
+file	builder/ma3/botri_chung_v122u5x.py	parpack/cx_animal.py
+file	builder/ma3/botri_chung_v123u5c.py	parpack/builder_plant.py
+file	builder/ma3/botri_chung_v123u5c_lai.py	parpack/nr_plant.py
+file	builder/ma3/botri_chung_v123u5c_lai_hpr.py	parpack/dr_plant.py
+file	builder/ma3/botri_chung_v123u5c_lai_hpr_a2.py	parpack/parpack_plant.py
+file	builder/ma3/botri_chung_v123u5d.py	parpack/dhat_calib_plant.py
+file	builder/ma3/botri_chung_v123u5d_e2a2b.py	parpack/dhat_calib_plant_parpack.py
+file	builder/ma3/botri_cucbo_v121.py	parpack/local_grid.py
+file	builder/ma3/botri_cucbo_v123u5b.py	parpack/local_grid_plant.py
+file	builder/tang_dg/bs1208/e7/chan_doan/chay_db.sh	parpack/tools/run_dhat_ribbed.sh
+file	builder/tang_dg/bs1208/vomay/ma/chay_cpu_thu.py	parpack/tools/cpu_dry_run.py
+file	builder/tang_dg/u5tv/IGL_PHU.txt	parpack/IGL_AUX.txt
+file	builder/tang_dg/u5tv/igl_tho.py	parpack/igl_worker.py
+file	checker/DONG_BANG_BO_KIEM_V3.txt	checker/FROZEN_CHECKER_V3.txt
+file	checker/SUA_MESH_MD5.txt	checker/MESH_REPAIR_MD5.txt
+file	checker/VE_SINH_LUOI_MD5.txt	checker/MESH_SANITATION_MD5.txt
+file	checker/cham_chinh_dv/phan_tich/phan_tich_chinh_dv.py	checker/extra/analyze_main_animal.py
+file	checker/cham_lo.sh	checker/score_batch.sh
+file	checker/cham_lo_vs.sh	checker/score_batch_sanitized.sh
+file	checker/cham_lo_vsb.sh	checker/score_batch_repaired.sh
+file	checker/cham_mot.py	checker/score_one.py
+file	checker/do_khuon.py	checker/measure_template.py
+file	checker/kiem2.py	checker/check_v2.py
+file	checker/kiem3.py	checker/check_v3.py
+file	checker/kiem_thucvat.py	checker/check_plant.py
+file	checker/luat_thucvat_v14_van_ban.json	checker/rules_plant_v14_text.json
+file	checker/luat_v12.py	checker/rules_v12.py
+file	checker/luat_v12/khuon_bo_sung_atlas_v1_2_20261112.json	checker/rules_v12/template_supp_atlas_v1_2_20261112.json
+file	checker/luat_v12/khuon_thuc_vat_bo_sung_v1_2_20261111.json	checker/rules_v12/template_plant_supp_v1_2_20261111.json
+file	checker/luat_v12/luat_su_that_dong_vat_v1_2_20261111.json	checker/rules_v12/fact_rules_animal_v1_2_20261111.json
+file	checker/luat_v12/luat_su_that_thuc_vat_v1_2_20261111.json	checker/rules_v12/fact_rules_plant_v1_2_20261111.json
+file	checker/luat_v12/tham_so_quy_uoc_v1_2_20261111.json	checker/rules_v12/convention_params_v1_2_20261111.json
+file	checker/luat_v41.json	checker/rules_v41.json
+file	checker/sua_mesh_dn.py	checker/mesh_repair.py
+file	checker/tang_dg/bs1208/bosung1219/ma/chuan_bi_dc_1219.py	checker/extra/prep_baseline_scoring.py
+file	checker/tang_dg/bs1208/bosung1219/ma/chuan_bi_kiem_1219.py	checker/extra/prep_parpack_scoring.py
+file	checker/tang_dg/bs1208/bosung1219/ma/kiem_cpu_1219.sh	checker/extra/check_parpack_cpu.sh
+file	checker/tang_dg/bs1208/dot1/cham_bs.sh	checker/extra/score_supp.sh
+file	checker/tang_dg/bs1208/dot1/cham_bs_sb.sh	checker/extra/score_supp_repaired.sh
+file	checker/tang_dg/bs1208/dot1/doc_lap_bs.py	checker/extra/checker_records_supp.py
+file	checker/tang_dg/bs1208/dot1/kiem_bs2.py	checker/extra/verify_run_v2.py
+file	checker/tang_dg/bs1208/dot2/cham_pk.sh	checker/extra/score_packmol.sh
+file	checker/tang_dg/bs1208/dot2/hd_bs.py	checker/extra/hausdorff_supp.py
+file	checker/tang_dg/bs1208/dp/ma/kiem_dp_cpu.py	checker/extra/dry_run_dp_cpu.py
+file	checker/tang_dg/bs1208/e7/dot1/do_e7.py	checker/extra/measure_parts.py
+file	checker/tang_dg/bs1208/e7/dot1/kiem_e7.py	checker/extra/verify_run_ribbed.py
+file	checker/tang_dg/bs1208/e7l/ma/chung_nhan_e7l.py	checker/extra/certify_rigid_box.py
+file	checker/tang_dg/bs1208/e7l/ma/gan_e7l.py	checker/extra/assign_compartments_rigid_box.py
+file	checker/tang_dg/bs1208/e7l/ma/kiem_chi_tiet_e7l.py	checker/extra/verify_part_set.py
+file	checker/tang_dg/bs1208/e7l/ma/kiem_e7l_cpu.py	checker/extra/dry_run_rigid_box_cpu.py
+file	checker/tang_dg/bs1208/e7l/ma/vua_ngan_e7l.py	checker/extra/compartment_fit_rigid_box.py
+file	checker/tang_dg/bs1208/hp/ketqua/ma/n2_tv_hp.sh	checker/extra/measure_n2_plant_nr.sh
+file	checker/tang_dg/bs1208/succhua3/ma/vua_ngan.py	checker/extra/compartment_fit.py
+file	checker/tang_dg/bs1208/vomay/ma/do_vomay_them.py	checker/extra/measure_ch_extra.py
+file	checker/tang_dg/bs1208/vomay/ma/vm_chung.py	checker/extra/ch_common.py
+file	checker/tang_dg/u5tv/n2_tv.py	checker/extra/measure_n2_plant.py
+file	checker/tang_dg/u5v2/cham_lo_u5.sh	checker/extra/score_batch_u5.sh
+file	checker/tang_dg/u5v2/hd_e3b.py	checker/extra/hausdorff_n1.py
+file	checker/tang_dg/u5v2/phan_tich_doc_lap_u5.py	checker/extra/checker_records_u5.py
+file	checker/tang_toc.py	checker/check_speedup.py
+file	checker/tao_ban_mu.py	checker/make_blind_copy.py
+file	checker/ve_sinh_luoi.py	checker/mesh_sanitation.py
+file	data/e7mini/e7_chon.py	scenes/rigid_box/select_parts.py
+file	data/e7mini/ket_qua/chon_40_kt.json	scenes/rigid_box/selection/selection_40_dedup.json
+file	data/e7mini/ket_qua/chon_40_kt_hop_le.json	scenes/rigid_box/selection/selection_40_dedup_valid.json
+file	data/e7mini/ket_qua/danh_gia_214_kt.json	scenes/rigid_box/selection/eval_214_dedup.json
+file	data/e7mini/khuon/danh_sach.json	scenes/rigid_box/list.json
+file	external_baselines/cellpack_ngoai/cellpack_gpu/chay_cp_gpu.py	baselines/cellpack/run_cellpack_gpu.py
+file	external_baselines/cellpack_ngoai/cellpack_gpu/so_sanh.py	baselines/cellpack/compare_cellpack_runs.py
+file	external_baselines/cellpack_ngoai/v122/rs_dieu_kien_m.py	baselines/cellpack/check_prune_condition.py
+file	external_baselines/cellpack_ngoai/v122e3/cau_noi_cp_e3.py	baselines/cellpack/bridge_cellpack.py
+file	external_baselines/cellpack_ngoai/v122e3/chon_cap_e3.py	baselines/cellpack/select_equiv_pairs.py
+file	external_baselines/cellpack_ngoai/v122e3/gpu_n1.sh	baselines/cellpack/gpu_gate_n1.sh
+file	external_baselines/cellpack_ngoai/v122e3/hang_n1.sh	baselines/cellpack/queue_cellpack_n1.sh
+file	external_baselines/cellpack_ngoai/v122e3/kiem_cau_noi_e3.py	baselines/cellpack/verify_bridge_cellpack.py
+file	external_baselines/ngoai_packmol/cau_noi_pk_e3.py	baselines/packmol/bridge_packmol.py
+file	external_baselines/ngoai_packmol/n1/hang_pk_n1.sh	baselines/packmol/queue_packmol_n1.sh
+file	external_baselines/ngoai_packmol/pk_dau_vao.py	baselines/packmol/write_packmol_input.py
+file	external_baselines/ngoai_packmol/pk_doc.py	baselines/packmol/read_packmol_output.py
+file	external_baselines/tang_dg/bs1208/dot2/MD5_DOT2.txt	baselines/packmol/MD5_BATCH2.txt
+file	external_baselines/tang_dg/bs1208/dot2/chay_pk2k.sh	baselines/packmol/run_packmol_nloop2000.sh
+file	external_baselines/tang_dg/bs1208/dot2/nhap_pk.sh	baselines/packmol/import_packmol_nloop2000.sh
+file	external_baselines/tang_dg/bs1208/dot2/pk2k_buoc.py	baselines/packmol/packmol_nloop2000_steps.py
+file	external_baselines/tang_dg/bs1208/dot2/pk2k_cau_hinh.json	baselines/packmol/pk2k_config.json
+file	results/commands/DanhSach_LenhChay_PARPack_20261222.tsv	results/List_Run_commands_PARPack_20261222.tsv
+file	results/tang_dg/bs1208/bosung1219/dogio/BANG_DOGIO.md	results/TABLE_TIMING.md
+file	results/tang_dg/bs1208/bosung1219/dogio/KQ_DOGIO.json	results/RESULTS_TIMING.json
+file	results/tang_dg/bs1208/bosung1219/e2/HIEU_CHINH_A2.json	results/CALIBRATE_A2.json
+file	results/tang_dg/bs1208/bosung1219/kiem/BANG_KIEM_A2.md	results/TABLE_CHECK_A2.md
+file	results/tang_dg/bs1208/bosung1219/kiem/KQ_KIEM_A2.json	results/RESULTS_CHECK_A2.json
+file	results/tang_dg/bs1208/bosung1219/kiem/NHOM.json	results/GROUP.json
+file	results/tang_dg/bs1208/bosung1219/kiem/NHOM_DC.json	results/GROUP_BASELINE.json
+file	results/tang_dg/bs1208/dp/BANG_DP.json	results/TABLE_DP.json
+file	results/tang_dg/bs1208/dp/BANG_DP.md	results/TABLE_DP.md
+file	results/tang_dg/bs1208/dp/dau/T_HP.json	results/T_NR.json
+file	results/tang_dg/bs1208/e7/chan_doan/chi_tiet_ed.json	results/part_ed.json
+file	results/tang_dg/bs1208/e7l/KQ_KIEM_E7L_CPU.json	results/RESULTS_CHECK_E7L_CPU.json
+file	results/tang_dg/bs1208/e7l/bang/BANG_SC.md	results/TABLE_CAPACITY.md
+file	results/tang_dg/bs1208/e7l/bang/KQ_SC.json	results/RESULTS_CAPACITY.json
+file	results/tang_dg/bs1208/e7l/dau/GAN_VUA.json	results/ASSIGN_FIT.json
+file	results/tang_dg/bs1208/e7l/dau/KIEM_CHI_TIET.json	results/CHECK_PART.json
+file	results/tang_dg/bs1208/e7l/dau/LO_CHUNG_NHAN.json	results/LOT_CERT.json
+file	results/tang_dg/bs1208/e7l/dau/TU_THE_VUA.json	results/POSES_FIT.json
+file	results/tang_dg/bs1208/e7l/dau/VONG_N100.json	results/ROUND_N100.json
+file	results/tang_dg/bs1208/e7l/dau/VONG_N20.json	results/ROUND_N20.json
+file	results/tang_dg/bs1208/e7l/dau/VONG_N40.json	results/ROUND_N40.json
+file	results/tang_dg/bs1208/e7l/dau/VONG_N60.json	results/ROUND_N60.json
+file	results/tang_dg/bs1208/e7l/dau/VONG_N80.json	results/ROUND_N80.json
+file	results/tang_dg/bs1208/hp/ketqua/KETQUA_HP.json	results/FINAL_NR.json
+file	results/tang_dg/bs1208/hpr/a2x/bang/BANG_A2X.md	results/TABLE_A2X.md
+file	results/tang_dg/bs1208/hpr/a2x/bang/KQ_A2X.json	results/RESULTS_A2X.json
+file	results/tang_dg/bs1208/hpr/dd/bang/BANG_HPR_DD.md	results/TABLE_DR_FULL.md
+file	results/tang_dg/bs1208/hpr/dd/bang/KQ_HPR_DD.json	results/RESULTS_DR_FULL.json
+file	results/tang_dg/bs1208/phan_tich/Dot2_E6a.json	results/Batch2_E6a.json
+file	results/tang_dg/bs1208/phan_tich/Dot2_E6a.md	results/Batch2_E6a.md
+file	results/tang_dg/bs1208/phan_tich/Dot2_E6b.json	results/Batch2_E6b.json
+file	results/tang_dg/bs1208/phan_tich/Dot2_E6b.md	results/Batch2_E6b.md
+file	results/tang_dg/bs1208/phan_tich/bs.json	results/supp.json
+file	results/tang_dg/bs1208/phan_tich/bs.md	results/supp.md
+file	results/tang_dg/bs1208/ra_soat_0812/rs_e1.json	results/review_e1.json
+file	results/tang_dg/bs1208/ra_soat_0812/rs_e2a.json	results/review_e2a.json
+file	results/tang_dg/bs1208/ra_soat_0812/rs_e2a_b.json	results/review_e2a_b.json
+file	results/tang_dg/bs1208/ra_soat_0812/rs_ff.json	results/review_ff.json
+file	results/tang_dg/bs1208/ra_soat_0812/rs_s5.json	results/review_s5.json
+file	results/tang_dg/bs1208/vm_vua50_1219_sao/GHI_CHU_BAN_CHEP.txt	results/NOTE_COPY.txt
+file	results/tang_dg/bs1208/vm_vua50_1219_sao/dau_vao_tmp_cd_sc/kq_all.json	results/results_all.json
+file	results/tang_dg/bs1208/vm_vua50_1219_sao/kq.json	results/results.json
+file	results/tang_dg/bs1208/vm_vua50_1219_sao/kq_v2.json	results/results_v2.json
+file	results/tang_dg/u5tv/KET_QUA_DAY_DU.json	results/RESULT_FULL.json
+file	rules/DONG_BANG_LuatSuThat_v1_2.txt	rules/FROZEN_Fact_rules_v1_2.txt
+file	rules/luat_su_that_dong_vat_v1_2_20261111.json	rules/fact_rules_animal_v1_2_20261111.json
+file	rules/luat_su_that_thuc_vat_v1_2_20261111.json	rules/fact_rules_plant_v1_2_20261111.json
+file	rules/tham_so_quy_uoc_v1_2_20261111.json	rules/convention_params_v1_2_20261111.json
+file	specs/e7mini/dac_ta_e7l.json	scenes/rigid_box/spec_e7l.json
+file	specs/e7mini/dac_ta_e7mini_tl0.65.json	scenes/housings/spec_e7mini_scale0.65.json
+file	specs/e7mini/dac_ta_vomay_tl0.65.json	scenes/housings/spec_ch_scale0.65.json
+file	specs/ma3/tao_dac_ta_v12.py	scenes/cells/make_specs_v12.py
+file	specs/n14/chon.json	scenes/segmented/selection.json
+file	specs/n14/chon_te_bao.csv	scenes/segmented/selection_cells.csv
+file	specs/n14/chuan_bi_n14.py	scenes/segmented/prep_n14_container.py
+file	specs/n14/dac_ta/dong_vat_n14_593409.json	scenes/segmented/animal_n14_593409.json
+file	specs/n14/dac_ta/dong_vat_n14_707681.json	scenes/segmented/animal_n14_707681.json
+file	specs/n14/dac_ta/dong_vat_n14_798836.json	scenes/segmented/animal_n14_798836.json
+file	specs/n14/dac_ta/dong_vat_n14_989830.json	scenes/segmented/animal_n14_989830.json
+file	specs/n14/dac_ta/dong_vat_n14_997092.json	scenes/segmented/animal_n14_997092.json
+file	specs/n14_moi/CHON_MOI.json	scenes/segmented/SELECTION_NEW.json
+file	specs/n14_moi/KIEM_TAI_LAP.json	scenes/segmented/CHECK_REPRODUCE.json
+file	specs/n14_moi/dac_ta/dong_vat_n14_303700.json	scenes/segmented/animal_n14_303700.json
+file	specs/n14_moi/dac_ta/dong_vat_n14_322164.json	scenes/segmented/animal_n14_322164.json
+file	specs/n14_moi/dac_ta/dong_vat_n14_331319.json	scenes/segmented/animal_n14_331319.json
+file	specs/n14_moi/dac_ta/dong_vat_n14_374316.json	scenes/segmented/animal_n14_374316.json
+file	specs/n14_moi/dac_ta/dong_vat_n14_384606.json	scenes/segmented/animal_n14_384606.json
+file	specs/n14_moi/dac_ta/dong_vat_n14_570220.json	scenes/segmented/animal_n14_570220.json
+file	specs/n14_moi/dac_ta/dong_vat_n14_634708.json	scenes/segmented/animal_n14_634708.json
+file	specs/n14_moi/dac_ta/dong_vat_n14_688132.json	scenes/segmented/animal_n14_688132.json
+file	specs/n14_moi/dac_ta/dong_vat_n14_704305.json	scenes/segmented/animal_n14_704305.json
+file	specs/n14_moi/dac_ta/dong_vat_n14_730334.json	scenes/segmented/animal_n14_730334.json
+file	specs/n14_moi/dac_ta/dong_vat_n14_732418.json	scenes/segmented/animal_n14_732418.json
+file	specs/n14_moi/dac_ta/dong_vat_n14_762216.json	scenes/segmented/animal_n14_762216.json
+file	specs/n14_moi/dac_ta/dong_vat_n14_894720.json	scenes/segmented/animal_n14_894720.json
+file	specs/n14_moi/dac_ta/dong_vat_n14_987538.json	scenes/segmented/animal_n14_987538.json
+file	specs/n14_moi/dac_ta/dong_vat_n14_994480.json	scenes/segmented/animal_n14_994480.json
+file	specs/tang_dg/bs1208/e7/dot1/tao_dac_ta_e7.py	scenes/housings/make_spec_ribbed.py
+file	specs/tang_dg/bs1208/e7l/dau/UOC_MAT_DO.json	scenes/rigid_box/EST_DENSITY.json
+file	specs/tang_dg/bs1208/e7l/ma/tao_dac_ta_e7l.py	scenes/rigid_box/make_spec_rigid_box.py
+file	specs/tang_dg/bs1208/hp/dau/LAMBDA_HP.json	scenes/settings/LAMBDA_NR.json
+file	specs/tang_dg/bs1208/hp/dau/S6_CHON.json	scenes/settings/S6_SELECTION.json
+file	specs/tang_dg/bs1208/hp/dau/VONG_D5.json	scenes/settings/ROUND_D5.json
+file	specs/tang_dg/bs1208/hp/dau/VONG_K10.json	scenes/settings/ROUND_K10.json
+file	specs/tang_dg/bs1208/hp/dau/VONG_S7.json	scenes/settings/ROUND_S7.json
+file	specs/tang_dg/bs1208/pf/dau/CHON_TE_BAO_MOI.json	scenes/segmented/SELECTION_CELLS_NEW.json
+file	specs/tang_dg/bs1208/pf/dau/MAT_DO_MOI.json	scenes/segmented/DENSITY_NEW.json
+file	specs/tang_dg/bs1208/pf/ma/chuan_bi_n14_moi.py	scenes/segmented/prep_allen15_container.py
+file	specs/tang_dg/bs1208/pf/ma/dung_n14_moi.py	scenes/segmented/build_allen15_cells.py
+file	specs/tang_dg/bs1208/pf/ma/kiem_te_bao_da_dung.py	scenes/segmented/select_allen15_cells.py
+file	specs/tang_dg/bs1208/pf/ma/mat_do_n14_moi.py	scenes/segmented/allen15_organelle_counts.py
+file	specs/tang_dg/bs1208/pf/ma/ve_te_bao_moi.py	scenes/segmented/plot_allen15_cells.py
+file	specs/tang_dg/bs1208/tao_dac_ta_bs.py	scenes/cells/make_spec_k10.py
+file	specs/tang_dg/bs1208/tbtong/dau/VONG.json	scenes/cells/ROUND.json
+file	specs/tang_dg/bs1208/tbtong/ma/tao_dac_ta_k09.py	scenes/cells/make_spec_k09.py
+file	specs/tang_dg/bs1208/vomay/dau/UOC_MAT_DO.json	scenes/housings/EST_DENSITY.json
+file	specs/tang_dg/bs1208/vomay/dau/VONG_VM.json	scenes/housings/ROUND_CH.json
+file	specs/tang_dg/bs1208/vomay/ma/tao_dac_ta_vomay.py	scenes/housings/make_spec_ch.py
+file	specs/tang_dg/u5tv/sa_chon.json	scenes/settings/sa_selection.json
+file	specs/v12/TRUY_VET_v12.json	scenes/cells/TRACE_v12.json
+file	specs/v12/dong_vat_v12.json	scenes/cells/animal_v12.json
+file	specs/v12/dong_vat_v12_khe0.8.json	scenes/cells/animal_v12_gap0.8.json
+file	specs/v12/dong_vat_v12_khe0.8_L1000.json	scenes/cells/animal_v12_gap0.8_L1000.json
+file	specs/v12/dong_vat_v12_khe0.8_L300.json	scenes/cells/animal_v12_gap0.8_L300.json
+file	specs/v12/dong_vat_v12_khe0.9.json	scenes/cells/animal_v12_gap0.9.json
+file	specs/v12/dong_vat_v12_khe1.0.json	scenes/cells/animal_v12_gap1.0.json
+file	specs/v12/thuc_vat_v12.json	scenes/cells/plant_v12.json
+kept	BAT	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	BAT_CHUA	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	BS	(string constant (data, key, label or exec namespace))
+kept	BS8	(used on a module or object of the run version loaded from the server tree)
+kept	CAM_NHO	(string constant (data, key, label or exec namespace))
+kept	CANH	(used on a module or object of the run version loaded from the server tree)
+kept	CAP	(string constant (data, key, label or exec namespace))
+kept	CHINH	(used on a module or object of the run version loaded from the server tree)
+kept	CHUA	(string constant (data, key, label or exec namespace))
+kept	CO_L0	(string constant (data, key, label or exec namespace))
+kept	CR	(string constant (data, key, label or exec namespace))
+kept	CUCBO	(string constant (data, key, label or exec namespace))
+kept	CUC_BO_MAX	(string constant (data, key, label or exec namespace))
+kept	Canh	(used on a module or object of the run version loaded from the server tree)
+kept	ChiTiet	(used on a module or object of the run version loaded from the server tree)
+kept	DAT	(string constant (data, key, label or exec namespace))
+kept	DAY_ER_UM	(string constant (data, key, label or exec namespace))
+kept	DINH_NGHIA_MEM	(string constant (data, key, label or exec namespace))
+kept	DL	(used on a module or object of the run version loaded from the server tree)
+kept	DL_RAW_OLD	(string constant (data, key, label or exec namespace))
+kept	DL_SB_OLD	(string constant (data, key, label or exec namespace))
+kept	DOC_LAP_BS	(string constant (data, key, label or exec namespace))
+kept	DON	(string constant (data, key, label or exec namespace))
+kept	DP	(string constant (data, key, label or exec namespace))
+kept	DT_GOC	(used on a module or object of the run version loaded from the server tree)
+kept	DUNG_SAI_44B	(string constant (data, key, label or exec namespace))
+kept	DUNG_SAI_KHOANG	(string constant (data, key, label or exec namespace))
+kept	EPS_GIAO_SAU	(string constant (data, key, label or exec namespace))
+kept	GAN_MD5	(used on a module or object of the run version loaded from the server tree)
+kept	GAN_TEP	(used on a module or object of the run version loaded from the server tree)
+kept	G_dem	(string constant (data, key, label or exec namespace))
+kept	HE_SO	(used on a module or object of the run version loaded from the server tree)
+kept	HO	(used on a module or object of the run version loaded from the server tree)
+kept	HT	(string constant (data, key, label or exec namespace))
+kept	KCL_LON	(string constant (data, key, label or exec namespace))
+kept	KCL_NN	(string constant (data, key, label or exec namespace))
+kept	KHOI1	(used on a module or object of the run version loaded from the server tree)
+kept	KHUON	(string constant (data, key, label or exec namespace))
+kept	KIEM	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	KQ	(string constant (data, key, label or exec namespace))
+kept	LO	(string constant (data, key, label or exec namespace))
+kept	LUAT_MAT	(used on a module or object of the run version loaded from the server tree)
+kept	LUAT_MAT_MAC_DINH	(used on a module or object of the run version loaded from the server tree)
+kept	LUAT_MEM	(used on a module or object of the run version loaded from the server tree)
+kept	Luoi	(used on a module or object of the run version loaded from the server tree)
+kept	MATS	(string constant (data, key, label or exec namespace))
+kept	MA_LAI	(used on a module or object of the run version loaded from the server tree)
+kept	MA_LOG	(used on a module or object of the run version loaded from the server tree)
+kept	MD_KHOANG_MAX	(string constant (data, key, label or exec namespace))
+kept	MD_TI_LE_TIA	(string constant (data, key, label or exec namespace))
+kept	MIEN_MC	(string constant (data, key, label or exec namespace))
+kept	MIEN_PH	(string constant (data, key, label or exec namespace))
+kept	MIEN_T	(string constant (data, key, label or exec namespace))
+kept	M_lon	(string constant (data, key, label or exec namespace))
+kept	NGOAI	(string constant (data, key, label or exec namespace))
+kept	NG_12B_TRON	(string constant (data, key, label or exec namespace))
+kept	NG_45D_TI_LE	(string constant (data, key, label or exec namespace))
+kept	NG_46D_CAU	(string constant (data, key, label or exec namespace))
+kept	NG_48A_GOC	(string constant (data, key, label or exec namespace))
+kept	NG_CONG_43B	(string constant (data, key, label or exec namespace))
+kept	NG_DAC_VO	(string constant (data, key, label or exec namespace))
+kept	NG_DET_43B	(string constant (data, key, label or exec namespace))
+kept	NHANH	(used on a module or object of the run version loaded from the server tree)
+kept	NS	(used on a module or object of the run version loaded from the server tree)
+kept	NS_THEM	(used on a module or object of the run version loaded from the server tree)
+kept	NTR	(string constant (data, key, label or exec namespace))
+kept	N_DANH_GIA	(string constant (data, key, label or exec namespace))
+kept	Nhom	(string constant (data, key, label or exec namespace))
+kept	PP	(used on a module or object of the run version loaded from the server tree)
+kept	PP_THEM	(used on a module or object of the run version loaded from the server tree)
+kept	RNL	(string constant (data, key, label or exec namespace))
+kept	R_DONG_MAX2	(string constant (data, key, label or exec namespace))
+kept	SAU_SAU_MAX	(string constant (data, key, label or exec namespace))
+kept	SH	(string constant (data, key, label or exec namespace))
+kept	S_CN	(string constant (data, key, label or exec namespace))
+kept	S_MAT	(string constant (data, key, label or exec namespace))
+kept	S_NL	(string constant (data, key, label or exec namespace))
+kept	S_NN	(string constant (data, key, label or exec namespace))
+kept	S_THEM	(used on a module or object of the run version loaded from the server tree)
+kept	TB	(used on a module or object of the run version loaded from the server tree)
+kept	TEN_K	(string constant (data, key, label or exec namespace))
+kept	TG	(used on a module or object of the run version loaded from the server tree)
+kept	THONG_KE	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	THUOC	(string constant (data, key, label or exec namespace))
+kept	TIEP_XUC_UM	(string constant (data, key, label or exec namespace))
+kept	TRONGS	(string constant (data, key, label or exec namespace))
+kept	TRUOT	(string constant (data, key, label or exec namespace))
+kept	TVS	(used on a module or object of the run version loaded from the server tree)
+kept	TV_GOC_THANG	(string constant (data, key, label or exec namespace))
+kept	TV_GOLGI_GAN_NHAN	(string constant (data, key, label or exec namespace))
+kept	TV_GOLGI_SO_VUNG	(prefix filter 'TV_' over globals()/locals())
+kept	TV_GOLGI_TI_LE_GAN	(prefix filter 'TV_' over globals()/locals())
+kept	TV_HOP_BO	(prefix filter 'TV_' over globals()/locals())
+kept	TV_KB_BUOC	(prefix filter 'TV_' over globals()/locals())
+kept	TV_KB_DELTA	(prefix filter 'TV_' over globals()/locals())
+kept	TV_KB_THIEU_TOI_DA	(string constant (data, key, label or exec namespace))
+kept	TV_KE_NHAU	(string constant (data, key, label or exec namespace))
+kept	TV_LECH_CHONG	(string constant (data, key, label or exec namespace))
+kept	TV_MD_TIA	(string constant (data, key, label or exec namespace))
+kept	TV_NEP_SAU	(string constant (data, key, label or exec namespace))
+kept	TV_NG_CAU	(string constant (data, key, label or exec namespace))
+kept	TV_NG_LOI	(string constant (data, key, label or exec namespace))
+kept	TV_NG_TRON_DIA	(string constant (data, key, label or exec namespace))
+kept	TV_PHANG	(string constant (data, key, label or exec namespace))
+kept	TV_SA	(prefix filter 'TV_' over globals()/locals())
+kept	TV_SAI_LOAI_DU	(prefix filter 'TV_' over globals()/locals())
+kept	TV_SO_MAT_RAI	(prefix filter 'TV_' over globals()/locals())
+kept	TV_TAIL	(prefix filter 'TV_' over globals()/locals())
+kept	TV_THAU_KINH	(prefix filter 'TV_' over globals()/locals())
+kept	TV_TIEP_XUC	(prefix filter 'TV_' over globals()/locals())
+kept	TV_TOL_ER	(string constant (data, key, label or exec namespace))
+kept	TV_TOL_HOP	(string constant (data, key, label or exec namespace))
+kept	TV_TOL_KHE_LAP	(string constant (data, key, label or exec namespace))
+kept	TV_TOL_THE_TICH_HOP	(string constant (data, key, label or exec namespace))
+kept	T_KHE	(used on a module or object of the run version loaded from the server tree)
+kept	T_NHO	(string constant (data, key, label or exec namespace))
+kept	VANH	(string constant (data, key, label or exec namespace))
+kept	VN	(string constant (data, key, label or exec namespace))
+kept	V_goc	(string constant (data, key, label or exec namespace))
+kept	V_loi	(string constant (data, key, label or exec namespace))
+kept	_LUOI	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	_LUOI_MESH	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	_LuoiGPU	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	_TB	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	_bam	(string constant (data, key, label or exec namespace))
+kept	_cam_chia	(string constant (data, key, label or exec namespace))
+kept	_cam_chiaU	(string constant (data, key, label or exec namespace))
+kept	_day	(string constant (data, key, label or exec namespace))
+kept	_dp_bang	(string constant (data, key, label or exec namespace))
+kept	_dp_giai_he	(string constant (data, key, label or exec namespace))
+kept	_dp_hang_nho	(string constant (data, key, label or exec namespace))
+kept	_dp_khe	(string constant (data, key, label or exec namespace))
+kept	_dp_lon	(string constant (data, key, label or exec namespace))
+kept	_dp_tk	(string constant (data, key, label or exec namespace))
+kept	_dp_to_mau	(string constant (data, key, label or exec namespace))
+kept	_goc	(string constant (data, key, label or exec namespace))
+kept	_gom	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	_kt	(string constant (data, key, label or exec namespace))
+kept	_phan_loai_1	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	_phan_loai_gpu	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	_phat_nho_dp	(string constant (data, key, label or exec namespace))
+kept	_tang_toc_da_cai	(string constant (data, key, label or exec namespace))
+kept	_tau_nho	(string constant (data, key, label or exec namespace))
+kept	_tep	(string constant (data, key, label or exec namespace))
+kept	a_nho	(string constant (data, key, label or exec namespace))
+kept	ban_kinh_bao	(used on a module or object of the run version loaded from the server tree)
+kept	bang_	(string constant (data, key, label or exec namespace))
+kept	bao	(string constant (data, key, label or exec namespace))
+kept	bao_cap_nhat	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	bao_min	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	bat_dong	(string constant (data, key, label or exec namespace))
+kept	bien	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	bp	(string constant (data, key, label or exec namespace))
+kept	bp_	(string constant (data, key, label or exec namespace))
+kept	bu	(string constant (data, key, label or exec namespace))
+kept	buoc	(used on a module or object of the run version loaded from the server tree)
+kept	ca	(string constant (data, key, label or exec namespace))
+kept	cach_hieu	(string constant (data, key, label or exec namespace))
+kept	cam	(string constant (data, key, label or exec namespace))
+kept	can	(string constant (data, key, label or exec namespace))
+kept	canh_bao	(string constant (data, key, label or exec namespace))
+kept	cap_nhat	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	cap_nhom	(string constant (data, key, label or exec namespace))
+kept	cb	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	chac_loai	(string constant (data, key, label or exec namespace))
+kept	chac_ngoai	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	chac_trong	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	chi_mo_ta	(string constant (data, key, label or exec namespace))
+kept	cho	(string constant (data, key, label or exec namespace))
+kept	chon_o	(used on a module or object of the run version loaded from the server tree)
+kept	chua_1_diem	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	chua_diem	(string constant (data, key, label or exec namespace))
+kept	chuan_bi	(string constant (data, key, label or exec namespace))
+kept	co_va_cham_cat_tia	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	co_va_cham_cpu	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	co_va_cham_gpu	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	con	(string constant (data, key, label or exec namespace))
+kept	con_hieu	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	cong_b	(string constant (data, key, label or exec namespace))
+kept	cuoi	(string constant (data, key, label or exec namespace))
+kept	dai_truc_giua	(string constant (data, key, label or exec namespace))
+kept	danh_sach	(used on a module or object of the run version loaded from the server tree)
+kept	dat_dau	(used on a module or object of the run version loaded from the server tree)
+kept	dau	(string constant (data, key, label or exec namespace))
+kept	dau_chinh_xac	(used on a module or object of the run version loaded from the server tree)
+kept	day_du	(string constant (data, key, label or exec namespace))
+kept	de_xuat	(string constant (data, key, label or exec namespace))
+kept	dich	(string constant (data, key, label or exec namespace))
+kept	diem	(method of a stub object for the run builder (checker/tang_dg/bs1208/dp/ma/kiem_dp_cpu.py))
+kept	diem_moi_va_trong	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	dien_tich_cham	(string constant (data, key, label or exec namespace))
+kept	dinh_nghia_khuon	(used on a module or object of the run version loaded from the server tree)
+kept	doc	(string constant (data, key, label or exec namespace))
+kept	doc_lap	(string constant (data, key, label or exec namespace))
+kept	doclap	(string constant (data, key, label or exec namespace))
+kept	dong_y	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	ds	(string constant (data, key, label or exec namespace))
+kept	du_phong	(string constant (data, key, label or exec namespace))
+kept	du_phong_the_tich	(string constant (data, key, label or exec namespace))
+kept	dung	(string constant (data, key, label or exec namespace))
+kept	dung_gpu	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	dung_som	(string constant (data, key, label or exec namespace))
+kept	gc_K_kiem	(used on a module or object of the run version loaded from the server tree)
+kept	ghi	(string constant (data, key, label or exec namespace))
+kept	ghi_json	(used on a module or object of the run version loaded from the server tree)
+kept	giao	(string constant (data, key, label or exec namespace))
+kept	gop	(string constant (data, key, label or exec namespace))
+kept	gpu_con	(string constant (data, key, label or exec namespace))
+kept	hang	(string constant (data, key, label or exec namespace))
+kept	ho	(used on a module or object of the run version loaded from the server tree)
+kept	hp_cu	(string constant (data, key, label or exec namespace))
+kept	idx_co_dinh	(string constant (data, key, label or exec namespace))
+kept	k_chon	(string constant (data, key, label or exec namespace))
+kept	kc	(string constant (data, key, label or exec namespace))
+kept	kc2_diem	(used on a module or object of the run version loaded from the server tree)
+kept	kc_mat_mat	(string constant (data, key, label or exec namespace))
+kept	kd	(string constant (data, key, label or exec namespace))
+kept	kd_D4	(used on a module or object of the run version loaded from the server tree)
+kept	ket	(used on a module or object of the run version loaded from the server tree)
+kept	ket_qua	(string constant (data, key, label or exec namespace))
+kept	ket_thuc	(used on a module or object of the run version loaded from the server tree)
+kept	kh	(string constant (data, key, label or exec namespace))
+kept	khac	(string constant (data, key, label or exec namespace))
+kept	khe_mang	(string constant (data, key, label or exec namespace))
+kept	khe_nn	(string constant (data, key, label or exec namespace))
+kept	khong_dat	(string constant (data, key, label or exec namespace))
+kept	khop	(string constant (data, key, label or exec namespace))
+kept	kiem_inp	(string constant (data, key, label or exec namespace))
+kept	kiem_khop	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	kl	(string constant (data, key, label or exec namespace))
+kept	kq_cu	(string constant (data, key, label or exec namespace))
+kept	lap_max	(string constant (data, key, label or exec namespace))
+kept	lay_luoi	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	lay_max	(name of the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	lech	(string constant (data, key, label or exec namespace))
+kept	lech_max	(string constant (data, key, label or exec namespace))
+kept	lenh_cal	(used on a module or object of the run version loaded from the server tree)
+kept	lenh_day_du	(string constant (data, key, label or exec namespace))
+kept	lenh_tu	(used on a module or object of the run version loaded from the server tree)
+kept	loai_hinh	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	loc_diem_tu_do	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	loi_chan	(string constant (data, key, label or exec namespace))
+kept	loi_luoi	(string constant (data, key, label or exec namespace))
+kept	luat_n14	(string constant (data, key, label or exec namespace))
+kept	luon	(string constant (data, key, label or exec namespace))
+kept	luot	(string constant (data, key, label or exec namespace))
+kept	luu	(attribute of a stub object for the run builder (checker/tang_dg/bs1208/dp/ma/kiem_dp_cpu.py))
+kept	m_tv	(string constant (data, key, label or exec namespace))
+kept	mang_luoi_dung	(name of the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	mem_trong	(used on a module or object of the run version loaded from the server tree)
+kept	min_khoang_cach	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	mot	(string constant (data, key, label or exec namespace))
+kept	n_vp	(string constant (data, key, label or exec namespace))
+kept	nguoc_c	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	nguoc_k	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	nh	(string constant (data, key, label or exec namespace))
+kept	out_cu	(string constant (data, key, label or exec namespace))
+kept	out_moi	(string constant (data, key, label or exec namespace))
+kept	pha	(string constant (data, key, label or exec namespace))
+kept	phang	(string constant (data, key, label or exec namespace))
+kept	phat_nho_u5	(string constant (data, key, label or exec namespace))
+kept	phi_cam	(string constant (data, key, label or exec namespace))
+kept	phi_khung	(string constant (data, key, label or exec namespace))
+kept	phi_vo	(string constant (data, key, label or exec namespace))
+kept	phu	(string constant (data, key, label or exec namespace))
+kept	phuong_phap	(string constant (data, key, label or exec namespace))
+kept	pl	(string constant (data, key, label or exec namespace))
+kept	pn	(string constant (data, key, label or exec namespace))
+kept	sai	(string constant (data, key, label or exec namespace))
+kept	sau	(string constant (data, key, label or exec namespace))
+kept	so_he	(string constant (data, key, label or exec namespace))
+kept	so_khoi	(string constant (data, key, label or exec namespace))
+kept	so_mat_tu_cat	(string constant (data, key, label or exec namespace))
+kept	song	(used on a module or object of the run version loaded from the server tree)
+kept	tai	(used on a module or object of the run version loaded from the server tree)
+kept	tai_cao	(string constant (data, key, label or exec namespace))
+kept	tai_dat	(used on a module or object of the run version loaded from the server tree)
+kept	tat_ca	(string constant (data, key, label or exec namespace))
+kept	tb	(string constant (data, key, label or exec namespace))
+kept	ten_d	(string constant (data, key, label or exec namespace))
+kept	tham_chieu	(string constant (data, key, label or exec namespace))
+kept	the_tich	(string constant (data, key, label or exec namespace))
+kept	thong_tin	(string constant (data, key, label or exec namespace))
+kept	thongke	(string constant (data, key, label or exec namespace))
+kept	thu_zombie	(used on a module or object of the run version loaded from the server tree)
+kept	tia_duoc	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	tien	(string constant (data, key, label or exec namespace))
+kept	tieu_chi	(string constant (data, key, label or exec namespace))
+kept	tl_	(string constant (data, key, label or exec namespace))
+kept	tot	(string constant (data, key, label or exec namespace))
+kept	trong_hop	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	trung_hinh	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	truoc	(string constant (data, key, label or exec namespace))
+kept	truong	(string constant (data, key, label or exec namespace))
+kept	truot_tach	(string constant (data, key, label or exec namespace))
+kept	tv_T	(used on a module or object of the run version loaded from the server tree)
+kept	tv_luat	(string constant (data, key, label or exec namespace))
+kept	u5_a_nua	(attribute stub for the run builder (checker/tang_dg/bs1208/dp/ma/kiem_dp_cpu.py))
+kept	u5_kappa_mong	(attribute stub for the run builder (checker/tang_dg/bs1208/dp/ma/kiem_dp_cpu.py))
+kept	u5_tam	(attribute stub for the run builder (checker/tang_dg/bs1208/dp/ma/kiem_dp_cpu.py))
+kept	u_nhiet	(string constant (data, key, label or exec namespace))
+kept	un	(string constant (data, key, label or exec namespace))
+kept	un_p_nhay	(string constant (data, key, label or exec namespace))
+kept	uoc	(string constant (data, key, label or exec namespace))
+kept	vet	(string constant (data, key, label or exec namespace))
+kept	vong	(string constant (data, key, label or exec namespace))
+kept	vong_tu_lenh	(used on a module or object of the run version loaded from the server tree)
+kept	vua	(string constant (data, key, label or exec namespace))
+kept	wilcoxon_chinh_xac	(used on a module or object of the run version loaded from the server tree)
+kept	xau	(string constant (data, key, label or exec namespace))
+kept	xuoi_c	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)
+kept	xuoi_k	(defined in the verbatim file external_baselines/cellpack_ngoai/cellpack_gpu/ban/v4_gpu_tang_toc.py)

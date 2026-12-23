@@ -1,0 +1,59 @@
+# FROZEN checker v3 (release copy).
+# Frozen on the compute server on 2026-11-15 09:03:51 (server time); the md5 of every section-A file was re-verified (16/16) on
+# 2026-11-15 and 2026-11-16. This copy lists the same files under their repository paths, with the md5 of the released files.
+# The run version of this list (Vietnamese, server paths, internal review notes, files that are not part of this release) is
+# traceable through CODE_EQUIVALENCE.tsv (row checker/FROZEN_CHECKER_V3.txt: run_md5, server_path).
+# Section A is checked by checker/score_batch_sanitized.sh and checker/score_batch_repaired.sh: from the repository root,
+# md5sum -c on the md5 lines of section A, which must number exactly 16.
+
+## A. Files used when SCORING (path score_batch.sh -> score_one.py -> check_v3 / check_v2 / check_plant / measure_template / check_speedup), md5
+476405d8f455442feed692e6de72c0ed  checker/check_v3.py
+fc18115d2c4b33fd39c51192d97259eb  checker/check_v2.py
+e03a39cd775d1d9d391bdfb0253ef1aa  checker/check_plant.py
+b81b99fc3c09857b5f4acb9cd3921d74  checker/rules_v12.py
+c3b370dbe8c63a7889094248b129473d  checker/measure_template.py
+b27143aaab22779c0b3faafc7da81dc7  checker/check_speedup.py
+c47d374854ec22467ddff0d615be4555  checker/score_one.py
+f67cb47351fe9766e2cb4bd4055c7118  checker/score_batch.sh
+a531c68b437f68198596911d64e72cfd  checker/make_blind_copy.py
+2486ce3cc19ea627f99b80286be6d9a5  checker/rules_v41.json
+5e9fb8e591188faf93a6bc22bd20e8ee  checker/rules_plant_v14_text.json
+eed4f1b5c102ac2030f9c1dd85b06d29  checker/rules_v12/fact_rules_animal_v1_2_20261111.json
+c22f015563b13b4c6755afe47b25af9c  checker/rules_v12/fact_rules_plant_v1_2_20261111.json
+b08aa1bd0b8d0a3eb50eb3dfc9b119a4  checker/rules_v12/convention_params_v1_2_20261111.json
+67347f373cd39ea7fd53e236a44797f3  checker/rules_v12/template_plant_supp_v1_2_20261111.json
+49d82e0eb573a185b29de91c2ef75cb3  checker/run_gpu.sh
+
+AI templates (read by measure_template.py through rules_v12/template_plant_supp_v1_2_20261111.json; sha256 checked at run time;
+paths on the compute server, relative to the parent of the project root; not part of this release):
+sha256 b847e0a3c32db7e43b8d2f6570597ee829197c7b1d67fcd14b114f499e6f1b18  ch3_tebao_dep/ai/khuon_tv/peroxisome__hinh2__g6.0__s2.npz
+sha256 784c1b72a6c4913963e474bf30d595bc4e6f6a5d64fe091d0499ebf28c82726e  ch3_tebao_dep/ai/khuon_tv/peroxisome__hinh__g3.5__s1.npz
+sha256 7303b6b1edd1ccf2ed6327305f46d6c3ede88c23e3bc3c86b86344f61a178ce1  ch3_tebao_dep/ai/khuon_tv/peroxisome__hinh__g6.0__s1.npz
+sha256 78548c376bc448369a0db3c5bfc628d7f16e767f4e5e3d9815fe8de6441ec040  ch3_tebao_dep/ai/khuon_tv/peroxisome__sgk__g3.5__s2.npz
+sha256 d70c52c262e070f0df5ee374dad2dee7673ae403f9d4dff091dc38c11ee36042  ch3_tebao_dep/ai/khuon_tv/peroxisome__sgk__g6.0__s1.npz
+sha256 2240112116f48e85e3e43402a7609402e91d969a480b530a8e670876eb49a2cf  ch3_tebao_dep/ai/khuon_tv/peroxisome__sgk__g6.0__s2.npz
+sha256 92d94d0a714bc08f764a52bb5c55a6d569dacd0d9b6a98a512e415e33a35893d  ch3_tebao_dep/ai/khuon_tv/peroxisome__sinh_hinh__g3.5__s1.npz
+sha256 e9928833d64dfd490b463d13e78c290d6b10f4e79e543fff766f2b902e8729eb  ch3_tebao_dep/ai/khuon_tv/peroxisome__sinh_hinh__g3.5__s2.npz
+sha256 a310231a370da88876bcdb382d3d60e28d2fd03e68c6f66bee2a5b7985579dca  ch3_tebao_dep/ai/khuon_tv/peroxisome__sinh_hinh__g6.0__s1.npz
+sha256 88d3054efd0ec0e6dfb28c8e730d834e51c3f4e2f8ce70910c290e9008ff132b  ch3_tebao_dep/ai/khuon_tv/nhan_s1.npz
+sha256 99902537a35519452e89612ab7cd0e3c66287a13faee384a6c739a3f3670bdb9  ch3_tebao_dep/ai/khuon_tv/nhan_s4.npz
+sha256 019a4a67e3adf5aa34abb735d07a77e34c06cc92dc865f6ab3a9d30c91ebb4dc  ch3_tebao_dep/ai/khuon_tv/ti_the_s1.npz
+sha256 257046147cc70b7bc84063aa2df77dc73cca510a3af2e56326b8bdf19bc0fefa  ch3_tebao_dep/ai/khuon_tv/ti_the_s2.npz
+sha256 7e4c984ea79b2f8232829c1eca3b96c5bf23f62a2c40bb73daf450d03c84958e  ch3_tebao_dep/ai/khuon_tv/ti_the_s4.npz
+
+## B. Auxiliary files (not on the scoring path; for reference), md5
+bfaa29527a43f7638d0cdddc9a6b646c  checker/rules_v12/template_supp_atlas_v1_2_20261112.json
+(4 more files of the run version are not part of this release.)
+
+## C. Code and results of the mutation gate
+(28 files of the run version; none is part of this release.)
+
+## D. Environment (compute server)
+python 3.11.16 (conda environment b2demo)
+numpy 2.4.6
+scipy 1.17.1
+trimesh 5.1.0
+manifold3d (version not recorded)
+igl (version not recorded)
+torch 2.11.0+cu128
+skimage 0.26.0

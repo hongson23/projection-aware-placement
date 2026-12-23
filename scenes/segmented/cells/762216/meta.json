@@ -1,0 +1,85 @@
+{
+ "tang": 0,
+ "CellId": "762216",
+ "structure_name": "SLC25A17",
+ "PlateId": "3500002422",
+ "FOVId": "147934",
+ "crop_seg": "crop_seg/f9dba95f58193d1453710344a7fce334df789bc63b90aee7625fd13156bffd7c_segmentation.ome.tif",
+ "nguon": "Allen Cell Explorer hiPSC single-cell image dataset (allencell.org; trích dẫn theo Citation Policy)",
+ "vx_um": 0.108333,
+ "tam_hop_bao_goc_um_xyz": [
+  16.9819345882988,
+  12.217538148273468,
+  6.22913303598404
+ ],
+ "ext_um": [
+  25.290003780738832,
+  15.71622202544403,
+  10.399939071968078
+ ],
+ "NV": [
+  170,
+  116,
+  86
+ ],
+ "AV": [
+  15.2734375,
+  10.421875,
+  7.7265625
+ ],
+ "so_nut": 1695920,
+ "mesh_mang": {
+  "kin_nuoc": true,
+  "nhat_quan_chieu": true,
+  "the_tich_um3": 1320.5987960739617,
+  "so_mat": 191156,
+  "euler": 2,
+  "dien_tich_um2": 810.8686847670454
+ },
+ "mesh_nhan": {
+  "kin_nuoc": true,
+  "nhat_quan_chieu": true,
+  "the_tich_um3": 414.82575308741644,
+  "so_mat": 75970,
+  "euler": 2,
+  "dien_tich_um2": 311.3390522209566
+ },
+ "so_khoi_mc": [
+  1,
+  2
+ ],
+ "doc_roi_rac_max": [
+  1.000001326851223,
+  1.000001326851223,
+  1.000001326851223,
+  1.0,
+  1.0000026537024456,
+  1.0000026537024456
+ ],
+ "V_kha_dung_um3": 90.9529013633728,
+ "V_kha_dung_D4_um3": 2421.0168991088867,
+ "rho": 0.03756805720639546,
+ "so_ti_the": 11,
+ "so_lysosome": 4,
+ "nhan_goc_um": [
+  -1.16796875,
+  0.71875,
+  -0.44921875
+ ],
+ "nhan_S_um": 7.581309622717269,
+ "nhan_r_trong_um": 2.8763604164123535,
+ "khe_nhan_mang": {
+  "min_um": 0.01572234358224664,
+  "p1_um": 0.19607728736676525,
+  "trung_vi_um": 1.2721493882454766,
+  "dien_tich_duoi_0.1796875": 0.007698101619975785,
+  "dien_tich_duoi_0.5": 0.11489717486927964,
+  "dien_tich_duoi_1.0": 0.3659119429034652,
+  "dien_tich_duoi_2.5": 0.9319984772965033,
+  "nhan_ngoai_mang_dinh": 0,
+  "cham": true
+ },
+ "V_te_bao_chat_um3": 905.7730429865453,
+ "giay": 128.4,
+ "md5_sdf": "deccf84aa1d923b69dd3f8e4f84cc544"
+}

@@ -1,0 +1,41 @@
+--- parpack_plant.py
++++ dr_plant.py
+@@ -62,5 +62,4 @@
+ ap.add_argument("--sa_reloc_M", type=int, default=8, help="HP-R: number of candidate poses mau_tu_the per relocation step (all counted in the budget)")
+ ap.add_argument("--sa_reloc_C", type=float, default=20.0, help="HP-R: refresh D̂ when the small-stage penalty evaluations since the last refresh ≥ C·n (each refresh counts n)")
+-ap.add_argument("--sa_reloc_weight", choices=["dhat", "phat"], default="dhat", help="A2: weight for choosing parts to relocate: dhat = (D̂ − h1)₊ (HP-R); phat = the part's current hard penalty")
+ ap.add_argument("--un_p_nhay", type=float, default=0.0, help="SA-J: probability that a small-part proposal is a long jump (new pose from mau_tu_the, like PLACE's reset); 0 = off")
+ ap.add_argument("--sa_large_frac", type=float, default=0.2, help="u_nhiet (SA): budget fraction per configuration for large parts")
+@@ -903,5 +902,4 @@
+             Dn = Dn.scatter_reduce(0, ii, into, "amax")
+     return Dn
+-def _thr_reloc(): return h1 if ARG.sa_reloc_weight == "dhat" else 0.0
+ def _relocate(a, tn, Rn, t_cand, rbS, mt, nh, gen, slack, Dh, E_hard):
+     assert getattr(ARG, "un_p_nhay", 0.0) == 0.0, "HP-R cannot be used together with SA-J"
+@@ -910,5 +908,5 @@
+     m = int(j.sum()); st["reloc_slot"] = m
+     if m == 0: return a, tn, Rn, jr, st
+-    w = torch.clamp(Dh - _thr_reloc(), min=0.0); mq = min(m, int((w > 0).sum())); st["reloc_khong_ung_vien"] = m - mq
++    w = torch.clamp(Dh - h1, min=0.0); mq = min(m, int((w > 0).sum())); st["reloc_khong_ung_vien"] = m - mq
+     if mq == 0: return a, tn, Rn, jr, st
+     q = torch.multinomial(w, mq, replacement=False, generator=gen); st["reloc_ung_vien"] = mq
+@@ -1046,7 +1044,6 @@
+         T0 = max(_T0(torch.cat(dEs), ARG.sa_p0), ARG.sa_T1); s2["T0"] = T0; t2 = time.time(); vong = 0
+         if ARG.sa_p_reloc > 0:
+-            if ARG.sa_reloc_weight == "dhat": RELOC_PRED = {"Dh": _dhat_small(lon, nh, t_cand, Rc, Pc, M_SMALL)}; COUNTERS["danh_gia"] += n; RELOC_PRED["moc"] = COUNTERS["danh_gia"]
+-            else: RELOC_PRED = {"Dh": E_single(ia, t_cand, Rc, Pc, same=True)[0]}; RELOC_PRED["moc"] = COUNTERS["danh_gia"]; s2["reloc_trong"] = ARG.sa_reloc_weight
+-            s2.update({k_: 0 for k_ in RELOC_KEYS}); s2.update({"reloc_lam_moi_dhat": 1, "reloc_n_duong_dhat": int((RELOC_PRED["Dh"] > _thr_reloc()).sum()), "p_reloc": ARG.sa_p_reloc, "reloc_M": ARG.sa_reloc_M, "reloc_C": ARG.sa_reloc_C})
++            RELOC_PRED = {"Dh": _dhat_small(lon, nh, t_cand, Rc, Pc, M_SMALL)}; COUNTERS["danh_gia"] += n; RELOC_PRED["moc"] = COUNTERS["danh_gia"]
++            s2.update({k_: 0 for k_ in RELOC_KEYS}); s2.update({"reloc_lam_moi_dhat": 1, "reloc_n_duong_dhat": int((RELOC_PRED["Dh"] > h1).sum()), "p_reloc": ARG.sa_p_reloc, "reloc_M": ARG.sa_reloc_M, "reloc_C": ARG.sa_reloc_C})
+         while (vong < ARG.sa_rounds_small) if SA_BY_ROUNDS else (time.time() < t_end):
+             u = vong / ARG.sa_rounds_small if SA_BY_ROUNDS else (time.time() - t2) / max(t_end - t2, 1e-9); Tn = T0 * (ARG.sa_T1 / T0) ** min(u, 1.0)
+@@ -1058,8 +1055,5 @@
+                 s2["nhay_ung_vien"] = s2.get("nhay_ung_vien", 0) + n_cand_; s2["nhay_bo_xung_dot"] = s2.get("nhay_bo_xung_dot", 0) + n_drop_; s2["nhay_de_xuat"] = s2.get("nhay_de_xuat", 0) + int(jk.sum())
+             if ARG.sa_p_reloc > 0:
+-                if COUNTERS["danh_gia"] - RELOC_PRED["moc"] >= ARG.sa_reloc_C * n:
+-                    if ARG.sa_reloc_weight == "dhat": RELOC_PRED["Dh"] = _dhat_small(lon, nh, t_cand, Rc, Pc, M_SMALL); COUNTERS["danh_gia"] += n
+-                    else: RELOC_PRED["Dh"] = E_single(ia, t_cand, Rc, Pc, same=True)[0]
+-                    RELOC_PRED["moc"] = COUNTERS["danh_gia"]; s2["reloc_lam_moi_dhat"] += 1; s2["reloc_n_duong_dhat"] += int((RELOC_PRED["Dh"] > _thr_reloc()).sum())
++                if COUNTERS["danh_gia"] - RELOC_PRED["moc"] >= ARG.sa_reloc_C * n: RELOC_PRED["Dh"] = _dhat_small(lon, nh, t_cand, Rc, Pc, M_SMALL); COUNTERS["danh_gia"] += n; RELOC_PRED["moc"] = COUNTERS["danh_gia"]; s2["reloc_lam_moi_dhat"] += 1; s2["reloc_n_duong_dhat"] += int((RELOC_PRED["Dh"] > h1).sum())
+                 a, tn, Rn, jr, st_r = _relocate(a, tn, Rn, t_cand, rbS, 3 * schedule(u, ARG.sa_step_t) * rbS, nh, gen, slack, RELOC_PRED["Dh"], lambda a_, t_, R_: E_single(a_, t_, R_, diem(t_, R_, Ls[a_]), same=True)[0])
+                 for kr_, vr_ in st_r.items(): s2[kr_] += vr_

@@ -1,0 +1,8 @@
+{
+ "T_HP": 3,
+ "rho_buoc": {
+  "3": 2.7320393781555143,
+  "10": 5.114123670181536
+ },
+ "luat": "T_HP = 10 neu trung vi (giay_T10/giay_cf) <= 4 o 20 lan goi cua G-dp1, nguoc lai 3"
+}

@@ -1,0 +1,1213 @@
+{
+ "phien_ban": "e7mini-co_khi-20261210",
+ "sinh_boi": "e7mini/tao_dac_ta_e7.py",
+ "don_vi": "1 = 10 mm",
+ "pham_vi": "hai tầng: chi tiết cơ khí trong vỏ hộp có gân sàn + trụ vít (cố định)",
+ "vo": {
+  "ten": "vo",
+  "hinh": "hop_gan",
+  "nguon": "E7 (thầy) × 0.65: hộp trong 200×150×100 mm, 4 gân sàn 2×20 mm, 4 trụ vít r 4 mm cao 30 mm (dày gân, bán kính trụ giữ nguyên)",
+  "nua_canh": [
+   6.5,
+   4.875,
+   3.25
+  ],
+  "gan": [
+   {
+    "tam": [
+     0.0,
+     -2.9250000000000003,
+     -2.6
+    ],
+    "nua": [
+     6.5,
+     0.1,
+     0.65
+    ]
+   },
+   {
+    "tam": [
+     0.0,
+     -0.9750000000000001,
+     -2.6
+    ],
+    "nua": [
+     6.5,
+     0.1,
+     0.65
+    ]
+   },
+   {
+    "tam": [
+     0.0,
+     0.9750000000000001,
+     -2.6
+    ],
+    "nua": [
+     6.5,
+     0.1,
+     0.65
+    ]
+   },
+   {
+    "tam": [
+     0.0,
+     2.9250000000000003,
+     -2.6
+    ],
+    "nua": [
+     6.5,
+     0.1,
+     0.65
+    ]
+   }
+  ],
+  "tru": [
+   {
+    "tam": [
+     -6.1,
+     -4.475,
+     0.0
+    ],
+    "r": 0.4,
+    "z": [
+     -3.25,
+     -1.3
+    ]
+   },
+   {
+    "tam": [
+     -6.1,
+     4.475,
+     0.0
+    ],
+    "r": 0.4,
+    "z": [
+     -3.25,
+     -1.3
+    ]
+   },
+   {
+    "tam": [
+     6.1,
+     -4.475,
+     0.0
+    ],
+    "r": 0.4,
+    "z": [
+     -3.25,
+     -1.3
+    ]
+   },
+   {
+    "tam": [
+     6.1,
+     4.475,
+     0.0
+    ],
+    "r": 0.4,
+    "z": [
+     -3.25,
+     -1.3
+    ]
+   }
+  ]
+ },
+ "luoi": {
+  "kieu": "cuc_bo",
+  "h": 0.05
+ },
+ "khuon": [],
+ "thu_vien": {
+  "T": {
+   "co_san": {
+    "chi_tiet": []
+   },
+   "ai": {
+    "tep_mac_dinh": "bo_dung_chung/e7mini/khuon/danh_sach.json",
+    "bien_moi_truong": "DS_E7",
+    "thu_muc": "bo_dung_chung/e7mini/khuon",
+    "tien_to": "ck_",
+    "bo_qua_loai": [],
+    "anh_xa_loai": {
+     "chi_tiet": "chi_tiet"
+    },
+    "dai_co": {
+     "t72093": [
+      0.69604789560563,
+      1.7401197390140748
+     ],
+     "t82471": [
+      0.7748294853351663,
+      1.9370737133379157
+     ],
+     "t188403": [
+      0.8312625576691415,
+      2.078156394172854
+     ],
+     "t96653": [
+      0.7169079102949091,
+      1.7922697757372725
+     ],
+     "t61136": [
+      0.7787191121015421,
+      1.9467977802538552
+     ],
+     "t65002": [
+      0.795116999604607,
+      1.9877924990115174
+     ],
+     "t68647": [
+      0.8287051084758704,
+      2.0717627711896762
+     ],
+     "t82526": [
+      0.7908243403287916,
+      1.977060850821979
+     ],
+     "t232912": [
+      0.7507372525697974,
+      1.8768431314244933
+     ],
+     "t96777": [
+      0.7224024793094035,
+      1.8060061982735085
+     ],
+     "t94492": [
+      0.8326626129400846,
+      2.0816565323502116
+     ],
+     "t94157": [
+      0.5994820538984117,
+      1.4987051347460292
+     ],
+     "t908460": [
+      0.6484766210328335,
+      1.621191552582084
+     ],
+     "t548872": [
+      0.8724711287336951,
+      2.181177821834238
+     ],
+     "t69984": [
+      0.752028423277067,
+      1.8800710581926674
+     ],
+     "t108618": [
+      0.9541300465126665,
+      2.3853251162816664
+     ],
+     "t1341745": [
+      0.6586057211800932,
+      1.646514302950233
+     ],
+     "t89422": [
+      0.9393269545842421,
+      2.348317386460605
+     ],
+     "t206494": [
+      0.9167680207272255,
+      2.291920051818064
+     ],
+     "t178202": [
+      0.6617243137647041,
+      1.6543107844117602
+     ],
+     "t229596": [
+      0.996933047491513,
+      2.4923326187287826
+     ],
+     "t454346": [
+      0.5893675749470059,
+      1.4734189373675148
+     ],
+     "t153964": [
+      0.7090199628262986,
+      1.7725499070657467
+     ],
+     "t153961": [
+      0.7227431059650133,
+      1.8068577649125332
+     ],
+     "t117150": [
+      0.9101296385281266,
+      2.2753240963203165
+     ],
+     "t71383": [
+      0.6988526812717895,
+      1.7471317031794735
+     ],
+     "t39579": [
+      0.9543850830813034,
+      2.385962707703259
+     ],
+     "t217031": [
+      0.7704556898486299,
+      1.9261392246215745
+     ],
+     "t71999": [
+      0.5832642133961129,
+      1.4581605334902823
+     ],
+     "t153943": [
+      0.6990406710797454,
+      1.7476016776993635
+     ],
+     "t69896": [
+      0.7059213688945728,
+      1.764803422236432
+     ],
+     "t78351": [
+      0.7046443227815735,
+      1.7616108069539338
+     ],
+     "t52857": [
+      0.8581370277531216,
+      2.1453425693828043
+     ],
+     "t85112": [
+      0.7774206065944939,
+      1.9435515164862345
+     ],
+     "t79961": [
+      0.6187425208217943,
+      1.5468563020544857
+     ],
+     "t62991": [
+      0.8820254820371582,
+      2.2050637050928956
+     ],
+     "t84321": [
+      0.7685843552311262,
+      1.9214608880778157
+     ],
+     "t132536": [
+      0.880181249010834,
+      2.200453122527085
+     ],
+     "t99992": [
+      0.9133765907970383,
+      2.2834414769925955
+     ],
+     "t65561": [
+      0.7514706314435918,
+      1.8786765786089796
+     ]
+    },
+    "nguon_dai_co": "đường chéo hộp bao 20–50 mm (đổi theo khung trục dài = 2)"
+   }
+  }
+ },
+ "bo_phan": [
+  {
+   "ten": "chi_tiet",
+   "vai": "nho",
+   "dat_ten": "danh_so",
+   "so_luong": {
+    "ngau_nhien": [
+     40,
+     41
+    ]
+   },
+   "khuon": "thu_vien",
+   "dai": [
+    0.5,
+    3.0
+   ]
+  }
+ ],
+ "so_luong_thu_tu": [
+  "chi_tiet"
+ ],
+ "quan_he": {
+  "chua": [
+   {
+    "a": "chi_tiet",
+    "b": "vo",
+    "t": 0.3,
+    "nguon": "E7: chi tiết trong vỏ, δ = 3 mm"
+   }
+  ],
+  "roi_lon": {
+   "s": 0.2,
+   "loai": [],
+   "khe_cung_loai": {},
+   "nguon": "E7"
+  },
+  "roi_nho_lon": {
+   "s": 0.2,
+   "doi_tac": [],
+   "doi_tac_thu_loai": [],
+   "nguon": "E7"
+  },
+  "roi_nho_nho": {
+   "s": 0.2,
+   "mien_cung_loai": [],
+   "khe_cung_loai": {
+    "chi_tiet": 0.2
+   },
+   "nguon": "E7: chi tiết–chi tiết rời, δ = 2 mm"
+  },
+  "roi_chieu": {
+   "s": 0.2,
+   "loai": [
+    "chi_tiet"
+   ],
+   "mien_cap": [],
+   "mien_cung_loai": [],
+   "khe_cung_loai": {
+    "chi_tiet": 0.2
+   },
+   "nguon": "E7: chi tiết–chi tiết rời, δ = 2 mm",
+   "nguon_cung_loai": "E7"
+  }
+ },
+ "khoi_tao": {
+  "kieu": "do_thi"
+ },
+ "rut_co_deu": true,
+ "ngau_nhien": {
+  "goc_lam_lai": null
+ },
+ "tham_so_khong_thuoc_luat": {},
+ "tham_so_so_hoc": {
+  "A_hop": {
+   "gia_tri": 11.5,
+   "dong_botri2": "33",
+   "y_nghia": "[số học] nửa cạnh hộp lưới (= 1,15 R)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "gan_lyso_trong_so": {
+   "gia_tri": 0.05,
+   "dong_botri2": "191",
+   "y_nghia": "[số học] trọng số phạt mềm lysosome–nhân",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "kt_deu_sau_tt": {
+   "gia_tri": 1.0,
+   "dong_botri2": "223, 243",
+   "y_nghia": "[số học] nhánh đối chứng khởi tạo đều: độ sâu trung thể",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "kt_deu_sau_golgi": {
+   "gia_tri": 2.5,
+   "dong_botri2": "223, 243",
+   "y_nghia": "[số học] nhánh đối chứng khởi tạo đều: độ sâu Golgi",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "kt_deu_le_nhan": {
+   "gia_tri": 0.5,
+   "dong_botri2": "223, 242",
+   "y_nghia": "[số học] nhánh đối chứng khởi tạo đều: lề thêm cho nhân",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "tay_tia": {
+   "gia_tri": [
+    0,
+    9,
+    901
+   ],
+   "dong_botri2": "303",
+   "y_nghia": "[số học] tia dò mặt nhân: từ 0 tới 9 µm, 901 điểm",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "atlas_G": {
+   "gia_tri": 224,
+   "ghi_chu": "E7: bước atlas ≤ h/2"
+  },
+  "atlas_GB": {
+   "gia_tri": 1.1,
+   "ghi_chu": "E7: khuôn trục dài ±1"
+  },
+  "ong_so_diem": {
+   "gia_tri": 33,
+   "dong_botri2": "43",
+   "y_nghia": "[số học] số điểm đường trục khuôn ống",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "khuon_so_mat": {
+   "gia_tri": 20000,
+   "dong_botri2": "56",
+   "y_nghia": "[số học] điểm mẫu mặt mỗi khuôn",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "khuon_hat_mat": {
+   "gia_tri": 1,
+   "dong_botri2": "56",
+   "y_nghia": "[số học] hạt lấy mẫu mặt khuôn",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "khuon_nguong_trong": {
+   "gia_tri": 0.2,
+   "dong_botri2": "58",
+   "y_nghia": "[số học] ngưỡng điểm trong (· r_trong)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "khuon_so_trong": {
+   "gia_tri": 256,
+   "dong_botri2": "58",
+   "y_nghia": "[số học] số điểm trong mỗi khuôn",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "ai_dai_truc": {
+   "gia_tri": 2.0,
+   "dong_botri2": "71",
+   "y_nghia": "[số học] chuẩn hoá khuôn AI: trục dài = 2",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "mau_toi_thieu": {
+   "gia_tri": 64,
+   "dong_botri2": "109",
+   "y_nghia": "[số học] số điểm mặt tối thiểu",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "mau_so_trong_lo": {
+   "gia_tri": 32,
+   "dong_botri2": "129",
+   "y_nghia": "[số học] điểm trong mỗi bộ phận nhỏ khi lấy mẫu lô",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "adam_lr": {
+   "gia_tri": 0.05,
+   "dong_botri2": "249",
+   "y_nghia": "[số học] bước Adam",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "trong_so_cung": {
+   "gia_tri": 100,
+   "dong_botri2": "312, 317",
+   "y_nghia": "[số học] nhân phạt cứng khi cộng phạt mềm",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "so_vong_nho": {
+   "gia_tri": 4,
+   "dong_botri2": "313, 323",
+   "y_nghia": "[số học] số vòng tối ưu + đặt lại bộ phận nhỏ",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "cap_lam_moi": {
+   "gia_tri": 10,
+   "dong_botri2": "316",
+   "y_nghia": "[số học] làm mới cặp lân cận mỗi n bước",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "du_cap_toi_uu": {
+   "gia_tri": 1.0,
+   "dong_botri2": "165, 316",
+   "y_nghia": "[số học] lề lọc cặp khi tối ưu (µm)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "du_cap_kiem": {
+   "gia_tri": 0.0,
+   "dong_botri2": "259, 277, 320",
+   "y_nghia": "[số học] lề lọc cặp khi kiểm (µm)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "hat_kiem_vong": {
+   "gia_tri": 777,
+   "dong_botri2": "320",
+   "y_nghia": "[số học] hạt torch khi kiểm sau mỗi vòng",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "M_kiem_vong": {
+   "gia_tri": 512,
+   "dong_botri2": "320",
+   "y_nghia": "[số học] điểm mẫu khi kiểm vòng",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "M_nho": {
+   "gia_tri": 96,
+   "dong_botri2": "172",
+   "y_nghia": "[số học] điểm mẫu mặt bộ phận nhỏ khi tối ưu",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "hat_day_du": {
+   "gia_tri": 12345,
+   "dong_botri2": "259",
+   "y_nghia": "[số học] hạt torch khi chấm đầy đủ",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "M_day_du": {
+   "gia_tri": 1024,
+   "dong_botri2": "259",
+   "y_nghia": "[số học] điểm mẫu khi chấm đầy đủ",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "nguong_phat": {
+   "gia_tri": 1e-06,
+   "dong_botri2": "285, 321, 332, 336",
+   "y_nghia": "[số học] ngưỡng coi là đạt (phạt)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "tol_do": {
+   "gia_tri": 1e-06,
+   "dong_botri2": "469",
+   "y_nghia": "[số học] dung sai khi chấm đạt luật trên mesh",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "bu_can": {
+   "gia_tri": 3,
+   "dong_botri2": "33",
+   "y_nghia": "[số học] bù lưới β = √3·h1 (DEL = β)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "the_tich_san": {
+   "gia_tri": 0.001,
+   "dong_botri2": "390",
+   "y_nghia": "[số học] sàn thể tích khi tính trọng số biến",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "vobao_cong_o": {
+   "gia_tri": 2,
+   "dong_botri2": "449",
+   "y_nghia": "[số học] thêm 2 ô ở biên trên khi cắt khối mesh",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "duoi_luoi_h": {
+   "gia_tri": 2,
+   "dong_botri2": "489",
+   "y_nghia": "[số học] dưới lưới: đường kính trong < 2 h1",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "khuon_dai_don_vi": {
+   "gia_tri": 1.0,
+   "dong_botri2": "61, 64",
+   "y_nghia": "[số học] khuôn đơn vị: cầu bán kính 1, ống nửa dài 1",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "manh_toi_da": {
+   "gia_tri": 1,
+   "dong_botri2": "490–491",
+   "y_nghia": "[số học] vỡ mảnh khi số thành phần > 1 (định nghĩa, giữ trong mã)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "tu_kiem": {
+   "gia_tri": [
+    5000,
+    2.3
+   ],
+   "dong_botri2": "89",
+   "y_nghia": "[số học] tự kiểm atlas (chỉ khi TU_KIEM, giữ trong mã)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "gb_the": {
+   "gia_tri": 23.5,
+   "dong_botri2": "28",
+   "y_nghia": "[số học] dung lượng GPU khi đổi GB_TOI_DA (giữ trong mã)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "thu_loai_so_lo": {
+   "gia_tri": 3,
+   "dong_botri2": "267",
+   "y_nghia": "[số học] số lô ứng viên thử–loại",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "thu_loai_C": {
+   "gia_tri": 100,
+   "dong_botri2": "268",
+   "y_nghia": "[số học] ứng viên mỗi lô",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "thu_loai_M": {
+   "gia_tri": "@M_kiem_vong",
+   "dong_botri2": "270, 282",
+   "y_nghia": "[số học] điểm mẫu ứng viên thử–loại = M_kiem_vong (đối xứng nhánh)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "thu_lon_so_lan": {
+   "gia_tri": 300,
+   "dong_botri2": "330",
+   "y_nghia": "[số học] số lần thử mỗi bộ phận lớn",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "lam_lai_nhom": {
+   "gia_tri": 30,
+   "dong_botri2": "327",
+   "y_nghia": "[số học] số lần làm lại cả nhóm bộ phận lớn",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "hat_so_luong": {
+   "gia_tri": [
+    7,
+    1
+   ],
+   "dong_botri2": "194",
+   "y_nghia": "[số học] hạt số lượng = seed·7+1",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "hat_khuon_co": {
+   "gia_tri": 31,
+   "dong_botri2": "210",
+   "y_nghia": "[số học] hạt khuôn+cỡ = seed·31+k",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "hat_khoi_tao": {
+   "gia_tri": 1000,
+   "dong_botri2": "215",
+   "y_nghia": "[số học] hạt khởi tạo = seed·1000+k",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "hat_deu_cong": {
+   "gia_tri": 500000,
+   "dong_botri2": "215",
+   "y_nghia": "[số học] cộng thêm cho khởi tạo đều",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "trong_vung_so_lan": {
+   "gia_tri": 5000,
+   "dong_botri2": "205",
+   "y_nghia": "[số học] số lần thử rải ngoài vùng cấm",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "truong_khoi": {
+   "gia_tri": 1000000,
+   "dong_botri2": "353",
+   "y_nghia": "[số học] điểm mỗi khối khi tính trường",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "loc_cap_h": {
+   "gia_tri": 3,
+   "dong_botri2": "381, 382",
+   "y_nghia": "[số học] lề lọc cặp chiếu (· h1)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "giu_cho": {
+   "gia_tri": [
+    1.05,
+    2,
+    0.35,
+    0.8,
+    4
+   ],
+   "dong_botri2": "385",
+   "y_nghia": "[số học] giữ chỗ: min(max(1,05·bù/2, 0,35·r), 0,8·r), lân cận rb + 4h1",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "trong_so_mu_mau": {
+   "gia_tri": 3,
+   "dong_botri2": "390",
+   "y_nghia": "[số học] trọng số biến = thể tích^(-1/3)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "KH": {
+   "gia_tri": [
+    2000,
+    40000,
+    400000000.0,
+    8
+   ],
+   "dong_botri2": "400",
+   "y_nghia": "[số học] cỡ khối điểm chiếu",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "dia_phuong_h": {
+   "gia_tri": 4,
+   "dong_botri2": "403, 404",
+   "y_nghia": "[số học] hàng giữ lại khi res < 4 h1",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "RMAX": {
+   "gia_tri": [
+    12,
+    24,
+    48
+   ],
+   "dong_botri2": "431, 432",
+   "y_nghia": "[số học] số hàng tối đa ba lượt chiếu",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "lap_toi_da": {
+   "gia_tri": 600,
+   "dong_botri2": "413",
+   "y_nghia": "[số học] vòng Dykstra tối đa",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "lap_kiem": {
+   "gia_tri": 50,
+   "dong_botri2": "414",
+   "y_nghia": "[số học] kiểm hội tụ mỗi 50 vòng",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "tol_chieu": {
+   "gia_tri": 1e-09,
+   "dong_botri2": "416, 427, 433",
+   "y_nghia": "[số học] ngưỡng vi phạm khi chiếu",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "tol_con": {
+   "gia_tri": 1e-06,
+   "dong_botri2": "439",
+   "y_nghia": "[số học] ngưỡng vi phạm còn lại",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "vobao_le": {
+   "gia_tri": [
+    4,
+    0.5
+   ],
+   "dong_botri2": "449",
+   "y_nghia": "[số học] lề cắt khối mesh: rb + 4 h1 + 0,5",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "vobao_o_toi_thieu": {
+   "gia_tri": 4,
+   "dong_botri2": "452",
+   "y_nghia": "[số học] số ô âm tối thiểu để dựng mesh",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "doi_mat_dai": {
+   "gia_tri": 1,
+   "dong_botri2": "475",
+   "y_nghia": "[số học] dải quanh mặt (· h1) khi đo dời mặt",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "chiem_khe_chia": {
+   "gia_tri": 2,
+   "dong_botri2": "481",
+   "y_nghia": "[số học] khe 'chiếm có khe' = S/2",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "mat_bo_phan_o": {
+   "gia_tri": 4,
+   "dong_botri2": "489",
+   "y_nghia": "[số học] mất bộ phận khi thể tích ≤ 4 h1³",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "con_lai_ti_le": {
+   "gia_tri": 0.5,
+   "dong_botri2": "489",
+   "y_nghia": "[số học] còn dưới 50 % thể tích",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "er_tam_lui": {
+   "gia_tri": 1.0,
+   "dong_botri2": "365",
+   "y_nghia": "[số học] tâm báo cáo vành: lùi (cỡ quanh + 1) ngược hướng khuyết",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "er_co": {
+   "gia_tri": 0.8,
+   "dong_botri2": "365",
+   "y_nghia": "[số học] bán kính trong báo cáo của vành",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "er_rb": {
+   "gia_tri": 99.0,
+   "dong_botri2": "365",
+   "y_nghia": "[số học] bán kính bao của vành (không lọc cặp)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "ngoai_hop": {
+   "gia_tri": 1000.0,
+   "y_nghia": "[số học] giá trị biến không phủ điểm",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "le_quanh": {
+   "gia_tri": 0.3,
+   "y_nghia": "[số học] lề thêm cho hộp bộ phận được vùng phụ thuộc bao quanh",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "beta_V": {
+   "gia_tri": 0.01,
+   "y_nghia": "[số học] bù của vùng phụ thuộc (độ võng MC ≤ 6e-4 µm, xem kế hoạch CHẶN 4)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "D_trong": {
+   "gia_tri": 0.3,
+   "y_nghia": "[số học] giá trị trần âm của D trong lõi bộ phận",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "o_vung": {
+   "gia_tri": 64,
+   "y_nghia": "[số học] cạnh ô (số ô lưới) khi dựng vùng phụ thuộc",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "le_o": {
+   "gia_tri": 0.1,
+   "y_nghia": "[số học] lề chọn ô (µm)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "hat_vung": {
+   "gia_tri": [
+    19,
+    5
+   ],
+   "y_nghia": "[số học] hạt bề dày vành = seed·19+5",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "lip_vo_them": {
+   "gia_tri": 0.6,
+   "y_nghia": "[số học] hằng Lipschitz thêm của vỏ không đúng SDF (vỏ cầu nhiễu)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "tol_cham": {
+   "gia_tri": 0.02,
+   "y_nghia": "[số học] ngưỡng coi là chạm khi đo diện tích chạm",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "le_ong": {
+   "gia_tri": 1.0,
+   "y_nghia": "[số học] chặn trên khoảng tới ống khi lọc viên nang (µm)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "the_tich_manh_min": {
+   "gia_tri": 0.001,
+   "y_nghia": "[số học] bỏ mảnh vụn marching cubes có thể tích < (µm³)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "eps_chia": {
+   "gia_tri": 1e-09,
+   "dong_botri2": "143, 145, 148, 158",
+   "y_nghia": "[số học] chặn chia 0 (giữ trong mã)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "eps_can": {
+   "gia_tri": 1e-12,
+   "dong_botri2": "41, 86",
+   "y_nghia": "[số học] chặn căn 0 (giữ trong mã)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc"
+  },
+  "h_luoi": {
+   "gia_tri": 0.05,
+   "y_nghia": "[số học] bước lưới cục bộ (β = √3·h = 0,087 < 0,2 = bề rộng dải lục lạp 0,3–0,5)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "hat_vo": {
+   "gia_tri": [
+    13,
+    7
+   ],
+   "y_nghia": "[số học] hạt bề dày lớp vỏ = seed·13+7",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "tren_vo_so_lan": {
+   "gia_tri": 20000,
+   "y_nghia": "[số học] số lần thử điểm trên vỏ",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "M_gan": {
+   "gia_tri": 64,
+   "y_nghia": "[số học] điểm mẫu khi đo luật gần",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "gan_so_lang_gieng": {
+   "gia_tri": 4,
+   "y_nghia": "[số học] số láng giềng khi đo gần tới một loại nhỏ",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "eps_phap": {
+   "gia_tri": 0.001,
+   "y_nghia": "[số học] bước sai phân pháp tuyến vỏ",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "hat_ong": {
+   "gia_tri": [
+    17,
+    3
+   ],
+   "y_nghia": "[số học] hạt đồ thị ống = seed·17+3",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "buoc_vo": {
+   "gia_tri": 0.25,
+   "y_nghia": "[số học] bước lưới mặt khi xuất mesh vỏ",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "ong_buoc_mau": {
+   "gia_tri": 0.25,
+   "y_nghia": "[số học] bước viên nang dọc ống",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "tk_nua_day": {
+   "gia_tri": [
+    0.3,
+    0.36,
+    0.42
+   ],
+   "y_nghia": "họ khuôn thấu kính: nửa dày / bán kính (để đường kính và độ dày cùng nằm trong dải 2.7d)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null,
+   "suy_ra_tu": [
+    0.2857142857142857,
+    0.5
+   ]
+  },
+  "nang_r": {
+   "gia_tri": [
+    0.35,
+    0.45
+   ],
+   "y_nghia": "họ khuôn viên nang ti thể: bán kính / nửa dài",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null,
+   "suy_ra_tu": [
+    0.25,
+    1.0
+   ]
+  },
+  "tru_nua_cao": {
+   "gia_tri": [
+    0.36,
+    0.5
+   ],
+   "y_nghia": "họ khuôn trụ bo (Golgi): nửa cao / bán kính",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null,
+   "suy_ra_tu": [
+    0.18,
+    1.12
+   ]
+  },
+  "w_gan_cung": {
+   "gia_tri": 100,
+   "y_nghia": "trọng số phạt luật 'gần' cứng (2.6b, 2.7b, M.d) khi bố trí — luật cứng nhưng chưa có hàng chiếu cận trên",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "w_gan_mem": {
+   "gia_tri": 1,
+   "y_nghia": "trọng số phạt luật 'gần' mềm (5.7d)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "w_huong": {
+   "gia_tri": 10,
+   "y_nghia": "trọng số phạt luật hướng (2.7f, mềm)",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "ns_h": {
+   "gia_tri": 0.05,
+   "y_nghia": "bước lưới khi ước phần lấn của bộ phận",
+   "nguon_luat": null,
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "dong_botri2": null
+  },
+  "ns_nguong": {
+   "gia_tri": 0.71,
+   "y_nghia": "[số học] ngưỡng ước ngân sách thể tích (≥ cận dưới 2.4b 0,68); heuristic của bộ dựng, không phải số hình học",
+   "nguon_luat": "2.4b",
+   "gia_tri_trong_luat": false,
+   "nhan": "so_hoc",
+   "de_xuat_luat": "Khi rút số và cỡ bào quan, nếu ước không bào dưới 71 % thì vẽ ít lục lạp hơn (không dưới 30).",
+   "nhan_de_xuat": "đơn giản hoá để dạy học",
+   "anh_huong": "bỏ thì một số tế bào không đạt 2.4b"
+  },
+  "bien_mang_he_so": {
+   "gia_tri": "tu_dong",
+   "y_nghia": "[số học] biên hàng màng; hộp bo tròn là SDF đúng (L_M = 1) ⇒ hệ số 1",
+   "nhan": "so_hoc"
+  },
+  "atlas_cache": {
+   "gia_tri": "bo_dung_chung/e7mini/atlas_cache",
+   "ghi_chu": "E7: lưu SDF atlas theo băm (mesh, G, GB)"
+  }
+ }
+}

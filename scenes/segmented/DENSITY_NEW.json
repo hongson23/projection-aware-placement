@@ -1,0 +1,263 @@
+{
+ "ma": "<ROOT>/bo_dung_chung/tang_dg/bs1208/pf/ma/mat_do_n14_moi.py",
+ "md5_ma": "d9e7efd06476596f3fa67cfea8b11ab6",
+ "luat": "mat_do_n14_moi.py (13/12/2026) — PF bước 1c: SỐ BÀO QUAN cho tế bào mới theo ĐÚNG luật mật độ của N14 trong chương trình HAI PHA\n(luật C của bo_dung_chung/n14d5/kha_thi_n14d5.py, 'd5'): cùng φ_eff TỔNG như trung vị ô tổng hợp D5 (φ_D5 = kha_thi.json muc_tieu.phi_eff_D5),\nti : ly = 3 : 1:   k = max(φ_D5 − cn/V_kd, 0) · V_kd / (3·v1_ti + v1_ly),  n_ti = max(1, round(3k)),  n_ly = max(1, round(k)).\nỞ N14 cũ, V_kd / v1_ti / v1_ly / cn lấy từ 9 lượt đặt cũ của chính tế bào (trung vị). Tế bào mới CHƯA có lượt nào (và không được chạy lượt\nđặt trước ghi trước) ⇒ thay bằng hai đại lượng CPU, KHÔNG cần lượt đặt (phải khai):\n  V_kd  = trung vị trên một tập cố định vị trí trung thể của V_kd(S_roi = 0,3) tính đúng công thức phi_cam của bộ dựng (như vkd_dung_n14d5.py:\n          cam = min(max(sn − D_er, (cos − 0,55)·r), sn), vùng = {sm < −T_mang} ∩ {cam > 0,3}, nút lưới chiếu), với trung thể ở các nút của\n          VÙNG KHỞI TẠO trung thể trong đặc tả N14 (độ sâu trong màng ≥ T_mang + β + r̄, khe tới mặt nhân ∈ [S_roi + β + r̄, gan_tt_nhan + r̄],\n          r̄ = giữa dải dai_trung_the), rút 256 nút bằng default_rng(20261213) trên danh sách nút sắp theo chỉ số (hoặc tất cả nếu ít hơn);\n          tâm nhân = nhan_goc_um (điểm sâu nhất của nhân, = tư thế cố định của nhân trong bộ dựng).\n  v1_ti, v1_ly, cn = TRUNG VỊ GỘP của 5 tế bào N14 cũ (kha_thi.json; luật cỡ bào quan không phụ thuộc tế bào).\nKIỂM HỢP LỆ (chạy trên 5 tế bào N14 cũ, in ra, ghi vào tệp ra): V_kd đại diện so với trung vị V_kd 9 lượt cũ, và số (n_ti, n_ly) theo luật đại diện\nso với số đóng băng trong so_luong_n14d5.json. Chỉ mô tả; số của tế bào mới luôn theo luật đại diện (không chỉnh sau khi xem).\nDùng: python mat_do_n14_moi.py <ra.json> <CellId mới>...   (CPU nhẹ; nice 19).",
+ "phi_D5": 0.45188156520304,
+ "v1_ti": 1.803631451841909,
+ "v1_ly": 0.40665365816805216,
+ "cn_um3": 18.841464115827247,
+ "kiem_hop_le_cu": {
+  "798836": {
+   "V_kd_dai_dien": 285.98790073394775,
+   "n_nut_vung": 5859,
+   "n_nut_rut": 256,
+   "V_min": 253.37667036056519,
+   "V_max": 305.876051902771,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 57,
+   "lysosome": 19,
+   "V_kd_9_luot_cu": 289.66616439819336,
+   "so_dong_bang": [
+    56,
+    19
+   ],
+   "lech_V_kd_tuong_doi": -0.012698285531164921
+  },
+  "989830": {
+   "V_kd_dai_dien": 340.63970470428467,
+   "n_nut_vung": 8652,
+   "n_nut_rut": 256,
+   "V_min": 296.99948501586914,
+   "V_max": 365.67394399642944,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 70,
+   "lysosome": 23,
+   "V_kd_9_luot_cu": 359.9999032020569,
+   "so_dong_bang": [
+    79,
+    26
+   ],
+   "lech_V_kd_tuong_doi": -0.05377834362057021
+  },
+  "593409": {
+   "V_kd_dai_dien": 460.41824173927307,
+   "n_nut_vung": 7702,
+   "n_nut_rut": 256,
+   "V_min": 385.672327041626,
+   "V_max": 480.0134081840515,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 98,
+   "lysosome": 33,
+   "V_kd_9_luot_cu": 465.6948676109314,
+   "so_dong_bang": [
+    97,
+    32
+   ],
+   "lech_V_kd_tuong_doi": -0.011330650687064736
+  },
+  "707681": {
+   "V_kd_dai_dien": 439.57281374931335,
+   "n_nut_vung": 14494,
+   "n_nut_rut": 256,
+   "V_min": 382.35376739501953,
+   "V_max": 469.291907787323,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 93,
+   "lysosome": 31,
+   "V_kd_9_luot_cu": 441.9602041244507,
+   "so_dong_bang": [
+    94,
+    31
+   ],
+   "lech_V_kd_tuong_doi": -0.005401822048360372
+  },
+  "997092": {
+   "V_kd_dai_dien": 1117.7628297805786,
+   "n_nut_vung": 13284,
+   "n_nut_rut": 256,
+   "V_min": 893.6498217582703,
+   "V_max": 1132.8355884552002,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 251,
+   "lysosome": 84,
+   "V_kd_9_luot_cu": 1116.5908908843994,
+   "so_dong_bang": [
+    249,
+    83
+   ],
+   "lech_V_kd_tuong_doi": 0.0010495687415565946
+  }
+ },
+ "moi": {
+  "994480": {
+   "V_kd_dai_dien": 250.12192916870117,
+   "n_nut_vung": 3932,
+   "n_nut_rut": 256,
+   "V_min": 203.27918338775635,
+   "V_max": 263.47739124298096,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 49,
+   "lysosome": 16
+  },
+  "730334": {
+   "V_kd_dai_dien": 255.22160387039185,
+   "n_nut_vung": 7093,
+   "n_nut_rut": 256,
+   "V_min": 212.75332307815552,
+   "V_max": 279.17673110961914,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 50,
+   "lysosome": 17
+  },
+  "762216": {
+   "V_kd_dai_dien": 196.57824563980103,
+   "n_nut_vung": 5994,
+   "n_nut_rut": 256,
+   "V_min": 161.5767240524292,
+   "V_max": 226.3002405166626,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 36,
+   "lysosome": 12
+  },
+  "987538": {
+   "V_kd_dai_dien": 356.83218717575073,
+   "n_nut_vung": 753,
+   "n_nut_rut": 256,
+   "V_min": 335.11070585250854,
+   "V_max": 358.8801794052124,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 73,
+   "lysosome": 24
+  },
+  "303700": {
+   "V_kd_dai_dien": 325.2072420120239,
+   "n_nut_vung": 5116,
+   "n_nut_rut": 256,
+   "V_min": 226.05076837539673,
+   "V_max": 336.8860192298889,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 66,
+   "lysosome": 22
+  },
+  "732418": {
+   "V_kd_dai_dien": 315.6866888999939,
+   "n_nut_vung": 8723,
+   "n_nut_rut": 256,
+   "V_min": 188.71117067337036,
+   "V_max": 414.27459812164307,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 64,
+   "lysosome": 21
+  },
+  "704305": {
+   "V_kd_dai_dien": 340.1001486778259,
+   "n_nut_vung": 8805,
+   "n_nut_rut": 256,
+   "V_min": 279.0723009109497,
+   "V_max": 359.74462938308716,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 70,
+   "lysosome": 23
+  },
+  "894720": {
+   "V_kd_dai_dien": 435.2911756038666,
+   "n_nut_vung": 9022,
+   "n_nut_rut": 256,
+   "V_min": 371.4814233779907,
+   "V_max": 471.36890840530396,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 92,
+   "lysosome": 31
+  },
+  "688132": {
+   "V_kd_dai_dien": 389.13302779197693,
+   "n_nut_vung": 9222,
+   "n_nut_rut": 256,
+   "V_min": 303.6540093421936,
+   "V_max": 420.08207750320435,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 81,
+   "lysosome": 27
+  },
+  "634708": {
+   "V_kd_dai_dien": 438.42118072509766,
+   "n_nut_vung": 11589,
+   "n_nut_rut": 256,
+   "V_min": 363.75358867645264,
+   "V_max": 474.57143449783325,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 92,
+   "lysosome": 31
+  },
+  "322164": {
+   "V_kd_dai_dien": 559.6298313140869,
+   "n_nut_vung": 8371,
+   "n_nut_rut": 256,
+   "V_min": 501.6768727302551,
+   "V_max": 571.2737984657288,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 121,
+   "lysosome": 40
+  },
+  "331319": {
+   "V_kd_dai_dien": 443.51215291023254,
+   "n_nut_vung": 11957,
+   "n_nut_rut": 256,
+   "V_min": 345.51891565322876,
+   "V_max": 485.20010805130005,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 94,
+   "lysosome": 31
+  },
+  "570220": {
+   "V_kd_dai_dien": 461.2014682292938,
+   "n_nut_vung": 11296,
+   "n_nut_rut": 256,
+   "V_min": 430.64113092422485,
+   "V_max": 503.9453287124634,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 98,
+   "lysosome": 33
+  },
+  "384606": {
+   "V_kd_dai_dien": 742.3449680805206,
+   "n_nut_vung": 31419,
+   "n_nut_rut": 256,
+   "V_min": 667.1697292327881,
+   "V_max": 787.3282761573792,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 163,
+   "lysosome": 54
+  },
+  "374316": {
+   "V_kd_dai_dien": 710.3690214157104,
+   "n_nut_vung": 33442,
+   "n_nut_rut": 256,
+   "V_min": 581.2468824386597,
+   "V_max": 742.1970252990723,
+   "gan_tt_nhan": 1.5,
+   "r_tb": 0.44999999999999996,
+   "ti_the": 156,
+   "lysosome": 52
+  }
+ }
+}

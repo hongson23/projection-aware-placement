@@ -1,0 +1,692 @@
+{
+ "theo_seed": {
+  "PA-PLACE": {
+   "6511": {
+    "HDmax": 0.1864,
+    "Vlost": 1.4188641031984857,
+    "half": 0,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6512": {
+    "HDmax": 0.1838,
+    "Vlost": 1.8875344081793157,
+    "half": 0,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6513": {
+    "HDmax": 0.2138,
+    "Vlost": 1.716410678811958,
+    "half": 0,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6514": {
+    "HDmax": 0.1958,
+    "Vlost": 1.9650031960551548,
+    "half": 2,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6515": {
+    "HDmax": 0.2464,
+    "Vlost": 2.7509505316877783,
+    "half": 0,
+    "lost": 0,
+    "mat_bd": 1,
+    "nNone": 0
+   },
+   "6516": {
+    "HDmax": 0.2429,
+    "Vlost": 1.3028302864844317,
+    "half": 0,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6517": {
+    "HDmax": 0.2079,
+    "Vlost": 2.136420092670837,
+    "half": 0,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6518": {
+    "HDmax": 0.1671,
+    "Vlost": 1.2671869193608325,
+    "half": 0,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6519": {
+    "HDmax": 0.209,
+    "Vlost": 1.697272900945649,
+    "half": 0,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6520": {
+    "HDmax": 0.2048,
+    "Vlost": 1.5259446323914805,
+    "half": 0,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   }
+  },
+  "P4": {
+   "6511": {
+    "HDmax": 0.4034,
+    "Vlost": 3.455016932975316,
+    "half": 2,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6512": {
+    "HDmax": 0.2771,
+    "Vlost": 2.8781660412757972,
+    "half": 1,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6513": {
+    "HDmax": 0.3178,
+    "Vlost": 3.155922759150735,
+    "half": 0,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6514": {
+    "HDmax": 0.356,
+    "Vlost": 3.795090251882984,
+    "half": 1,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6515": {
+    "HDmax": 0.7591,
+    "Vlost": 5.19023923639731,
+    "half": 20,
+    "lost": 0,
+    "mat_bd": 1,
+    "nNone": 0
+   },
+   "6516": {
+    "HDmax": 0.3181,
+    "Vlost": 3.0029346589207644,
+    "half": 0,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6517": {
+    "HDmax": 0.3568,
+    "Vlost": 3.8559530454678597,
+    "half": 1,
+    "lost": 1,
+    "mat_bd": 1,
+    "nNone": 1
+   },
+   "6518": {
+    "HDmax": 0.2741,
+    "Vlost": 3.2719366361236215,
+    "half": 0,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6519": {
+    "HDmax": 0.3416,
+    "Vlost": 3.9966190293497026,
+    "half": 2,
+    "lost": 0,
+    "mat_bd": 2,
+    "nNone": 0
+   },
+   "6520": {
+    "HDmax": 0.3481,
+    "Vlost": 3.663376351379493,
+    "half": 2,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   }
+  },
+  "L3": {
+   "6511": {
+    "HDmax": 0.3243,
+    "Vlost": 3.1325287349712796,
+    "half": 1,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6512": {
+    "HDmax": 0.2803,
+    "Vlost": 3.382657447658719,
+    "half": 0,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6513": {
+    "HDmax": 0.2726,
+    "Vlost": 3.184717200956076,
+    "half": 3,
+    "lost": 0,
+    "mat_bd": 1,
+    "nNone": 0
+   },
+   "6514": {
+    "HDmax": 0.3976,
+    "Vlost": 3.866636984776615,
+    "half": 3,
+    "lost": 0,
+    "mat_bd": 1,
+    "nNone": 0
+   },
+   "6515": {
+    "HDmax": 0.5103,
+    "Vlost": 5.081059104538293,
+    "half": 22,
+    "lost": 0,
+    "mat_bd": 4,
+    "nNone": 0
+   },
+   "6516": {
+    "HDmax": 0.2924,
+    "Vlost": 3.0986418253314834,
+    "half": 1,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6517": {
+    "HDmax": 0.3446,
+    "Vlost": 3.8032815876296637,
+    "half": 3,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6518": {
+    "HDmax": 0.2678,
+    "Vlost": 2.7726535860025714,
+    "half": 0,
+    "lost": 0,
+    "mat_bd": 1,
+    "nNone": 0
+   },
+   "6519": {
+    "HDmax": 0.4058,
+    "Vlost": 3.72328007805719,
+    "half": 0,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6520": {
+    "HDmax": 0.3065,
+    "Vlost": 3.4181112255774764,
+    "half": 1,
+    "lost": 0,
+    "mat_bd": 1,
+    "nNone": 0
+   }
+  },
+  "L10": {
+   "6511": {
+    "HDmax": 0.3253,
+    "Vlost": 3.3905712675537973,
+    "half": 3,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6512": {
+    "HDmax": 0.2784,
+    "Vlost": 3.1194630557478615,
+    "half": 0,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6513": {
+    "HDmax": 0.2975,
+    "Vlost": 3.3854651337315764,
+    "half": 1,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6514": {
+    "HDmax": 0.34,
+    "Vlost": 3.931939951043325,
+    "half": 2,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6515": {
+    "HDmax": 0.6134,
+    "Vlost": 5.062217050876221,
+    "half": 22,
+    "lost": 0,
+    "mat_bd": 1,
+    "nNone": 0
+   },
+   "6516": {
+    "HDmax": 0.3406,
+    "Vlost": 3.3592706405256947,
+    "half": 0,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6517": {
+    "HDmax": 0.3513,
+    "Vlost": 3.7014355545256934,
+    "half": 2,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6518": {
+    "HDmax": 0.2995,
+    "Vlost": 3.1957918765352455,
+    "half": 0,
+    "lost": 0,
+    "mat_bd": 1,
+    "nNone": 0
+   },
+   "6519": {
+    "HDmax": 0.3752,
+    "Vlost": 3.5714285714285716,
+    "half": 3,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   },
+   "6520": {
+    "HDmax": 0.3727,
+    "Vlost": 3.2517567816830595,
+    "half": 1,
+    "lost": 0,
+    "mat_bd": 0,
+    "nNone": 0
+   }
+  }
+ },
+ "tom": {
+  "PA-PLACE": {
+   "HDmax_tv": 0.20635,
+   "Vlost_tv": 1.7068417898788035,
+   "half_tong": 2,
+   "half_tv": 0.0,
+   "lost_tong": 0,
+   "mat_bd_tong": 1,
+   "nNone_tong": 0
+  },
+  "P4": {
+   "HDmax_tv": 0.34485,
+   "Vlost_tv": 3.5591966421774046,
+   "half_tong": 29,
+   "half_tv": 1.0,
+   "lost_tong": 1,
+   "mat_bd_tong": 4,
+   "nNone_tong": 1
+  },
+  "L3": {
+   "HDmax_tv": 0.3154,
+   "Vlost_tv": 3.4003843366180977,
+   "half_tong": 34,
+   "half_tv": 1.0,
+   "lost_tong": 0,
+   "mat_bd_tong": 8,
+   "nNone_tong": 0
+  },
+  "L10": {
+   "HDmax_tv": 0.34030000000000005,
+   "Vlost_tv": 3.388018200642687,
+   "half_tong": 34,
+   "half_tv": 1.5,
+   "lost_tong": 0,
+   "mat_bd_tong": 2,
+   "nNone_tong": 0
+  }
+ },
+ "cap": {
+  "PA-PLACE-P4|HDmax": {
+   "thang_A": 10,
+   "thua_A": 0,
+   "hoa": 0,
+   "tv_hieu": -0.138,
+   "p_exact": 0.00195
+  },
+  "PA-PLACE-P4|Vlost": {
+   "thang_A": 10,
+   "thua_A": 0,
+   "hoa": 0,
+   "tv_hieu": -1.9174,
+   "p_exact": 0.00195
+  },
+  "PA-PLACE-L3|HDmax": {
+   "thang_A": 10,
+   "thua_A": 0,
+   "hoa": 0,
+   "tv_hieu": -0.1192,
+   "p_exact": 0.00195
+  },
+  "PA-PLACE-L3|Vlost": {
+   "thang_A": 10,
+   "thua_A": 0,
+   "hoa": 0,
+   "tv_hieu": -1.7547,
+   "p_exact": 0.00195
+  },
+  "PA-PLACE-L10|HDmax": {
+   "thang_A": 10,
+   "thua_A": 0,
+   "hoa": 0,
+   "tv_hieu": -0.1411,
+   "p_exact": 0.00195
+  },
+  "PA-PLACE-L10|Vlost": {
+   "thang_A": 10,
+   "thua_A": 0,
+   "hoa": 0,
+   "tv_hieu": -1.9014,
+   "p_exact": 0.00195
+  },
+  "L3-P4|HDmax": {
+   "thang_A": 7,
+   "thua_A": 3,
+   "hoa": 0,
+   "tv_hieu": -0.0189,
+   "p_exact": 0.23242
+  },
+  "L3-P4|Vlost": {
+   "thang_A": 6,
+   "thua_A": 4,
+   "hoa": 0,
+   "tv_hieu": -0.0809,
+   "p_exact": 0.375
+  },
+  "L10-P4|HDmax": {
+   "thang_A": 5,
+   "thua_A": 5,
+   "hoa": 0,
+   "tv_hieu": -0.0021,
+   "p_exact": 1.0
+  },
+  "L10-P4|Vlost": {
+   "thang_A": 6,
+   "thua_A": 4,
+   "hoa": 0,
+   "tv_hieu": -0.0703,
+   "p_exact": 0.8457
+  }
+ },
+ "meta": {
+  "PA-PLACE": {
+   "ban": [
+    "botri_chung_v122e3"
+   ],
+   "Lam": [
+    1
+   ],
+   "dac_ta": [
+    "dac_ta/v12/dong_vat_v12_khe0.8.json"
+   ],
+   "pb": [
+    "v12-dong_vat-khe0.8-20261119"
+   ],
+   "K": [
+    4
+   ],
+   "N1": [
+    128
+   ],
+   "so_luong": [
+    {
+     "nhan": 1,
+     "trung_the": 1,
+     "golgi": 1,
+     "nhan_con": 2,
+     "ti_the": 600,
+     "lysosome": 200
+    }
+   ],
+   "so_luong_giong": 3,
+   "u5": [
+    true
+   ],
+   "k": [
+    1,
+    1,
+    2,
+    0,
+    1,
+    2,
+    2,
+    1,
+    2,
+    3
+   ],
+   "danh_gia": [
+    5144020,
+    5145624,
+    5145624,
+    5142416,
+    5144020,
+    5145624,
+    5144020,
+    5142416,
+    5142416,
+    5144020
+   ],
+   "extra": [
+    "_giay",
+    "luoi_noi_chat"
+   ]
+  },
+  "P4": {
+   "ban": [
+    "botri_chung_v122e3"
+   ],
+   "Lam": [
+    1
+   ],
+   "dac_ta": [
+    "dac_ta/v12/dong_vat_v12_khe0.8.json"
+   ],
+   "pb": [
+    "v12-dong_vat-khe0.8-20261119"
+   ],
+   "K": [
+    4
+   ],
+   "N1": [
+    128
+   ],
+   "so_luong": [
+    {
+     "nhan": 1,
+     "trung_the": 1,
+     "golgi": 1,
+     "nhan_con": 2,
+     "ti_the": 600,
+     "lysosome": 200
+    }
+   ],
+   "so_luong_giong": 3,
+   "u5": [
+    false
+   ],
+   "k": [
+    1,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    0,
+    2,
+    3
+   ],
+   "danh_gia": [
+    5144020,
+    5145624,
+    5145624,
+    5142416,
+    5144020,
+    5145624,
+    5144020,
+    5142416,
+    5142416,
+    5144020
+   ],
+   "extra": [
+    "_giay",
+    "luoi_noi_chat"
+   ]
+  },
+  "L3": {
+   "ban": [
+    "botri_chung_v122e3"
+   ],
+   "Lam": [
+    1
+   ],
+   "dac_ta": [
+    "dac_ta/v12/dong_vat_v12_khe0.8_L300.json"
+   ],
+   "pb": [
+    "v12-dong_vat-khe0.8-L300-20261208"
+   ],
+   "K": [
+    4
+   ],
+   "N1": [
+    128
+   ],
+   "so_luong": [
+    {
+     "nhan": 1,
+     "trung_the": 1,
+     "golgi": 1,
+     "nhan_con": 2,
+     "ti_the": 600,
+     "lysosome": 200
+    }
+   ],
+   "so_luong_giong": 3,
+   "u5": [
+    false
+   ],
+   "k": [
+    1,
+    2,
+    3,
+    0,
+    1,
+    2,
+    1,
+    1,
+    2,
+    3
+   ],
+   "danh_gia": [
+    5144020,
+    5145624,
+    5145624,
+    5142416,
+    5144020,
+    5145624,
+    5144020,
+    5142416,
+    5142416,
+    5144020
+   ],
+   "extra": [
+    "_giay",
+    "luoi_noi_chat"
+   ]
+  },
+  "L10": {
+   "ban": [
+    "botri_chung_v122e3"
+   ],
+   "Lam": [
+    1
+   ],
+   "dac_ta": [
+    "dac_ta/v12/dong_vat_v12_khe0.8_L1000.json"
+   ],
+   "pb": [
+    "v12-dong_vat-khe0.8-L1000-20261208"
+   ],
+   "K": [
+    4
+   ],
+   "N1": [
+    128
+   ],
+   "so_luong": [
+    {
+     "nhan": 1,
+     "trung_the": 1,
+     "golgi": 1,
+     "nhan_con": 2,
+     "ti_the": 600,
+     "lysosome": 200
+    }
+   ],
+   "so_luong_giong": 3,
+   "u5": [
+    false
+   ],
+   "k": [
+    1,
+    3,
+    3,
+    0,
+    1,
+    1,
+    1,
+    1,
+    2,
+    3
+   ],
+   "danh_gia": [
+    5144020,
+    5145624,
+    5145624,
+    5142416,
+    5144020,
+    5145624,
+    5144020,
+    5142416,
+    5142416,
+    5144020
+   ],
+   "extra": [
+    "_giay",
+    "luoi_noi_chat"
+   ]
+  }
+ }
+}

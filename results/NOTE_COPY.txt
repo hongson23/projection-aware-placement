@@ -1,0 +1,1 @@
+Ban chep (cp -p, 22/12/2026) cua /tmp/vm_vua50_1219/* (V7, kiem vua ngan VM N=50) va /tmp/cd_sc/kq_all.json (dau vao cua chay.py/chay_v2.py). /tmp khong ben. Goc giu nguyen.

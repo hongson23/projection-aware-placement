@@ -1,0 +1,10 @@
+torch==2.11.0
+numpy==2.4.6
+scipy==1.17.1
+trimesh==5.1.0
+libigl==2.6.3
+scikit-image==0.26.0
+manifold3d==3.5.4
+tifffile==2026.3.3
+pymeshlab==2023.12.post3
+matplotlib==3.11.2

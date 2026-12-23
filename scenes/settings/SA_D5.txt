@@ -1,0 +1,1 @@
+--un_T1 0.000371 --un_p0 0.1 --un_buoc_t 0.2747 0.03265 --un_buoc_r 0.4197 0.04988 --un_ti_le_lon 0.4 --un_p_doi 0.792 --un_lam_moi 25

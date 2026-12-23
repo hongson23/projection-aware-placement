@@ -1,0 +1,3 @@
+# rules/ — frozen rule files
+
+Fact rules v1.2 for the animal cells (`fact_rules_animal_v1_2_20261111.json`) and the plant cell (`fact_rules_plant_v1_2_20261111.json`), the convention parameters (`convention_params_v1_2_20261111.json`) and their SHA-256 record (`FROZEN_Fact_rules_v1_2.txt`, the record of the runs: Vietnamese, with the run file names `luat_su_that_dong_vat_v1_2_20261111.json`, `luat_su_that_thuc_vat_v1_2_20261111.json`, `tham_so_quy_uoc_v1_2_20261111.json`; the comparison note it mentions is not part of this release). The file contents are byte-identical to the versions used by the builders and the checker (only the file names were translated); their keys and rule text are in Vietnamese and are read verbatim by the code.

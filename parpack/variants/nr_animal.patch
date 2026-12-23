@@ -1,0 +1,134 @@
+--- parpack_animal.py
++++ nr_animal.py
+@@ -65,9 +65,4 @@
+ ap.add_argument("--sa_step_r", type=float, nargs=2, default=[0.5, 0.03], help="u_nhiet (SA): rotation angle (rad) start, end")
+ ap.add_argument("--sa_p_move", type=float, default=0.5, help="u_nhiet (SA): probability of a translation move (otherwise rotation)")
+-ap.add_argument("--sa_p_reloc", type=float, default=0.0, help="HP-R: probability that a small-part proposal is a prediction-guided relocation move (0 = off)")
+-ap.add_argument("--sa_reloc_M", type=int, default=8, help="HP-R: number of candidate poses mau_tu_the per relocation step (all counted in the budget)")
+-ap.add_argument("--sa_reloc_C", type=float, default=20.0, help="HP-R: refresh D̂ when the small-stage penalty evaluations since the last refresh ≥ C·n (each refresh counts n)")
+-ap.add_argument("--sa_reloc_weight", choices=["dhat", "phat"], default="dhat", help="A2: weight for choosing parts to relocate: dhat = (D̂ − h1)₊ (HP-R); phat = the part's current hard penalty")
+-ap.add_argument("--un_p_nhay", type=float, default=0.0, help="SA-J: probability that a small-part proposal is a long jump (new pose from mau_tu_the, like PLACE's reset); 0 = off")
+ ap.add_argument("--sa_large_frac", type=float, default=0.2, help="u_nhiet (SA): budget fraction per configuration for large parts")
+ ap.add_argument("--sa_refresh_every", type=int, default=50, help="u_nhiet (SA): number of rounds between redraws of the fixed sample set")
+@@ -1061,77 +1056,4 @@
+     up = dE[dE > 0]
+     return float(up.mean()) / math.log(1 / p0) if up.numel() else ARG.sa_T1
+-def _jump(a, tn, Rn, t_cand, rbS, mt, nh, gen, slack):
+-    j = torch.rand(a.numel(), generator=gen, device=DEV, dtype=F64) < ARG.un_p_nhay; jk = torch.zeros_like(j)
+-    if not bool(j.any()): return tn, Rn, jk, 0, 0
+-    ij = j.nonzero().flatten(); tj, rj, _ = sample_pose(nh, a[ij].tolist(), g); Rj = rot6(rj); ra = rbS[a]
+-    xd = torch.cdist(tj, t_cand[a]) < (ra[ij][:, None] + ra[None, :] + S_FILT + DEL + slack + mt[a][None, :]); xd[torch.arange(ij.numel(), device=DEV), ij] = False
+-    xn = torch.cdist(tj, tj) < (ra[ij][:, None] + ra[ij][None, :] + S_FILT + DEL + slack); xn.fill_diagonal_(False)
+-    giu = ~(xd.any(1) | xn.any(1)); k_ = ij[giu]; tn = tn.clone(); Rn = Rn.clone(); tn[k_] = tj[giu]; Rn[k_] = Rj[giu]; jk[k_] = True
+-    return tn, Rn, jk, int(ij.numel()), int((~giu).sum())
+-
+-RELOC_KEYS = ("reloc_slot", "reloc_khong_ung_vien", "reloc_ung_vien", "reloc_bo_xung_dot", "reloc_de_xuat", "reloc_nhan", "reloc_bo_thanh_vien", "reloc_bo_slot", "reloc_danh_gia_ung_vien")
+-def _xmax_t(t_, nh, ii, jj, x, M, S, Rm):
+-    xs = x[:, :M].max(1).values
+-    if not ARG.u5_tam: return xs
+-    ci = t_[ii] + torch.einsum("pk,plk->pl", DEEPEST[nh.tid[ii]] * S[ii][:, None], Rm[ii])
+-    vc = phi_khung(ci[:, None, :], t_[jj][:, None, :], Rm[jj][:, None], S[jj][:, None], nh.tid[jj][:, None])
+-    xc = (khe_nn(nh.lid[ii], nh.lid[jj]) + DEL - vc)[:, 0] + R_INNER[nh.tid[ii]] * S[ii]
+-    return torch.maximum(xs, xc)
+-def _dhat_small(lon, nh, t_, Rm, P, M):
+-    n, m, _ = P.shape; S = nh.sc(); wk = _w_t(VOLK[nh.tid] * S ** 3)
+-    Dn = torch.clamp(cong_b(phi_vo(P), [T_NHO], SHELL_NAME)[:, :M].max(1).values, min=0.0)
+-    if CAM_NHO:
+-        cam = phi_cam(P, VANH[CAM_NHO]); x = S_CN + DEL - cam; a, aq, qn = _cam_chia(P, VANH[CAM_NHO], wk, cam)
+-        Dn = torch.maximum(Dn, (a * x)[:, :M].max(1).values)
+-    for b in lon:
+-        if b.loai not in RNL["doi_tac"]: continue
+-        wb = _w(_vol_b(b)); a = _a(wk, wb)
+-        Dn = torch.maximum(Dn, a * (S_NL + DEL - b.phi(P))[:, :M].max(1).values)
+-    i, j = neighbor_pairs(t_, S, nh.tid, t_, S, nh.tid, slack=SH["du_cap_kiem"], same=True, mA=nh.mien, mB=nh.mien, type_a=nh.lid, type_b=nh.lid)
+-    if i.numel():
+-        for c0 in range(0, i.numel(), 4096):
+-            ii, jj = i[c0:c0 + 4096], j[c0:c0 + 4096]
+-            v = phi_khung(P[ii], t_[jj][:, None, :], Rm[jj][:, None], S[jj][:, None], nh.tid[jj][:, None].expand(-1, m))
+-            a = _a(wk[ii], wk[jj]); into = a * _xmax_t(t_, nh, ii, jj, khe_nn(nh.lid[ii], nh.lid[jj]) + DEL - v, M, S, Rm)
+-            Dn = Dn.scatter_reduce(0, ii, into, "amax")
+-    return Dn
+-def _thr_reloc(): return h1 if ARG.sa_reloc_weight == "dhat" else 0.0
+-def _relocate(a, tn, Rn, t_cand, rbS, mt, nh, gen, slack, Dh, E_hard):
+-    assert getattr(ARG, "un_p_nhay", 0.0) == 0.0, "HP-R cannot be used together with SA-J"
+-    st = {k_: 0 for k_ in RELOC_KEYS if k_ != "reloc_nhan"}; na = a.numel()
+-    j = torch.rand(na, generator=gen, device=DEV, dtype=F64) < ARG.sa_p_reloc; jr = torch.zeros(na, dtype=torch.bool, device=DEV)
+-    m = int(j.sum()); st["reloc_slot"] = m
+-    if m == 0: return a, tn, Rn, jr, st
+-    w = torch.clamp(Dh - _thr_reloc(), min=0.0); mq = min(m, int((w > 0).sum())); st["reloc_khong_ung_vien"] = m - mq
+-    if mq == 0: return a, tn, Rn, jr, st
+-    q = torch.multinomial(w, mq, replacement=False, generator=gen); st["reloc_ung_vien"] = mq
+-    Mc = ARG.sa_reloc_M; qq = q.repeat_interleave(Mc)
+-    tj, rj, _ = sample_pose(nh, qq.tolist(), g); Rj = rot6(rj)
+-    Ec = E_hard(qq, tj, Rj).reshape(mq, Mc); st["reloc_danh_gia_ung_vien"] = mq * Mc
+-    bi = torch.arange(mq, device=DEV) * Mc + Ec.argmin(1); tq, Rq = tj[bi], Rj[bi]; to = t_cand[q]; rq = rbS[q]
+-    giu = []
+-    for i_ in range(mq):
+-        ok_ = True
+-        for k_ in giu:
+-            thr_ = float(rq[i_] + rq[k_]) + S_FILT + DEL + slack
+-            if min(float((x_ - y_).norm()) for x_ in (to[i_], tq[i_]) for y_ in (to[k_], tq[k_])) < thr_: ok_ = False; break
+-        if ok_: giu.append(i_)
+-        else: st["reloc_bo_xung_dot"] += 1
+-    gi = torch.tensor(giu, device=DEV, dtype=torch.long); kq = q[gi]; tk, Rk, tko, rk = tq[gi], Rq[gi], to[gi], rq[gi]
+-    is_q = (a[:, None] == kq[None, :]).any(1)
+-    thr = rbS[a][:, None] + rk[None, :] + S_FILT + DEL + slack + mt[a][:, None]
+-    bo = ((torch.cdist(t_cand[a], tk) < thr) | (torch.cdist(t_cand[a], tko) < thr)).any(1) & ~is_q
+-    bs = torch.zeros(na, dtype=torch.bool, device=DEV); bs[j.nonzero().flatten()[:mq][gi]] = True; bs &= ~is_q & ~bo
+-    st["reloc_bo_thanh_vien"] = int(bo.sum()); st["reloc_bo_slot"] = int(bs.sum()); st["reloc_de_xuat"] = len(giu)
+-    con = ~(bo | bs); a2, tn2, Rn2 = a[con], tn[con].clone(), Rn[con].clone(); jr2 = torch.zeros(a2.numel(), dtype=torch.bool, device=DEV); them = []
+-    for i_ in range(len(giu)):
+-        p_ = (a2 == kq[i_]).nonzero().flatten()
+-        if p_.numel(): tn2[p_] = tk[i_]; Rn2[p_] = Rk[i_]; jr2[p_] = True
+-        else: them.append(i_)
+-    if them:
+-        th = torch.tensor(them, device=DEV, dtype=torch.long)
+-        a2 = torch.cat([a2, kq[th]]); tn2 = torch.cat([tn2, tk[th]]); Rn2 = torch.cat([Rn2, Rk[th]]); jr2 = torch.cat([jr2, torch.ones(th.numel(), dtype=torch.bool, device=DEV)])
+-    return a2, tn2, Rn2, jr2, st
+-
+ def u_nhiet(lon, nh, k, ngan, rpt):
+     """Annealing on J(g) = Λ·Σ hard penalties + S(g): same penalty function, same β, same templates/sizes/initialization; translation + rotation only (fixed sizes).
+@@ -1184,5 +1106,5 @@
+             return Ls, Pb
+         def diem(t, Rm, L): return torch.einsum("nij,nmj->nmi", Rm, L) + t[:, None, :]
+-        def E_single(a, t, Rm, P, same=False):
++        def E_single(a, t, Rm, P):
+             """the part of J borne by small parts a (pose t, Rm, points P): Λ·(own penalty + 2·Σ_j (c_aj + c_ja)) + own soft penalty.
+             Total J of the small group = Λ·(Σ own + ½ Σ_a pair_a) + Σ soft — matches phat_nho (two-way index_add over ordered pairs)."""
+@@ -1212,5 +1134,5 @@
+             for r in REL.get("huong", []):
+                 cs = (Rm[:, :, 2] * shell_normal(t)).sum(-1).abs(); soft = soft + r["trong_so"] * relu2(math.cos(math.radians(r["lech_toi_da_do"])) - cs) * MK[r["a"]][a]
+-            if ARG.no_soft or same: soft = soft * 0
++            if ARG.no_soft: soft = soft * 0
+             return W * (L + cp) + soft, W * (L + 0.5 * cp) + soft
+         def indep_set(mt):
+@@ -1238,28 +1160,11 @@
+             Eo, _ = E_single(a, t_cand[a], Rc[a], Pc[a]); En, _ = E_single(a, tn, Rn, diem(tn, Rn, Ls[a])); dEs.append(En - Eo)
+         T0 = max(_T0(torch.cat(dEs), ARG.sa_p0), ARG.sa_T1); s2["T0"] = T0; t2 = time.time(); vong = 0
+-        if ARG.sa_p_reloc > 0:
+-            if ARG.sa_reloc_weight == "dhat": RELOC_PRED = {"Dh": _dhat_small(lon, nh, t_cand, Rc, Pc, M_SMALL)}; COUNTERS["danh_gia"] += n; RELOC_PRED["moc"] = COUNTERS["danh_gia"]
+-            else: RELOC_PRED = {"Dh": E_single(ia, t_cand, Rc, Pc, same=True)[0]}; RELOC_PRED["moc"] = COUNTERS["danh_gia"]; s2["reloc_trong"] = ARG.sa_reloc_weight
+-            s2.update({k_: 0 for k_ in RELOC_KEYS}); s2.update({"reloc_lam_moi_dhat": 1, "reloc_n_duong_dhat": int((RELOC_PRED["Dh"] > _thr_reloc()).sum()), "p_reloc": ARG.sa_p_reloc, "reloc_M": ARG.sa_reloc_M, "reloc_C": ARG.sa_reloc_C})
+         while (vong < ARG.sa_rounds_small) if SA_BY_ROUNDS else (time.time() < t_end):
+             u = vong / ARG.sa_rounds_small if SA_BY_ROUNDS else (time.time() - t2) / max(t_end - t2, 1e-9); Tn = T0 * (ARG.sa_T1 / T0) ** min(u, 1.0)
+             if vong and vong % ARG.sa_refresh_every == 0: Ls, Pb = mau(); Pc = diem(t_cand, Rc, Ls)
+-            a = indep_set(3 * schedule(u, ARG.sa_step_t) * rbS); tn, Rn = propose_batch(a, u)
+-            if ARG.un_p_nhay > 0:
+-                tn, Rn, jk, n_cand_, n_drop_ = _jump(a, tn, Rn, t_cand, rbS, 3 * schedule(u, ARG.sa_step_t) * rbS, nh, gen, slack)
+-                s2["nhay_ung_vien"] = s2.get("nhay_ung_vien", 0) + n_cand_; s2["nhay_bo_xung_dot"] = s2.get("nhay_bo_xung_dot", 0) + n_drop_; s2["nhay_de_xuat"] = s2.get("nhay_de_xuat", 0) + int(jk.sum())
+-            if ARG.sa_p_reloc > 0:
+-                if COUNTERS["danh_gia"] - RELOC_PRED["moc"] >= ARG.sa_reloc_C * n:
+-                    if ARG.sa_reloc_weight == "dhat": RELOC_PRED["Dh"] = _dhat_small(lon, nh, t_cand, Rc, Pc, M_SMALL); COUNTERS["danh_gia"] += n
+-                    else: RELOC_PRED["Dh"] = E_single(ia, t_cand, Rc, Pc, same=True)[0]
+-                    RELOC_PRED["moc"] = COUNTERS["danh_gia"]; s2["reloc_lam_moi_dhat"] += 1; s2["reloc_n_duong_dhat"] += int((RELOC_PRED["Dh"] > _thr_reloc()).sum())
+-                a, tn, Rn, jr, st_r = _relocate(a, tn, Rn, t_cand, rbS, 3 * schedule(u, ARG.sa_step_t) * rbS, nh, gen, slack, RELOC_PRED["Dh"], lambda a_, t_, R_: E_single(a_, t_, R_, diem(t_, R_, Ls[a_]), same=True)[0])
+-                for kr_, vr_ in st_r.items(): s2[kr_] += vr_
+-            Pn = diem(tn, Rn, Ls[a])
++            a = indep_set(3 * schedule(u, ARG.sa_step_t) * rbS); tn, Rn = propose_batch(a, u); Pn = diem(tn, Rn, Ls[a])
+             Eo, _ = E_single(a, t_cand[a], Rc[a], Pc[a]); En, _ = E_single(a, tn, Rn, Pn); d_ = En - Eo
+             ok = (d_ <= 0) | (torch.rand(a.numel(), generator=gen, device=DEV, dtype=F64) < torch.exp(-d_.clamp_min(0) / Tn))
+             ac = a[ok]; t_cand[ac] = tn[ok]; Rc[ac] = Rn[ok]; Pc[ac] = Pn[ok]
+-            if ARG.sa_p_reloc > 0: s2["reloc_nhan"] += int((ok & jr).sum()); RELOC_PRED["Dh"][a[ok & jr]] = 0.0
+-            if ARG.un_p_nhay > 0: s2["nhay_nhan"] = s2.get("nhay_nhan", 0) + int((ok & jk).sum()); s2["p_nhay"] = ARG.un_p_nhay
+             s2["de_xuat"] += a.numel(); s2["nhan"] += int(ok.sum()); s2["co_tap"] += a.numel(); vong += 1
+         s2["vong"] = vong; s2["giay"] = round(time.time() - t2, 3); s2["co_tap_tb"] = s2["co_tap"] / max(vong, 1); del s2["co_tap"]

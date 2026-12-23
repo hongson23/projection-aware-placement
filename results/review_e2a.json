@@ -1,0 +1,602 @@
+{
+ "kiem": {
+  "md5_ok": 52,
+  "seed_ok": 52,
+  "knap_ok": 52,
+  "hd_copy_ok": 52,
+  "M4096": 52,
+  "bp_eq_tuthe": 52,
+  "ER_in_bp": 0,
+  "n2_vs_bd_maxlech": 51,
+  "lech_P_max": 9.57334944591854e-06,
+  "n_luot": 52
+ },
+ "chinh": {
+  "D5|P4": {
+   "n": 8050,
+   "n_thieu": 0,
+   "rho": 0.9,
+   "tau": 0.75,
+   "rho_m1": 0.477,
+   "n_m1": 417,
+   "rho_m2": 0.595,
+   "n_m2": 692,
+   "rho_m3": 0.868,
+   "n_m3": 6452,
+   "n_m0": 489,
+   "n_vuot": 0,
+   "pt_vuot": 0.0,
+   "pt_m2_trong_vuot": null,
+   "pt_D0": 6.1,
+   "pt_H0": 17.6,
+   "pt_H_lt_h": 100.0,
+   "HD_q": [
+    0.0007,
+    0.0041,
+    0.0101,
+    0.036,
+    0.1362
+   ],
+   "D_q": [
+    0.0044,
+    0.0084,
+    0.015,
+    0.0435,
+    0.1496
+   ],
+   "n_HD_distinct": 601,
+   "rho_D_gt0": 0.885,
+   "rho_H_gt_h": null,
+   "n_H_gt_h": 0,
+   "rho_H_le_h": 0.9,
+   "rho_m0_excl": 0.885,
+   "rho_trong_loai_tb_trong_so": 0.886,
+   "loai_lon_nhat": [
+    [
+     "ti_the",
+     6000
+    ],
+    [
+     "lysosome",
+     2000
+    ],
+    [
+     "nhan_con",
+     20
+    ],
+    [
+     "nhan",
+     10
+    ]
+   ],
+   "rho_theo_seed": [
+    0.858,
+    0.907,
+    0.88,
+    0.901,
+    0.941,
+    0.848,
+    0.887,
+    0.857,
+    0.86,
+    0.911
+   ]
+  },
+  "D5|PA-PLACE": {
+   "n": 8050,
+   "n_thieu": 0,
+   "rho": 0.654,
+   "tau": 0.546,
+   "rho_m1": 0.504,
+   "n_m1": 1917,
+   "rho_m2": 0.549,
+   "n_m2": 1428,
+   "rho_m3": 0.597,
+   "n_m3": 1992,
+   "n_m0": 2713,
+   "n_vuot": 0,
+   "pt_vuot": 0.0,
+   "pt_m2_trong_vuot": null,
+   "pt_D0": 33.7,
+   "pt_H0": 71.3,
+   "pt_H_lt_h": 100.0,
+   "HD_q": [
+    0.0,
+    0.0,
+    0.0002,
+    0.0027,
+    0.0333
+   ],
+   "D_q": [
+    0.0,
+    0.001,
+    0.0027,
+    0.0059,
+    0.0334
+   ],
+   "n_HD_distinct": 114,
+   "rho_D_gt0": 0.61,
+   "rho_H_gt_h": null,
+   "n_H_gt_h": 0,
+   "rho_H_le_h": 0.654,
+   "rho_m0_excl": 0.61,
+   "rho_trong_loai_tb_trong_so": 0.648,
+   "loai_lon_nhat": [
+    [
+     "ti_the",
+     6000
+    ],
+    [
+     "lysosome",
+     2000
+    ],
+    [
+     "nhan_con",
+     20
+    ],
+    [
+     "nhan",
+     10
+    ]
+   ],
+   "rho_theo_seed": [
+    0.66,
+    0.721,
+    0.5,
+    0.535,
+    0.683,
+    0.577,
+    0.631,
+    0.545,
+    0.72,
+    0.606
+   ]
+  },
+  "TV|PA-PLACE+F": {
+   "n": 272,
+   "n_thieu": 2602,
+   "rho": 0.248,
+   "tau": 0.206,
+   "rho_m1": 0.755,
+   "n_m1": 79,
+   "rho_m2": 0.714,
+   "n_m2": 34,
+   "rho_m3": 0.45,
+   "n_m3": 16,
+   "n_m0": 143,
+   "n_vuot": 7,
+   "pt_vuot": 2.57,
+   "pt_m2_trong_vuot": 28.6,
+   "pt_D0": 52.6,
+   "pt_H0": 8.1,
+   "pt_H_lt_h": 96.3,
+   "HD_q": [
+    0.0013,
+    0.0062,
+    0.0251,
+    0.0468,
+    0.0735
+   ],
+   "D_q": [
+    0.0,
+    0.0,
+    0.0017,
+    0.008,
+    0.0231
+   ],
+   "n_HD_distinct": 167,
+   "rho_D_gt0": 0.745,
+   "rho_H_gt_h": -0.494,
+   "n_H_gt_h": 10,
+   "rho_H_le_h": 0.231,
+   "rho_m0_excl": 0.745,
+   "rho_trong_loai_tb_trong_so": 0.148,
+   "loai_lon_nhat": [
+    [
+     "luc_lap",
+     177
+    ],
+    [
+     "ti_the",
+     85
+    ],
+    [
+     "peroxisome",
+     5
+    ],
+    [
+     "golgi",
+     3
+    ]
+   ],
+   "rho_theo_seed": [
+    0.367,
+    0.24,
+    0.284,
+    0.138,
+    0.135,
+    0.048
+   ]
+  },
+  "TV|PLACE": {
+   "n": 1031,
+   "n_thieu": 1843,
+   "rho": 0.943,
+   "tau": 0.846,
+   "rho_m1": 0.882,
+   "n_m1": 379,
+   "rho_m2": 0.922,
+   "n_m2": 312,
+   "rho_m3": 0.922,
+   "n_m3": 286,
+   "n_m0": 54,
+   "n_vuot": 29,
+   "pt_vuot": 2.81,
+   "pt_m2_trong_vuot": 93.1,
+   "pt_D0": 5.2,
+   "pt_H0": 0.7,
+   "pt_H_lt_h": 69.1,
+   "HD_q": [
+    0.0064,
+    0.0257,
+    0.0611,
+    0.1543,
+    0.4137
+   ],
+   "D_q": [
+    0.0043,
+    0.0195,
+    0.0518,
+    0.1422,
+    0.3905
+   ],
+   "n_HD_distinct": 616,
+   "rho_D_gt0": 0.955,
+   "rho_H_gt_h": 0.834,
+   "n_H_gt_h": 318,
+   "rho_H_le_h": 0.881,
+   "rho_m0_excl": 0.955,
+   "rho_trong_loai_tb_trong_so": 0.922,
+   "loai_lon_nhat": [
+    [
+     "luc_lap",
+     499
+    ],
+    [
+     "ti_the",
+     481
+    ],
+    [
+     "peroxisome",
+     41
+    ],
+    [
+     "nhan",
+     6
+    ]
+   ],
+   "rho_theo_seed": [
+    0.937,
+    0.885,
+    0.963,
+    0.954,
+    0.938,
+    0.954
+   ]
+  },
+  "k08|P4": {
+   "n": 8049,
+   "n_thieu": 1,
+   "rho": 0.97,
+   "tau": 0.873,
+   "rho_m1": 0.523,
+   "n_m1": 31,
+   "rho_m2": 0.825,
+   "n_m2": 72,
+   "rho_m3": 0.969,
+   "n_m3": 7903,
+   "n_m0": 43,
+   "n_vuot": 1,
+   "pt_vuot": 0.01,
+   "pt_m2_trong_vuot": 100.0,
+   "pt_D0": 0.5,
+   "pt_H0": 1.1,
+   "pt_H_lt_h": 92.0,
+   "HD_q": [
+    0.0376,
+    0.0579,
+    0.1098,
+    0.2032,
+    0.7591
+   ],
+   "D_q": [
+    0.0384,
+    0.0581,
+    0.121,
+    0.2218,
+    0.4427
+   ],
+   "n_HD_distinct": 2113,
+   "rho_D_gt0": 0.97,
+   "rho_H_gt_h": 0.803,
+   "n_H_gt_h": 642,
+   "rho_H_le_h": 0.962,
+   "rho_m0_excl": 0.97,
+   "rho_trong_loai_tb_trong_so": 0.968,
+   "loai_lon_nhat": [
+    [
+     "ti_the",
+     6000
+    ],
+    [
+     "lysosome",
+     1999
+    ],
+    [
+     "nhan_con",
+     20
+    ],
+    [
+     "nhan",
+     10
+    ]
+   ],
+   "rho_theo_seed": [
+    0.959,
+    0.967,
+    0.97,
+    0.962,
+    0.961,
+    0.969,
+    0.97,
+    0.973,
+    0.973,
+    0.971
+   ]
+  },
+  "k08|PA-PLACE": {
+   "n": 8050,
+   "n_thieu": 0,
+   "rho": 0.952,
+   "tau": 0.83,
+   "rho_m1": 0.129,
+   "n_m1": 15,
+   "rho_m2": 0.847,
+   "n_m2": 47,
+   "rho_m3": 0.951,
+   "n_m3": 7945,
+   "n_m0": 43,
+   "n_vuot": 0,
+   "pt_vuot": 0.0,
+   "pt_m2_trong_vuot": null,
+   "pt_D0": 0.5,
+   "pt_H0": 0.9,
+   "pt_H_lt_h": 99.8,
+   "HD_q": [
+    0.0271,
+    0.0412,
+    0.0584,
+    0.0951,
+    0.2402
+   ],
+   "D_q": [
+    0.0299,
+    0.043,
+    0.0601,
+    0.0997,
+    0.2431
+   ],
+   "n_HD_distinct": 1223,
+   "rho_D_gt0": 0.952,
+   "rho_H_gt_h": 0.791,
+   "n_H_gt_h": 13,
+   "rho_H_le_h": 0.952,
+   "rho_m0_excl": 0.952,
+   "rho_trong_loai_tb_trong_so": 0.953,
+   "loai_lon_nhat": [
+    [
+     "ti_the",
+     6000
+    ],
+    [
+     "lysosome",
+     2000
+    ],
+    [
+     "nhan_con",
+     20
+    ],
+    [
+     "nhan",
+     10
+    ]
+   ],
+   "rho_theo_seed": [
+    0.951,
+    0.943,
+    0.957,
+    0.942,
+    0.937,
+    0.937,
+    0.944,
+    0.939,
+    0.962,
+    0.952
+   ]
+  }
+ },
+ "TV_day_du|PLACE": {
+  "n": 2874,
+  "n_thieu": 0,
+  "rho": 0.976,
+  "tau": 0.947,
+  "rho_m1": 0.882,
+  "n_m1": 379,
+  "rho_m2": 0.922,
+  "n_m2": 312,
+  "rho_m3": 0.922,
+  "n_m3": 286,
+  "n_m0": 1897,
+  "n_vuot": 29,
+  "pt_vuot": 1.01,
+  "pt_m2_trong_vuot": 93.1,
+  "pt_D0": 66.0,
+  "pt_H0": 64.4,
+  "pt_H_lt_h": 88.9,
+  "HD_q": [
+   0.0,
+   0.0,
+   0.0083,
+   0.0953,
+   0.4137
+  ],
+  "D_q": [
+   0.0,
+   0.0,
+   0.0062,
+   0.0793,
+   0.3905
+  ],
+  "n_HD_distinct": 616,
+  "rho_D_gt0": 0.955,
+  "rho_H_gt_h": 0.834,
+  "n_H_gt_h": 318,
+  "rho_H_le_h": 0.961,
+  "rho_m0_excl": 0.955,
+  "rho_trong_loai_tb_trong_so": 0.96,
+  "loai_lon_nhat": [
+   [
+    "ti_the",
+    2044
+   ],
+   [
+    "luc_lap",
+    596
+   ],
+   [
+    "peroxisome",
+    180
+   ],
+   [
+    "golgi",
+    48
+   ]
+  ],
+  "rho_theo_seed": [
+   0.976,
+   0.971,
+   0.978,
+   0.966,
+   0.978,
+   0.982
+  ]
+ },
+ "TV_thieu_khoa|PLACE": {
+  "n": 1843,
+  "HDn2_0": 1843,
+  "HDn2_None": 0,
+  "D0": 1843,
+  "m0": 1843,
+  "D_max": 0.0,
+  "D_gt_h": 0
+ },
+ "TV_day_du|PA-PLACE+F": {
+  "n": 2874,
+  "n_thieu": 0,
+  "rho": 0.689,
+  "tau": 0.675,
+  "rho_m1": 0.755,
+  "n_m1": 79,
+  "rho_m2": 0.714,
+  "n_m2": 34,
+  "rho_m3": 0.45,
+  "n_m3": 16,
+  "n_m0": 2745,
+  "n_vuot": 7,
+  "pt_vuot": 0.24,
+  "pt_m2_trong_vuot": 28.6,
+  "pt_D0": 95.5,
+  "pt_H0": 91.3,
+  "pt_H_lt_h": 99.7,
+  "HD_q": [
+   0.0,
+   0.0,
+   0.0,
+   0.0054,
+   0.0735
+  ],
+  "D_q": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0231
+  ],
+  "n_HD_distinct": 167,
+  "rho_D_gt0": 0.745,
+  "rho_H_gt_h": -0.494,
+  "n_H_gt_h": 10,
+  "rho_H_le_h": 0.686,
+  "rho_m0_excl": 0.745,
+  "rho_trong_loai_tb_trong_so": 0.651,
+  "loai_lon_nhat": [
+   [
+    "ti_the",
+    2044
+   ],
+   [
+    "luc_lap",
+    596
+   ],
+   [
+    "peroxisome",
+    180
+   ],
+   [
+    "golgi",
+    48
+   ]
+  ],
+  "rho_theo_seed": [
+   0.794,
+   0.57,
+   0.647,
+   0.732,
+   0.63,
+   0.569
+  ]
+ },
+ "TV_thieu_khoa|PA-PLACE+F": {
+  "n": 2602,
+  "HDn2_0": 2602,
+  "HDn2_None": 0,
+  "D0": 2602,
+  "m0": 2602,
+  "D_max": 0.0,
+  "D_gt_h": 0
+ },
+ "han_che_mien|D5": {
+  "HD_p95_PAPLACE": 0.0027,
+  "n_P4_trong_mien": 3349,
+  "rho_P4_trong_mien": 0.669,
+  "rho_P4_HD_le_h": 0.9,
+  "rho_P4_ghep_phan_bo_HD": 0.736,
+  "n_ghep": 3677
+ },
+ "han_che_mien|k08": {
+  "HD_p95_PAPLACE": 0.0951,
+  "n_P4_trong_mien": 5693,
+  "rho_P4_trong_mien": 0.928,
+  "rho_P4_HD_le_h": 0.962,
+  "rho_P4_ghep_phan_bo_HD": 0.938,
+  "n_ghep": 6057
+ },
+ "han_che_mien|TV": {
+  "HD_p95_PAPLACE": 0.0468,
+  "n_P4_trong_mien": 688,
+  "rho_P4_trong_mien": 0.884,
+  "rho_P4_HD_le_h": 0.881,
+  "rho_P4_ghep_phan_bo_HD": 0.916,
+  "n_ghep": 283
+ }
+}

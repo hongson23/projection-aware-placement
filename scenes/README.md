@@ -1,0 +1,14 @@
+# scenes/ — scene specifications
+
+| folder | scenes |
+|---|---|
+| `cells/` | synthetic animal cells (`animal_v12.json`: D5; `animal_v12_gap0.8/0.9/1.0.json`: K08, K09, K10; `_L300`, `_L1000`: weight variants of K08) and the plant cell PC (`plant_v12.json`); generators `make_specs_v12.py`, `make_spec_k09.py`, `make_spec_k10.py` |
+| `segmented/` | segmented cells N14 and Allen15: per-cell specifications (`animal_n14_<cell>.json`), cell selection (`selection*.json`, `selection_cells.csv`), preparation scripts; `cells/<id>/meta.json` holds the metadata of each container (the segmentations themselves are not redistributed) |
+| `housings/` | ribbed housing Ed (`spec_e7mini_scale0.65.json`) and compartmented housing CH (`spec_ch_scale0.65.json`), with their generators and pinned settings |
+| `rigid_box/` | rigid-part box (`spec_e7l.json`), the 40 Thingi10K parts (`list.json`: object IDs and scales; `selection/`: the selection record), `select_parts.py`, `make_spec_rigid_box.py` |
+| `templates/` | AI-generated templates used by D4A2_N1 (`--thu_vien A`), under their run names (`ti_the_*` mitochondria, `nhan_*` nucleus, ...: the frozen rule files of the checker name them); `danh_sach.json` (earlier list, used by PAR-Pack and DR at D4A2_N1) and `danh_sach_v2.json` (final list, other methods; the runs point to it with `DS_AI=ai/khuon_chon/danh_sach_v2.json`, the server folder of these files); see Supplementary Section S6 |
+| `settings/` | pinned run settings read by the queue scripts (annealing rounds, lambda, selected configurations) |
+
+The generators write the specifications under their run names in the run folders (for example `make_specs_v12.py` writes `dac_ta/v12/dong_vat_v12.json`, stored here as `cells/animal_v12.json`); the contents are byte-identical to the stored files. `CODE_EQUIVALENCE.tsv` maps every stored file to its server path.
+
+AI-generated templates (`templates/`): according to the project notes, each template was made from a text prompt by FLUX.1-dev (text to image, 1024 x 1024) and TRELLIS.2-4B (image to textured mesh), then closed into a watertight shell on a voxel grid and normalised (centred, principal axes, longest axis = 1). Each `.npz` stores the closed triangle mesh (`v`, `f`; centre `c`, axes `U`, length `dai`, source `nguon`); the builders compute its SDF with libigl. An automatic gate followed by visual inspection selected the templates; `danh_sach_v2.json` drops `nhan_s2` (hollow shell). Licenses: TRELLIS.2 and its model are released under the MIT License (github.com/microsoft/TRELLIS.2). FLUX.1-dev is under the FLUX.1 [dev] Non-Commercial License v1.1.1 (huggingface.co/black-forest-labs/FLUX.1-dev), whose licensor claims no ownership of outputs and forbids using them to train, fine-tune or distill a competing model; the templates are distributed here for research use, disclosed as AI-generated, and were inspected before release.

@@ -1,0 +1,182 @@
+{
+ "hp_k08_6511": {
+  "k_goc": 0,
+  "k_doi_xung": 1,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/lai/kq/k08_lai_6511"
+ },
+ "sa_k08_6511": {
+  "k_goc": 0,
+  "k_doi_xung": 0,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/lai/kq/k08_sa_6511"
+ },
+ "p4_k08_6511": {
+  "k_goc": 1,
+  "k_doi_xung": 1,
+  "dir": "bo_dung_chung/tang_dg/bs1208/hp/kq/gd_p4_k08_6511"
+ },
+ "hp_k08_6512": {
+  "k_goc": 2,
+  "k_doi_xung": 2,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/lai/kq/k08_lai_6512"
+ },
+ "sa_k08_6512": {
+  "k_goc": 2,
+  "k_doi_xung": 2,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/lai/kq/k08_sa_6512"
+ },
+ "p4_k08_6512": {
+  "k_goc": 3,
+  "k_doi_xung": 3,
+  "dir": "bo_dung_chung/tang_dg/bs1208/hp/kq/s6_p4_k08_6512"
+ },
+ "hp_k08_6513": {
+  "k_goc": 3,
+  "k_doi_xung": 3,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/lai/kq/k08_lai_6513"
+ },
+ "sa_k08_6513": {
+  "k_goc": 1,
+  "k_doi_xung": 1,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/lai/kq/k08_sa_6513"
+ },
+ "p4_k08_6513": {
+  "k_goc": 3,
+  "k_doi_xung": 3,
+  "dir": "bo_dung_chung/tang_dg/bs1208/hp/kq/s6_p4_k08_6513"
+ },
+ "hp_k08_6514": {
+  "k_goc": 0,
+  "k_doi_xung": 0,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/lai/kq/k08_lai_6514"
+ },
+ "sa_k08_6514": {
+  "k_goc": 2,
+  "k_doi_xung": 2,
+  "dir": "bo_dung_chung/tang_dg/bs1208/hp/kq/k08_sa_6514r"
+ },
+ "p4_k08_6514": {
+  "k_goc": 2,
+  "k_doi_xung": 2,
+  "dir": "bo_dung_chung/tang_dg/bs1208/hp/kq/s6_p4_k08_6514"
+ },
+ "hp_k08_6515": {
+  "k_goc": 2,
+  "k_doi_xung": 1,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/lai/kq/k08_lai_6515"
+ },
+ "sa_k08_6515": {
+  "k_goc": 1,
+  "k_doi_xung": 1,
+  "dir": "bo_dung_chung/tang_dg/bs1208/hp/kq/k08_sa_6515r"
+ },
+ "p4_k08_6515": {
+  "k_goc": 1,
+  "k_doi_xung": 1,
+  "dir": "bo_dung_chung/tang_dg/bs1208/hp/kq/s6_p4_k08_6515"
+ },
+ "hp_k08_6516": {
+  "k_goc": 1,
+  "k_doi_xung": 1,
+  "dir": "bo_dung_chung/tang_dg/bs1208/hp/kq/k08_hp_6516"
+ },
+ "sa_k08_6516": {
+  "k_goc": 3,
+  "k_doi_xung": 3,
+  "dir": "bo_dung_chung/tang_dg/bs1208/hp/kq/k08_sa_6516"
+ },
+ "p4_k08_6516": {
+  "k_goc": 1,
+  "k_doi_xung": 1,
+  "dir": "bo_dung_chung/tang_dg/bs1208/hp/kq/s6_p4_k08_6516"
+ },
+ "hp_ed_8101": {
+  "k_goc": 1,
+  "k_doi_xung": 1,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/lai/kq/e7_lai_l1_8101"
+ },
+ "sa_ed_8101": {
+  "k_goc": 1,
+  "k_doi_xung": 1,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/kq/e7_ed_sa_8101"
+ },
+ "p4_ed_8101": {
+  "k_goc": 3,
+  "k_doi_xung": 3,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/kq/e7_ed_p4_8101"
+ },
+ "hp_ed_8102": {
+  "k_goc": 3,
+  "k_doi_xung": 3,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/lai/kq/e7_lai_l1_8102"
+ },
+ "sa_ed_8102": {
+  "k_goc": 3,
+  "k_doi_xung": 3,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/kq/e7_ed_sa_8102"
+ },
+ "p4_ed_8102": {
+  "k_goc": 3,
+  "k_doi_xung": 3,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/kq/e7_ed_p4_8102"
+ },
+ "hp_ed_8103": {
+  "k_goc": 3,
+  "k_doi_xung": 3,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/lai/kq/e7_lai_l1_8103"
+ },
+ "sa_ed_8103": {
+  "k_goc": 1,
+  "k_doi_xung": 1,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/kq/e7_ed_sa_8103"
+ },
+ "p4_ed_8103": {
+  "k_goc": 0,
+  "k_doi_xung": 0,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/kq/e7_ed_p4_8103"
+ },
+ "hp_ed_8104": {
+  "k_goc": 1,
+  "k_doi_xung": 2,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/lai/kq/e7_lai_l1_8104"
+ },
+ "sa_ed_8104": {
+  "k_goc": 1,
+  "k_doi_xung": 1,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/kq/e7_ed_sa_8104"
+ },
+ "p4_ed_8104": {
+  "k_goc": 1,
+  "k_doi_xung": 2,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/kq/e7_ed_p4_8104"
+ },
+ "hp_ed_8105": {
+  "k_goc": 3,
+  "k_doi_xung": 2,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/lai/kq/e7_lai_l1_8105"
+ },
+ "sa_ed_8105": {
+  "k_goc": 1,
+  "k_doi_xung": 0,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/kq/e7_ed_sa_8105"
+ },
+ "p4_ed_8105": {
+  "k_goc": 3,
+  "k_doi_xung": 3,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/kq/e7_ed_p4_8105"
+ },
+ "hp_ed_8106": {
+  "k_goc": 1,
+  "k_doi_xung": 1,
+  "dir": "bo_dung_chung/tang_dg/bs1208/hp/kq/ed_hp_8106"
+ },
+ "sa_ed_8106": {
+  "k_goc": 1,
+  "k_doi_xung": 3,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/kq/e7_ed_sa_8106"
+ },
+ "p4_ed_8106": {
+  "k_goc": 1,
+  "k_doi_xung": 1,
+  "dir": "bo_dung_chung/tang_dg/bs1208/e7/kq/e7_ed_p4_8106"
+ }
+}

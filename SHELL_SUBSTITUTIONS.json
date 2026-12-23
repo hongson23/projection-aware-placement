@@ -1,0 +1,593 @@
+{
+ "_doc": "Explicit substitutions of the released shell scripts: each entry gives the script, the run line (comments removed), the released line(s) and the reason. Any other difference between a released line and its run line is inside the text of a message.",
+ "substitutions": [
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "E=$GOC/envs/cellpack/bin/python; B=$HOME/miniforge3/envs/b2demo/bin/python; CG=$GOC/chay_gpu.sh",
+   "release": "HERE=$(dirname \"$(readlink -f \"$0\")\"); REPO=$(dirname \"$(dirname \"$HERE\")\")\nE=${CELLPACK_PYTHON:-python3}; B=${PYTHON:-python3}; CG=$REPO/checker/run_gpu.sh",
+   "reason": "interpreter through $PYTHON / $CELLPACK_PYTHON; project root on the server through $PARPACK_ROOT; code of this repository through $HERE/$REPO; released script names"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "  for p in $(pgrep -f \"[c]au_noi_cp_e3.py .*--thu_muc $V|[c]hay_cp_gpu.py --vao $V|[k]iem_cau_noi_e3.py --thu_muc $V\"); do",
+   "release": "  for p in $(pgrep -f \"[b]ridge_cellpack.py .*--thu_muc $V|[r]un_cellpack_gpu.py --in_path $V|[v]erify_bridge_cellpack.py --thu_muc $V\"); do",
+   "reason": "options of the released script called (RENAME_MAP.tsv, kind flag); process names = released script names; released script names"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "HN=$H; DUNG_F=$V/DUNG; source $C/v122e3/gpu_n1.sh",
+   "release": "HN=$H; DUNG_F=$V/DUNG; source $HERE/gpu_gate_n1.sh",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "  ( cd $P; chay $D/xuat_h$h.log env $ENV1 CUDA_VISIBLE_DEVICES=\"\" $(ds_ai $o) taskset -c $cpu nice -n 5 $B $V/cau_noi_cp_e3.py xuat --thu_muc $D --k $k --thiet_bi cpu --h_luoi_ngan $h -- $(bd_args $o $s $D/bd) )",
+   "release": "  ( cd $P; chay $D/xuat_h$h.log env $ENV1 CUDA_VISIBLE_DEVICES=\"\" $(ds_ai $o) taskset -c $cpu nice -n 5 $B $HERE/bridge_cellpack.py xuat --thu_muc $D --k $k --device cpu --h_cmpt_grid $h -- $(bd_args $o $s $D/bd) )",
+   "reason": "path of code of this repository (released script name); options of the released script called (RENAME_MAP.tsv, kind flag)"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "  if grep -aq \"không kín\" $D/xuat_h$h.log 2>/dev/null; then",
+   "release": "  if grep -aq \"not watertight\" $D/xuat_h$h.log 2>/dev/null; then",
+   "reason": "message printed by the released bridges"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "  chay $R/cp.log env $ENV1 CUDA_VISIBLE_DEVICES=\"\" taskset -c $cpu $E $G/chay_cp_gpu.py --vao $D --ra_dir $R --seed $((10 * s + k)) --thu_tu ban_kinh_giam --bo tac_gia || { find $R/cp_out -name '*_grid.dat' -delete 2>/dev/null; return 1; }",
+   "release": "  chay $R/cp.log env $ENV1 CUDA_VISIBLE_DEVICES=\"\" taskset -c $cpu $E $HERE/run_cellpack_gpu.py --in_path $D --out_dir $R --seed $((10 * s + k)) --thu_tu ban_kinh_giam --bo tac_gia || { find $R/cp_out -name '*_grid.dat' -delete 2>/dev/null; return 1; }",
+   "reason": "path of code of this repository (released script name); options of the released script called (RENAME_MAP.tsv, kind flag)"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "      $E $G/chay_cp_gpu.py --vao $D --ra_dir $R --seed $((10 * s + k)) --thu_tu $TT --bo $BO $SP || { find $R/cp_out -name '*_grid.dat' -delete 2>/dev/null; return 1; }",
+   "release": "      $E $HERE/run_cellpack_gpu.py --in_path $D --out_dir $R --seed $((10 * s + k)) --thu_tu $TT --bo $BO $SP || { find $R/cp_out -name '*_grid.dat' -delete 2>/dev/null; return 1; }",
+   "reason": "path of code of this repository (released script name); options of the released script called (RENAME_MAP.tsv, kind flag)"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "  $E $C/v122/rs_dieu_kien_m.py $V/thu/*_k*/dau_vao_cellpack.json > $H/dieu_kien_m.txt 2>&1",
+   "release": "  $E $HERE/check_prune_condition.py $V/thu/*_k*/dau_vao_cellpack.json > $H/dieu_kien_m.txt 2>&1",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "  else $E $V/chon_cap_e3.py $V/thu > $H/cap.txt 2> $H/cap_bang.txt || return 1; fi",
+   "release": "  else $E $HERE/select_equiv_pairs.py $V/thu > $H/cap.txt 2> $H/cap_bang.txt || return 1; fi",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "    [ -e $H/ss/$ten.json ] || { if [ \"$DRY\" = 1 ]; then echo '{\"ket_luan\": \"TRUNG\"}' > $H/ss/$ten.json; else $E $G/so_sanh.py $D/cp_goc $D/cp_chinh --ra $H/ss/$ten.json > /dev/null 2>&1; fi; log \"SO_SANH $ten $(grep -o '\"ket_luan\": \"[A-Z]*\"' $H/ss/$ten.json)\"; }",
+   "release": "    [ -e $H/ss/$ten.json ] || { if [ \"$DRY\" = 1 ]; then echo '{\"ket_luan\": \"TRUNG\"}' > $H/ss/$ten.json; else $E $HERE/compare_cellpack_runs.py $D/cp_goc $D/cp_chinh --ra $H/ss/$ten.json > /dev/null 2>&1; fi; log \"SO_SANH $ten $(grep -o '\"ket_luan\": \"[A-Z]*\"' $H/ss/$ten.json)\"; }",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "    ( cd $P; chay $D/chon.log env $ENV1 CUDA_VISIBLE_DEVICES=\"\" $(ds_ai $o) taskset -c $cpu $B $V/cau_noi_cp_e3.py chon --thu_muc $D --k $k --ket_qua_cp $D/cp_chinh/tu_the_cp.json --thiet_bi cpu -- $(bd_args $o $s $D/bd) ) || return 1",
+   "release": "    ( cd $P; chay $D/chon.log env $ENV1 CUDA_VISIBLE_DEVICES=\"\" $(ds_ai $o) taskset -c $cpu $B $HERE/bridge_cellpack.py chon --thu_muc $D --k $k --results_cp $D/cp_chinh/tu_the_cp.json --device cpu -- $(bd_args $o $s $D/bd) ) || return 1",
+   "reason": "path of code of this repository (released script name); options of the released script called (RENAME_MAP.tsv, kind flag)"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "  ( cd $P; chay $D/chon.log env $ENV1 CUDA_VISIBLE_DEVICES=\"\" taskset -c $cpu $B $V/cau_noi_cp_e3.py chon --thu_muc $D --k 0 --ket_qua_cp $D/cp_chinh/tu_the_cp.json --thiet_bi cpu -- $(bd_args D1 6201 $D/bd) ) || return 1",
+   "release": "  ( cd $P; chay $D/chon.log env $ENV1 CUDA_VISIBLE_DEVICES=\"\" taskset -c $cpu $B $HERE/bridge_cellpack.py chon --thu_muc $D --k 0 --results_cp $D/cp_chinh/tu_the_cp.json --device cpu -- $(bd_args D1 6201 $D/bd) ) || return 1",
+   "reason": "path of code of this repository (released script name); options of the released script called (RENAME_MAP.tsv, kind flag)"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "  ( cd $P; gpu_chay $(gb_n D1) $D/nhap_thu.log env OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 PYTHONNOUSERSITE=1 taskset -c $NHAN_N $B $V/cau_noi_cp_e3.py nhap --thu_muc $D --k 0 \\",
+   "release": "  ( cd $P; gpu_chay $(gb_n D1) $D/nhap_thu.log env OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 PYTHONNOUSERSITE=1 taskset -c $NHAN_N $B $HERE/bridge_cellpack.py nhap --thu_muc $D --k 0 \\",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "       --ket_qua_cp $D/cp_chinh/tu_the_cp.json --thiet_bi cuda --giay_dat $gd -- $(bd_args D1 6201 $D/bd) ) || return 1",
+   "release": "       --results_cp $D/cp_chinh/tu_the_cp.json --device cuda --giay_dat $gd -- $(bd_args D1 6201 $D/bd) ) || return 1",
+   "reason": "options of the released script called (RENAME_MAP.tsv, kind flag)"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "  ( cd $P; gpu_chay $GB $D/nhap_$nh.log env OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 PYTHONNOUSERSITE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True $(ds_ai $o) taskset -c $NHAN_N $B $V/cau_noi_cp_e3.py nhap --thu_muc $D --k $k \\",
+   "release": "  ( cd $P; gpu_chay $GB $D/nhap_$nh.log env OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 PYTHONNOUSERSITE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True $(ds_ai $o) taskset -c $NHAN_N $B $HERE/bridge_cellpack.py nhap --thu_muc $D --k $k \\",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "       --ket_qua_cp $D/cp_$nh/tu_the_cp.json --thiet_bi cuda --giay_dat $gd -- $(bd_args $o $s $D/bd) ) || return 1",
+   "release": "       --results_cp $D/cp_$nh/tu_the_cp.json --device cuda --giay_dat $gd -- $(bd_args $o $s $D/bd) ) || return 1",
+   "reason": "options of the released script called (RENAME_MAP.tsv, kind flag)"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "        X0) viec_X D1 6201 0 $cpu && { ( cd $P; chay $(dir_cf D1 6201 0)/kiem.log env $ENV1 CUDA_VISIBLE_DEVICES=\"\" taskset -c $cpu $B $V/kiem_cau_noi_e3.py --thu_muc $(dir_cf D1 6201 0) \\",
+   "release": "        X0) viec_X D1 6201 0 $cpu && { ( cd $P; chay $(dir_cf D1 6201 0)/kiem.log env $ENV1 CUDA_VISIBLE_DEVICES=\"\" taskset -c $cpu $B $HERE/verify_bridge_cellpack.py --thu_muc $(dir_cf D1 6201 0) \\",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "              --tt_nn1x $KQ/e3b_B_D1_nn1x_6201/thong_tin.json --tt_td $KQ/e3b_B_D1_td_6201/thong_tin.json -- $(bd_args D1 6201 $(dir_cf D1 6201 0)/bd) ); \\",
+   "release": "              --info_rej1x $KQ/e3b_B_D1_nn1x_6201/thong_tin.json --info_place $KQ/e3b_B_D1_td_6201/thong_tin.json -- $(bd_args D1 6201 $(dir_cf D1 6201 0)/bd) ); \\",
+   "reason": "options of the released script called (RENAME_MAP.tsv, kind flag)"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "      for p in $(pgrep -f \"[c]au_noi_cp_e3.py .*--thu_muc $V|[c]hay_cp_gpu.py --vao $V|[k]iem_cau_noi_e3.py --thu_muc $V\"); do",
+   "release": "      for p in $(pgrep -f \"[b]ridge_cellpack.py .*--thu_muc $V|[r]un_cellpack_gpu.py --in_path $V|[v]erify_bridge_cellpack.py --thu_muc $V\"); do",
+   "reason": "options of the released script called (RENAME_MAP.tsv, kind flag); process names = released script names; released script names"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "      ( cd $G && md5sum -c ban/v4.md5 ) >> $H/moi_truong.txt 2>&1 || { touch $H/KHAC; log \"MD5_V4_SAI => KHAC (không chạy v4/nhập)\"; }",
+   "release": "      ( cd $G && md5sum -c $HERE/v4.md5 ) >> $H/moi_truong.txt 2>&1 || { touch $H/KHAC; log \"MD5_V4_SAI => KHAC (v4/import not run)\"; }",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "      md5sum $V/cau_noi_cp_e3.py $V/kiem_cau_noi_e3.py $V/chon_cap_e3.py $C/v122/rs_dieu_kien_m.py $0 $G/chay_cp_gpu.py $G/so_sanh.py >> $H/moi_truong.txt",
+   "release": "      md5sum $HERE/bridge_cellpack.py $HERE/verify_bridge_cellpack.py $HERE/select_equiv_pairs.py $HERE/check_prune_condition.py $0 $HERE/run_cellpack_gpu.py $HERE/compare_cellpack_runs.py >> $H/moi_truong.txt",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/packmol/import_packmol_nloop2000.sh",
+   "run": "R=~/Vision_team_data_189/sonhh20/ch3_tebao_dep; cd $R || exit 1",
+   "release": "HERE=$(dirname \"$(readlink -f \"$0\")\"); REPO=$(dirname \"$(dirname \"$HERE\")\")\nR=${PARPACK_ROOT:-$HOME/Vision_team_data_189/sonhh20/ch3_tebao_dep}; cd $R || exit 1",
+   "reason": "project root on the server through $PARPACK_ROOT; code of this repository through $HERE/$REPO"
+  },
+  {
+   "file": "baselines/packmol/import_packmol_nloop2000.sh",
+   "run": "BS=bo_dung_chung/tang_dg/bs1208; D2=$BS/dot2; P=~/miniforge3/envs/b2demo/bin/python",
+   "release": "BS=bo_dung_chung/tang_dg/bs1208; D2=$BS/dot2; P=${PYTHON:-python3}",
+   "reason": "interpreter through $PYTHON / $CELLPACK_PYTHON"
+  },
+  {
+   "file": "baselines/packmol/queue_packmol_n1.sh",
+   "run": "GOC=$HOME/Vision_team_data_189/sonhh20; P=$GOC/ch3_tebao_dep; PK=$P/ngoai_packmol; W=$PK/n1; CG=$GOC/chay_gpu.sh",
+   "release": "GOC=${GOC:-$HOME/Vision_team_data_189/sonhh20}; P=$GOC/ch3_tebao_dep; PK=$P/ngoai_packmol; W=$PK/n1\nHERE=$(dirname \"$(readlink -f \"$0\")\"); REPO=$(dirname \"$(dirname \"$HERE\")\"); CG=$REPO/checker/run_gpu.sh",
+   "reason": "project root on the server through $PARPACK_ROOT; code of this repository through $HERE/$REPO; released script names"
+  },
+  {
+   "file": "baselines/packmol/queue_packmol_n1.sh",
+   "run": "B=$HOME/miniforge3/envs/b2demo/bin/python; PKB=$PK/cai/packmol-100.0.0-linux-x86_64/bin/packmol",
+   "release": "B=${PYTHON:-python3}; PKB=$PK/cai/packmol-100.0.0-linux-x86_64/bin/packmol",
+   "reason": "interpreter through $PYTHON / $CELLPACK_PYTHON"
+  },
+  {
+   "file": "baselines/packmol/queue_packmol_n1.sh",
+   "run": "DRY=0; HN=$W; DUNG_F=$W/DUNG_PK; source $GOC/cellpack_ngoai/v122e3/gpu_n1.sh",
+   "release": "DRY=0; HN=$W; DUNG_F=$W/DUNG_PK; source $REPO/baselines/cellpack/gpu_gate_n1.sh",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/packmol/queue_packmol_n1.sh",
+   "run": "  ( cd $P; chay $D/xuat_h$h.log env $ENV1 CUDA_VISIBLE_DEVICES=\"\" $(ds_ai $o) taskset -c $cpu nice -n 10 $B $PK/cau_noi_pk_e3.py xuat --thu_muc $D --k $k --thiet_bi cpu --h_luoi_ngan $h -- $(bd_args $o $s $D/bd) )",
+   "release": "  ( cd $P; chay $D/xuat_h$h.log env $ENV1 CUDA_VISIBLE_DEVICES=\"\" $(ds_ai $o) taskset -c $cpu nice -n 10 $B $HERE/bridge_packmol.py xuat --thu_muc $D --k $k --device cpu --h_cmpt_grid $h -- $(bd_args $o $s $D/bd) )",
+   "reason": "path of code of this repository (released script name); options of the released script called (RENAME_MAP.tsv, kind flag)"
+  },
+  {
+   "file": "baselines/packmol/queue_packmol_n1.sh",
+   "run": "    if grep -aq \"không kín\" $D/xuat_h$h.log; then",
+   "release": "    if grep -aq \"not watertight\" $D/xuat_h$h.log; then",
+   "reason": "message printed by the released bridges"
+  },
+  {
+   "file": "baselines/packmol/queue_packmol_n1.sh",
+   "run": "  ( cd $P; chay $D/dich.log env $ENV1 taskset -c $cpu nice -n 10 $B $PK/pk_dau_vao.py --thu_muc $D --seed_pk $((10 * s + k)) ) || return 1",
+   "release": "  ( cd $P; chay $D/dich.log env $ENV1 taskset -c $cpu nice -n 10 $B $HERE/write_packmol_input.py --thu_muc $D --seed_pk $((10 * s + k)) ) || return 1",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/packmol/queue_packmol_n1.sh",
+   "run": "  ( cd $P; chay $D/doc.log env $ENV1 taskset -c $cpu $B $PK/pk_doc.py --thu_muc $D --giay_pk $gp ) || return 1",
+   "release": "  ( cd $P; chay $D/doc.log env $ENV1 taskset -c $cpu $B $HERE/read_packmol_output.py --thu_muc $D --pk_sec $gp ) || return 1",
+   "reason": "path of code of this repository (released script name); options of the released script called (RENAME_MAP.tsv, kind flag)"
+  },
+  {
+   "file": "baselines/packmol/queue_packmol_n1.sh",
+   "run": "  ( cd $P; chay $D/chon.log env $ENV1 CUDA_VISIBLE_DEVICES=\"\" $(ds_ai $o) taskset -c $cpu nice -n 10 $B $PK/cau_noi_pk_e3.py chon --thu_muc $D --k $k --ket_qua_cp $D/tu_the_pk.json --thiet_bi cpu -- $(bd_args $o $s $D/bd) ) || return 1",
+   "release": "  ( cd $P; chay $D/chon.log env $ENV1 CUDA_VISIBLE_DEVICES=\"\" $(ds_ai $o) taskset -c $cpu nice -n 10 $B $HERE/bridge_packmol.py chon --thu_muc $D --k $k --results_cp $D/tu_the_pk.json --device cpu -- $(bd_args $o $s $D/bd) ) || return 1",
+   "reason": "path of code of this repository (released script name); options of the released script called (RENAME_MAP.tsv, kind flag)"
+  },
+  {
+   "file": "baselines/packmol/queue_packmol_n1.sh",
+   "run": "  ( cd $P; gpu_chay $GB $D/nhap.log env OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 PYTHONNOUSERSITE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True $(ds_ai $o) taskset -c $NHAN_N $B $PK/cau_noi_pk_e3.py nhap \\",
+   "release": "  ( cd $P; gpu_chay $GB $D/nhap.log env OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 PYTHONNOUSERSITE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True $(ds_ai $o) taskset -c $NHAN_N $B $HERE/bridge_packmol.py nhap \\",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/packmol/queue_packmol_n1.sh",
+   "run": "       --thu_muc $D --k $k --ket_qua_cp $D/tu_the_pk.json --thiet_bi cuda --giay_dat $gd -- $(bd_args $o $s $D/bd) ) || return 1",
+   "release": "       --thu_muc $D --k $k --results_cp $D/tu_the_pk.json --device cuda --giay_dat $gd -- $(bd_args $o $s $D/bd) ) || return 1",
+   "reason": "options of the released script called (RENAME_MAP.tsv, kind flag)"
+  },
+  {
+   "file": "baselines/packmol/queue_packmol_n1.sh",
+   "run": "    { md5sum $PK/cau_noi_pk_e3.py $PK/pk_dau_vao.py $PK/pk_doc.py $0 $P/bo_dung_chung/ma3/botri_chung_v122e3.py $PKB $GOC/cellpack_ngoai/v122e3/gpu_n1.sh; } > $W/moi_truong.txt 2>&1",
+   "release": "    { md5sum $HERE/bridge_packmol.py $HERE/write_packmol_input.py $HERE/read_packmol_output.py $0 $P/bo_dung_chung/ma3/builder_n1_v122e3.py $PKB $REPO/baselines/cellpack/gpu_gate_n1.sh; } > $W/moi_truong.txt 2>&1",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/packmol/queue_packmol_n1.sh",
+   "run": "    grep -q \"^4131f86d.*cau_noi_pk_e3.py\" $W/moi_truong.txt && grep -q \"^a98211a1.*pk_dau_vao.py\" $W/moi_truong.txt && grep -q \"^289f6588.*pk_doc.py\" $W/moi_truong.txt \\",
+   "release": "    grep -q \"^4b329b71.*bridge_packmol.py\" $W/moi_truong.txt && grep -q \"^59a1795b.*write_packmol_input.py\" $W/moi_truong.txt && grep -q \"^b737b533.*read_packmol_output.py\" $W/moi_truong.txt \\",
+   "reason": "md5 prefixes of the released files that the queue checks; released script names"
+  },
+  {
+   "file": "baselines/packmol/queue_packmol_n1.sh",
+   "run": "      && grep -q \"^6e3beba8.*botri_chung_v122e3.py\" $W/moi_truong.txt && grep -q \"^55c2b577.*bin/packmol\" $W/moi_truong.txt || { log \"MD5_SAI (xem moi_truong.txt) => khong chay\"; exit 1; }",
+   "release": "      && grep -q \"^185e6dca.*builder_n1_v122e3.py\" $W/moi_truong.txt && grep -q \"^55c2b577.*bin/packmol\" $W/moi_truong.txt || { log \"MD5_SAI (xem moi_truong.txt) => khong chay\"; exit 1; }",
+   "reason": "md5 prefixes of the released files that the queue checks; released script names"
+  },
+  {
+   "file": "baselines/packmol/run_packmol_nloop2000.sh",
+   "run": "R=~/Vision_team_data_189/sonhh20/ch3_tebao_dep; cd $R || exit 1",
+   "release": "HERE=$(dirname \"$(readlink -f \"$0\")\"); REPO=$(dirname \"$(dirname \"$HERE\")\")\nR=${PARPACK_ROOT:-$HOME/Vision_team_data_189/sonhh20/ch3_tebao_dep}; cd $R || exit 1",
+   "reason": "project root on the server through $PARPACK_ROOT; code of this repository through $HERE/$REPO"
+  },
+  {
+   "file": "baselines/packmol/run_packmol_nloop2000.sh",
+   "run": "BS=bo_dung_chung/tang_dg/bs1208; D2=$BS/dot2; PK=ngoai_packmol; W2=$PK/e6b_0912; P=~/miniforge3/envs/b2demo/bin/python",
+   "release": "BS=bo_dung_chung/tang_dg/bs1208; D2=$BS/dot2; PK=ngoai_packmol; W2=$PK/e6b_0912; P=${PYTHON:-python3}",
+   "reason": "interpreter through $PYTHON / $CELLPACK_PYTHON"
+  },
+  {
+   "file": "baselines/packmol/run_packmol_nloop2000.sh",
+   "run": "md5_dung() { md5sum -c --quiet $D2/MD5_DOT2.txt > /dev/null 2>&1; }",
+   "release": "md5_dung() { { ( cd $REPO && md5sum -c --quiet $HERE/MD5_BATCH2.txt ) && md5sum -c --quiet $HERE/MD5_PACKMOL_BINARY.txt; } > /dev/null 2>&1; }",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/packmol/run_packmol_nloop2000.sh",
+   "run": "  k=$($P $D2/pk2k_buoc.py k $s) || return 1; D=$W2/thu/D5_${s}_k${k}_nl$nl",
+   "release": "  k=$($P $HERE/packmol_nloop2000_steps.py k $s) || return 1; D=$W2/thu/D5_${s}_k${k}_nl$nl",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/packmol/run_packmol_nloop2000.sh",
+   "run": "  taskset -c $cpu nice -n 19 env $ENV1 $P $D2/pk2k_buoc.py chuan_bi --seed $s --nl $nl >> $D.chuan_bi.log 2>&1 || { log \"CHUAN_BI_LOI $s nl$nl\"; return 2; }",
+   "release": "  taskset -c $cpu nice -n 19 env $ENV1 $P $HERE/packmol_nloop2000_steps.py chuan_bi --seed $s --nl $nl >> $D.chuan_bi.log 2>&1 || { log \"CHUAN_BI_LOI $s nl$nl\"; return 2; }",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/packmol/run_packmol_nloop2000.sh",
+   "run": "    ( taskset -c $cpu nice -n 19 env $ENV1 $P $R/$PK/pk_dau_vao.py --thu_muc $R/$D --seed_pk $((10 * s + k)) --nloop $n_ > $D/dich.log 2>&1 ) || { log \"DICH_LOI $s nl$nl\"; return 1; }",
+   "release": "    ( taskset -c $cpu nice -n 19 env $ENV1 $P $HERE/write_packmol_input.py --thu_muc $R/$D --seed_pk $((10 * s + k)) --nloop $n_ > $D/dich.log 2>&1 ) || { log \"DICH_LOI $s nl$nl\"; return 1; }",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/packmol/run_packmol_nloop2000.sh",
+   "run": "    $P $D2/pk2k_buoc.py kiem_inp --seed $s --nl $nl > $D/kiem_inp.txt 2>&1 || { log \"KIEM_INP_TRUOT $s nl$nl: $(tail -1 $D/kiem_inp.txt)\"; return 2; }",
+   "release": "    $P $HERE/packmol_nloop2000_steps.py kiem_inp --seed $s --nl $nl > $D/kiem_inp.txt 2>&1 || { log \"KIEM_INP_TRUOT $s nl$nl: $(tail -1 $D/kiem_inp.txt)\"; return 2; }",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/packmol/run_packmol_nloop2000.sh",
+   "run": "  ( taskset -c $cpu nice -n 19 env $ENV1 $P $R/$PK/pk_doc.py --thu_muc $R/$D --giay_pk $gp > $D/doc.log 2>&1 ) || return 1",
+   "release": "  ( taskset -c $cpu nice -n 19 env $ENV1 $P $HERE/read_packmol_output.py --thu_muc $R/$D --pk_sec $gp > $D/doc.log 2>&1 ) || return 1",
+   "reason": "path of code of this repository (released script name); options of the released script called (RENAME_MAP.tsv, kind flag)"
+  },
+  {
+   "file": "baselines/packmol/run_packmol_nloop2000.sh",
+   "run": "  $P $D2/pk2k_buoc.py tom_tat --seed $s --nl $nl > $D/tom_tat.log 2>&1 || return 1",
+   "release": "  $P $HERE/packmol_nloop2000_steps.py tom_tat --seed $s --nl $nl > $D/tom_tat.log 2>&1 || return 1",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/packmol/run_packmol_nloop2000.sh",
+   "run": "      D=$($P $D2/pk2k_buoc.py thu_muc --seed 6201 --nl 500)",
+   "release": "      D=$($P $HERE/packmol_nloop2000_steps.py thu_muc --seed 6201 --nl 500)",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "baselines/packmol/run_packmol_nloop2000.sh",
+   "run": "      if [ $r = 0 ] && [ \"$(awk '{print $1}' $D/pk/MD5_PK_OUT)\" = \"$($P -c \"import json;print([x for x in json.load(open('$D2/pk2k_cau_hinh.json')) if x['seed']==6201][0]['md5_pk_out_cu'])\")\" ]; then",
+   "release": "      if [ $r = 0 ] && [ \"$(awk '{print $1}' $D/pk/MD5_PK_OUT)\" = \"$($P -c \"import json;print([x for x in json.load(open('$HERE/pk2k_config.json')) if x['seed']==6201][0]['md5_pk_out_cu'])\")\" ]; then",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/extra/check_parpack_cpu.sh",
+   "run": "R=~/Vision_team_data_189/sonhh20/ch3_tebao_dep; cd $R || exit 1",
+   "release": "HERE=$(dirname \"$(readlink -f \"$0\")\"); REPO=$(dirname \"$(dirname \"$HERE\")\")\nR=${PARPACK_ROOT:-$HOME/Vision_team_data_189/sonhh20/ch3_tebao_dep}; cd $R || exit 1",
+   "reason": "project root on the server through $PARPACK_ROOT; code of this repository through $HERE/$REPO"
+  },
+  {
+   "file": "checker/extra/check_parpack_cpu.sh",
+   "run": "O=bo_dung_chung/tang_dg/bs1208/bosung1219/kiem; K=bo_kiem_v3; KA=$R/$K; P=~/miniforge3/envs/b2demo/bin/python; NK=$O/nhat_ky_kiem.txt",
+   "release": "O=bo_dung_chung/tang_dg/bs1208/bosung1219/kiem; K=${CHECKER_DIR:-$REPO/checker}; KA=$K; P=${PYTHON:-python3}; NK=$O/nhat_ky_kiem.txt",
+   "reason": "interpreter through $PYTHON / $CELLPACK_PYTHON"
+  },
+  {
+   "file": "checker/extra/check_parpack_cpu.sh",
+   "run": "          nice -n 19 /usr/bin/time -v taskset -c $loi $P cham_mot.py \"$d\" --vat ${v:-dong_vat} ${l:+--lop $l} ) > $X/log/$k.log 2>&1",
+   "release": "          nice -n 19 /usr/bin/time -v taskset -c $loi $P score_one.py \"$d\" --vat ${v:-dong_vat} ${l:+--lop $l} ) > $X/log/$k.log 2>&1",
+   "reason": "released script names"
+  },
+  {
+   "file": "checker/extra/check_parpack_cpu.sh",
+   "run": "      taskset -c 24-31 nice -n 19 $P $K/tao_ban_mu.py $N $C --vat $VAT >> $O/dau/cham_$LO.log 2>&1 || { log \"[$LO] TAO_BAN_MU LOI\"; touch $O/dau/LOI_$NH; return; }",
+   "release": "      taskset -c 24-31 nice -n 19 $P $K/make_blind_copy.py $N $C --vat $VAT >> $O/dau/cham_$LO.log 2>&1 || { log \"[$LO] TAO_BAN_MU LOI\"; touch $O/dau/LOI_$NH; return; }",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/extra/check_parpack_cpu.sh",
+   "run": "    [ -e $VS/XONG_VE_SINH ] || CHI_VE_SINH=1 TIEN_TO=vstdg${LO}_ VS_LOI=24-31 nice -n 19 bash $K/cham_lo_vs.sh $DS $VS 2 2 >> $O/dau/cham_$LO.log 2>&1",
+   "release": "    [ -e $VS/XONG_VE_SINH ] || CHI_VE_SINH=1 TIEN_TO=vstdg${LO}_ VS_LOI=24-31 nice -n 19 bash $K/score_batch_sanitized.sh $DS $VS 2 2 >> $O/dau/cham_$LO.log 2>&1",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/extra/check_parpack_cpu.sh",
+   "run": "      taskset -c 24-31 nice -n 19 $P $K/tao_ban_mu.py $N $B --vat $VAT >> $O/dau/cham_$LO.log 2>&1 || { log \"[$LO] TAO_BAN_MU LOI\"; touch $O/dau/LOI_SB_$NH; return; }",
+   "release": "      taskset -c 24-31 nice -n 19 $P $K/make_blind_copy.py $N $B --vat $VAT >> $O/dau/cham_$LO.log 2>&1 || { log \"[$LO] TAO_BAN_MU LOI\"; touch $O/dau/LOI_SB_$NH; return; }",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/extra/check_parpack_cpu.sh",
+   "run": "    [ -e $B/vs_sau/XONG_SUA_MESH ] || TIEN_TO=vstdg${LO}_ CHI_SUA=1 VS_LOI=24-31 nice -n 19 bash $K/cham_lo_vsb.sh $B/ds_sau.txt $B/vs_sau 2 1 >> $O/dau/cham_$LO.log 2>&1",
+   "release": "    [ -e $B/vs_sau/XONG_SUA_MESH ] || TIEN_TO=vstdg${LO}_ CHI_SUA=1 VS_LOI=24-31 nice -n 19 bash $K/score_batch_repaired.sh $B/ds_sau.txt $B/vs_sau 2 1 >> $O/dau/cham_$LO.log 2>&1",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/extra/measure_n2_plant_nr.sh",
+   "run": "R=~/Vision_team_data_189/sonhh20/ch3_tebao_dep; cd $R || exit 1",
+   "release": "HERE=$(dirname \"$(readlink -f \"$0\")\"); REPO=$(dirname \"$(dirname \"$HERE\")\")\nR=${PARPACK_ROOT:-$HOME/Vision_team_data_189/sonhh20/ch3_tebao_dep}; cd $R || exit 1",
+   "reason": "project root on the server through $PARPACK_ROOT; code of this repository through $HERE/$REPO"
+  },
+  {
+   "file": "checker/extra/measure_n2_plant_nr.sh",
+   "run": "O=bo_dung_chung/tang_dg/bs1208/hp; P=~/miniforge3/envs/b2demo/bin/python",
+   "release": "O=bo_dung_chung/tang_dg/bs1208/hp; P=${PYTHON:-python3}",
+   "reason": "interpreter through $PYTHON / $CELLPACK_PYTHON"
+  },
+  {
+   "file": "checker/extra/measure_n2_plant_nr.sh",
+   "run": "    nice -n 19 taskset -c 24-31 $P bo_dung_chung/tang_dg/u5tv/n2_tv.py $O/kq/$j >> $O/ketqua/n2_tv_hp.log 2>&1 || echo \"LOI $j\" >> $O/ketqua/n2_tv_hp.log",
+   "release": "    nice -n 19 taskset -c 24-31 $P $HERE/measure_n2_plant.py $O/kq/$j >> $O/ketqua/n2_tv_hp.log 2>&1 || echo \"LOI $j\" >> $O/ketqua/n2_tv_hp.log",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/extra/score_batch_u5.sh",
+   "run": "R=~/Vision_team_data_189/sonhh20/ch3_tebao_dep; cd $R || exit 1",
+   "release": "HERE=$(dirname \"$(readlink -f \"$0\")\"); REPO=$(dirname \"$(dirname \"$HERE\")\")\nR=${PARPACK_ROOT:-$HOME/Vision_team_data_189/sonhh20/ch3_tebao_dep}; cd $R || exit 1",
+   "reason": "project root on the server through $PARPACK_ROOT; code of this repository through $HERE/$REPO"
+  },
+  {
+   "file": "checker/extra/score_batch_u5.sh",
+   "run": "O=bo_dung_chung/tang_dg; K=bo_kiem_v3; P=~/miniforge3/envs/b2demo/bin/python; NK=$O/nhat_ky.txt",
+   "release": "O=bo_dung_chung/tang_dg; K=${CHECKER_DIR:-$REPO/checker}; P=${PYTHON:-python3}; NK=$O/nhat_ky.txt",
+   "reason": "interpreter through $PYTHON / $CELLPACK_PYTHON"
+  },
+  {
+   "file": "checker/extra/score_batch_u5.sh",
+   "run": "taskset -c 8-15 $P $K/tao_ban_mu.py $N $C --vat dong_vat >> $O/u5v2/cham_$LO.log 2>&1 || { log \"TAO_BAN_MU LOI\"; touch $O/u5v2/LOI_CHAM_$LO; exit 1; }",
+   "release": "taskset -c 8-15 $P $K/make_blind_copy.py $N $C --vat dong_vat >> $O/u5v2/cham_$LO.log 2>&1 || { log \"TAO_BAN_MU LOI\"; touch $O/u5v2/LOI_CHAM_$LO; exit 1; }",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/extra/score_batch_u5.sh",
+   "run": "( exec 6>&-; TIEN_TO=vstdg${LO}_ GPU_CHAM=auto LOI_DAU=8 VS_LOI=8-15 CHO_BO_DUNG=0 DIA_MIN=6 bash $K/cham_lo_vs.sh $DS $VS 2 2 >> $O/u5v2/cham_$LO.log 2>&1 )",
+   "release": "( exec 6>&-; TIEN_TO=vstdg${LO}_ GPU_CHAM=auto LOI_DAU=8 VS_LOI=8-15 CHO_BO_DUNG=0 DIA_MIN=6 bash $K/score_batch_sanitized.sh $DS $VS 2 2 >> $O/u5v2/cham_$LO.log 2>&1 )",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/extra/score_packmol.sh",
+   "run": "R=~/Vision_team_data_189/sonhh20/ch3_tebao_dep; cd $R || exit 1",
+   "release": "HERE=$(dirname \"$(readlink -f \"$0\")\"); REPO=$(dirname \"$(dirname \"$HERE\")\")\nR=${PARPACK_ROOT:-$HOME/Vision_team_data_189/sonhh20/ch3_tebao_dep}; cd $R || exit 1",
+   "reason": "project root on the server through $PARPACK_ROOT; code of this repository through $HERE/$REPO"
+  },
+  {
+   "file": "checker/extra/score_packmol.sh",
+   "run": "O=bo_dung_chung/tang_dg/bs1208; K=bo_kiem_v3; P=~/miniforge3/envs/b2demo/bin/python; NK=$O/nhat_ky_cham.txt",
+   "release": "O=bo_dung_chung/tang_dg/bs1208; K=${CHECKER_DIR:-$REPO/checker}; P=${PYTHON:-python3}; NK=$O/nhat_ky_cham.txt",
+   "reason": "interpreter through $PYTHON / $CELLPACK_PYTHON"
+  },
+  {
+   "file": "checker/extra/score_packmol.sh",
+   "run": "taskset -c 24-31 nice -n 19 $P $K/tao_ban_mu.py $N $B --vat dong_vat >> $O/cham/cham_$LO.log 2>&1 || { log \"TAO_BAN_MU LOI\"; echo \"tao_ban_mu loi\" > $O/cham/LOI_CHAM_$NH; exit 1; }",
+   "release": "taskset -c 24-31 nice -n 19 $P $K/make_blind_copy.py $N $B --vat dong_vat >> $O/cham/cham_$LO.log 2>&1 || { log \"TAO_BAN_MU LOI\"; echo \"blind copy failed\" > $O/cham/LOI_CHAM_$NH; exit 1; }",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/extra/score_packmol.sh",
+   "run": "    ( exec 6>&-; TIEN_TO=vstdg${LO}_ GPU_CHAM=auto LOI_DAU=24 VS_LOI=24-31 CHO_BO_DUNG=0 DIA_MIN=6 nice -n 19 bash $K/cham_lo_vs.sh $B/ds_$b.txt $B/vs_$b 2 2 >> $O/cham/cham_${LO}_$b.log 2>&1 )",
+   "release": "    ( exec 6>&-; TIEN_TO=vstdg${LO}_ GPU_CHAM=auto LOI_DAU=24 VS_LOI=24-31 CHO_BO_DUNG=0 DIA_MIN=6 nice -n 19 bash $K/score_batch_sanitized.sh $B/ds_$b.txt $B/vs_$b 2 2 >> $O/cham/cham_${LO}_$b.log 2>&1 )",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/extra/score_supp.sh",
+   "run": "R=~/Vision_team_data_189/sonhh20/ch3_tebao_dep; cd $R || exit 1",
+   "release": "HERE=$(dirname \"$(readlink -f \"$0\")\"); REPO=$(dirname \"$(dirname \"$HERE\")\")\nR=${PARPACK_ROOT:-$HOME/Vision_team_data_189/sonhh20/ch3_tebao_dep}; cd $R || exit 1",
+   "reason": "project root on the server through $PARPACK_ROOT; code of this repository through $HERE/$REPO"
+  },
+  {
+   "file": "checker/extra/score_supp.sh",
+   "run": "O=${BS:-bo_dung_chung/tang_dg/bs1208}; K=bo_kiem_v3; P=~/miniforge3/envs/b2demo/bin/python; NK=$O/nhat_ky_cham.txt",
+   "release": "O=${BS:-bo_dung_chung/tang_dg/bs1208}; K=${CHECKER_DIR:-$REPO/checker}; P=${PYTHON:-python3}; NK=$O/nhat_ky_cham.txt",
+   "reason": "interpreter through $PYTHON / $CELLPACK_PYTHON"
+  },
+  {
+   "file": "checker/extra/score_supp.sh",
+   "run": "taskset -c 24-31 $P $K/tao_ban_mu.py $N $C --vat dong_vat >> $O/cham/cham_$LO.log 2>&1 || { log \"TAO_BAN_MU LOI\"; echo \"tao_ban_mu loi\" > $O/cham/LOI_CHAM_$NH; exit 1; }",
+   "release": "taskset -c 24-31 $P $K/make_blind_copy.py $N $C --vat dong_vat >> $O/cham/cham_$LO.log 2>&1 || { log \"TAO_BAN_MU LOI\"; echo \"blind copy failed\" > $O/cham/LOI_CHAM_$NH; exit 1; }",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/extra/score_supp.sh",
+   "run": "( exec 6>&-; TIEN_TO=vstdg${LO}_ GPU_CHAM=auto LOI_DAU=24 VS_LOI=24-31 CHO_BO_DUNG=0 DIA_MIN=6 bash $K/cham_lo_vs.sh $DS $VS 2 2 >> $O/cham/cham_$LO.log 2>&1 )",
+   "release": "( exec 6>&-; TIEN_TO=vstdg${LO}_ GPU_CHAM=auto LOI_DAU=24 VS_LOI=24-31 CHO_BO_DUNG=0 DIA_MIN=6 bash $K/score_batch_sanitized.sh $DS $VS 2 2 >> $O/cham/cham_$LO.log 2>&1 )",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/extra/score_supp_repaired.sh",
+   "run": "R=~/Vision_team_data_189/sonhh20/ch3_tebao_dep; cd $R || exit 1",
+   "release": "HERE=$(dirname \"$(readlink -f \"$0\")\"); REPO=$(dirname \"$(dirname \"$HERE\")\")\nR=${PARPACK_ROOT:-$HOME/Vision_team_data_189/sonhh20/ch3_tebao_dep}; cd $R || exit 1",
+   "reason": "project root on the server through $PARPACK_ROOT; code of this repository through $HERE/$REPO"
+  },
+  {
+   "file": "checker/extra/score_supp_repaired.sh",
+   "run": "O=${BS:-bo_dung_chung/tang_dg/bs1208}; K=bo_kiem_v3; P=~/miniforge3/envs/b2demo/bin/python; NK=$O/nhat_ky_cham.txt",
+   "release": "O=${BS:-bo_dung_chung/tang_dg/bs1208}; K=${CHECKER_DIR:-$REPO/checker}; P=${PYTHON:-python3}; NK=$O/nhat_ky_cham.txt",
+   "reason": "interpreter through $PYTHON / $CELLPACK_PYTHON"
+  },
+  {
+   "file": "checker/extra/score_supp_repaired.sh",
+   "run": "  taskset -c 24-31 nice -n 10 $P $K/tao_ban_mu.py $N $B --vat dong_vat >> $O/cham/cham_$LO.log 2>&1 || { log \"TAO_BAN_MU LOI\"; echo \"tao_ban_mu loi\" > $O/cham/LOI_CHAM_SB_$NH; exit 1; }",
+   "release": "  taskset -c 24-31 nice -n 10 $P $K/make_blind_copy.py $N $B --vat dong_vat >> $O/cham/cham_$LO.log 2>&1 || { log \"TAO_BAN_MU LOI\"; echo \"blind copy failed\" > $O/cham/LOI_CHAM_SB_$NH; exit 1; }",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/extra/score_supp_repaired.sh",
+   "run": "      bash $K/cham_lo_vsb.sh $B/ds_sau.txt $B/vs_sau 2 1 >> $O/cham/cham_$LO.log 2>&1 )",
+   "release": "      bash $K/score_batch_repaired.sh $B/ds_sau.txt $B/vs_sau 2 1 >> $O/cham/cham_$LO.log 2>&1 )",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/score_batch.sh",
+   "run": "K=$(dirname \"$(readlink -f \"$0\")\"); P=~/miniforge3/envs/b2demo/bin/python; GPU=~/Vision_team_data_189/sonhh20/chay_gpu.sh",
+   "release": "K=$(dirname \"$(readlink -f \"$0\")\"); P=${PYTHON:-python3}; GPU=$K/run_gpu.sh",
+   "reason": "interpreter through $PYTHON / $CELLPACK_PYTHON; released script names"
+  },
+  {
+   "file": "checker/score_batch.sh",
+   "run": "  co_bo_dung() { for p in /proc/[0-9]*; do [ \"$p\" = /proc/$$ ] && continue; grep -qa \"botri_chung\" $p/cmdline 2>/dev/null && return 0; done; return 1; }",
+   "release": "  co_bo_dung() { for p in /proc/[0-9]*; do [ \"$p\" = /proc/$$ ] && continue; grep -qaE \"botri_chung|parpack/[A-Za-z0-9_]+[.]py\" $p/cmdline 2>/dev/null && return 0; done; return 1; }",
+   "reason": "also match the released builders parpack/*.py"
+  },
+  {
+   "file": "checker/score_batch.sh",
+   "run": "      CHUNG=1 $GPU $GPU_CHAM $GB /usr/bin/time -v taskset -c $loi $P cham_mot.py \"$d\" --vat $v ${l:+--lop $l} ) > $O/log/$k.log 2>&1",
+   "release": "      CHUNG=1 $GPU $GPU_CHAM $GB /usr/bin/time -v taskset -c $loi $P score_one.py \"$d\" --vat $v ${l:+--lop $l} ) > $O/log/$k.log 2>&1",
+   "reason": "released script names"
+  },
+  {
+   "file": "checker/score_batch_repaired.sh",
+   "run": "K=$(dirname \"$(readlink -f \"$0\")\"); P=~/miniforge3/envs/b2demo/bin/python",
+   "release": "K=$(dirname \"$(readlink -f \"$0\")\"); P=${PYTHON:-python3}",
+   "reason": "interpreter through $PYTHON / $CELLPACK_PYTHON"
+  },
+  {
+   "file": "checker/score_batch_repaired.sh",
+   "run": "( cd $K && md5sum -c --quiet SUA_MESH_MD5.txt ) >> $NK 2>&1 || { echo \"MD5 sua_mesh KHAC — dung\" >> $NK; touch $VSB/LOI_SUA_MESH; exit 1; }",
+   "release": "( cd $K && md5sum -c --quiet MESH_REPAIR_MD5.txt ) >> $NK 2>&1 || { echo \"MD5 of mesh_repair.py differs: stop\" >> $NK; touch $VSB/LOI_SUA_MESH; exit 1; }",
+   "reason": "path of code of this repository (released script name); frozen md5 lists of this repository (released names)"
+  },
+  {
+   "file": "checker/score_batch_repaired.sh",
+   "run": "md5sum $K/sua_mesh_dn.py $K/cham_lo_vsb.sh >> $NK",
+   "release": "md5sum $K/mesh_repair.py $K/score_batch_repaired.sh >> $NK",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/score_batch_repaired.sh",
+   "run": "  CHI_VE_SINH=1 TIEN_TO=$TT bash $K/cham_lo_vs.sh \"$DS\" \"$VSB/vs\" \"$N\" \"$GB\" || { echo \"cham_lo_vs.sh loi (rc=$?)\" >> $NK; touch $VSB/LOI_SUA_MESH; exit 1; }",
+   "release": "  CHI_VE_SINH=1 TIEN_TO=$TT bash $K/score_batch_sanitized.sh \"$DS\" \"$VSB/vs\" \"$N\" \"$GB\" || { echo \"score_batch_sanitized.sh failed (rc=$?)\" >> $NK; touch $VSB/LOI_SUA_MESH; exit 1; }",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/score_batch_repaired.sh",
+   "run": "( cd $D && awk '/^## A\\./{a=1;next} /^## /{a=0} a && /^[0-9a-f]{32}  /' $K/DONG_BANG_BO_KIEM_V3.txt | md5sum -c --quiet ) >> $NK 2>&1 \\",
+   "release": "( cd $D && awk '/^## A\\./{a=1;next} /^## /{a=0} a && /^[0-9a-f]{32}  /' $K/FROZEN_CHECKER_V3.txt | md5sum -c --quiet ) >> $NK 2>&1 \\",
+   "reason": "path of code of this repository (released script name); frozen md5 lists of this repository (released names)"
+  },
+  {
+   "file": "checker/score_batch_repaired.sh",
+   "run": "[ \"$(awk '/^## A\\./{a=1;next} /^## /{a=0} a && /^[0-9a-f]{32}  /' $K/DONG_BANG_BO_KIEM_V3.txt | wc -l)\" = 16 ] || { echo \"muc A khong du 16 dong — dung\" >> $NK; touch $VSB/LOI_SUA_MESH; exit 1; }",
+   "release": "[ \"$(awk '/^## A\\./{a=1;next} /^## /{a=0} a && /^[0-9a-f]{32}  /' $K/FROZEN_CHECKER_V3.txt | wc -l)\" = 16 ] || { echo \"section A does not have 16 md5 lines: stop\" >> $NK; touch $VSB/LOI_SUA_MESH; exit 1; }",
+   "reason": "path of code of this repository (released script name); frozen md5 lists of this repository (released names)"
+  },
+  {
+   "file": "checker/score_batch_repaired.sh",
+   "run": "( cd $K && md5sum -c --quiet VE_SINH_LUOI_MD5.txt && md5sum -c --quiet SUA_MESH_MD5.txt ) >> $NK 2>&1 || { echo \"MD5 ve_sinh/sua_mesh KHAC — dung\" >> $NK; touch $VSB/LOI_SUA_MESH; exit 1; }",
+   "release": "( cd $K && md5sum -c --quiet MESH_SANITATION_MD5.txt && md5sum -c --quiet MESH_REPAIR_MD5.txt ) >> $NK 2>&1 || { echo \"MD5 of mesh_sanitation.py/mesh_repair.py differs: stop\" >> $NK; touch $VSB/LOI_SUA_MESH; exit 1; }",
+   "reason": "path of code of this repository (released script name); frozen md5 lists of this repository (released names)"
+  },
+  {
+   "file": "checker/score_batch_repaired.sh",
+   "run": "    ${VS_LOI:+taskset -c $VS_LOI} env OMP_NUM_THREADS=1 PYTHONNOUSERSITE=1 $P $K/sua_mesh_dn.py \"$d/mesh_vo_bao.npz\" \"$o/mesh_vo_bao.npz\" \\",
+   "release": "    ${VS_LOI:+taskset -c $VS_LOI} env OMP_NUM_THREADS=1 PYTHONNOUSERSITE=1 $P $K/mesh_repair.py \"$d/mesh_vo_bao.npz\" \"$o/mesh_vo_bao.npz\" \\",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/score_batch_repaired.sh",
+   "run": "       --vat \"${v:-dong_vat}\" --nhat_ky \"$o/sua_mesh.json\" --nen $NEN --bang \"$VSB/sb/trang_thai_sua.tsv\" >> $NK 2>&1 || { echo \"LOI sua_mesh $d (rc=$?)\" >> $NK; touch $VSB/LOI_SUA_MESH; exit 1; }",
+   "release": "       --vat \"${v:-dong_vat}\" --log \"$o/sua_mesh.json\" --compress $NEN --bang \"$VSB/sb/trang_thai_sua.tsv\" >> $NK 2>&1 || { echo \"LOI sua_mesh $d (rc=$?)\" >> $NK; touch $VSB/LOI_SUA_MESH; exit 1; }",
+   "reason": "options of the released script called (RENAME_MAP.tsv, kind flag)"
+  },
+  {
+   "file": "checker/score_batch_repaired.sh",
+   "run": "exec bash $K/cham_lo.sh \"$DS2\" \"$N\" \"$GB\"",
+   "release": "exec bash $K/score_batch.sh \"$DS2\" \"$N\" \"$GB\"",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/score_batch_sanitized.sh",
+   "run": "K=$(dirname \"$(readlink -f \"$0\")\"); D=$(dirname \"$K\"); P=~/miniforge3/envs/b2demo/bin/python",
+   "release": "K=$(dirname \"$(readlink -f \"$0\")\"); D=$(dirname \"$K\"); P=${PYTHON:-python3}",
+   "reason": "interpreter through $PYTHON / $CELLPACK_PYTHON"
+  },
+  {
+   "file": "checker/score_batch_sanitized.sh",
+   "run": "( cd $D && awk '/^## A\\./{a=1;next} /^## /{a=0} a && /^[0-9a-f]{32}  /' $K/DONG_BANG_BO_KIEM_V3.txt | md5sum -c --quiet ) >> $NK 2>&1 \\",
+   "release": "( cd $D && awk '/^## A\\./{a=1;next} /^## /{a=0} a && /^[0-9a-f]{32}  /' $K/FROZEN_CHECKER_V3.txt | md5sum -c --quiet ) >> $NK 2>&1 \\",
+   "reason": "path of code of this repository (released script name); frozen md5 lists of this repository (released names)"
+  },
+  {
+   "file": "checker/score_batch_sanitized.sh",
+   "run": "[ \"$(awk '/^## A\\./{a=1;next} /^## /{a=0} a && /^[0-9a-f]{32}  /' $K/DONG_BANG_BO_KIEM_V3.txt | wc -l)\" = 16 ] || { echo \"muc A khong du 16 dong — dung\" >> $NK; touch $VS/LOI_VE_SINH; exit 1; }",
+   "release": "[ \"$(awk '/^## A\\./{a=1;next} /^## /{a=0} a && /^[0-9a-f]{32}  /' $K/FROZEN_CHECKER_V3.txt | wc -l)\" = 16 ] || { echo \"section A does not have 16 md5 lines: stop\" >> $NK; touch $VS/LOI_VE_SINH; exit 1; }",
+   "reason": "path of code of this repository (released script name); frozen md5 lists of this repository (released names)"
+  },
+  {
+   "file": "checker/score_batch_sanitized.sh",
+   "run": "( cd $K && md5sum -c --quiet VE_SINH_LUOI_MD5.txt ) >> $NK 2>&1 || { echo \"MD5 ve_sinh_luoi.py KHAC — dung\" >> $NK; touch $VS/LOI_VE_SINH; exit 1; }",
+   "release": "( cd $K && md5sum -c --quiet MESH_SANITATION_MD5.txt ) >> $NK 2>&1 || { echo \"MD5 of mesh_sanitation.py differs: stop\" >> $NK; touch $VS/LOI_VE_SINH; exit 1; }",
+   "reason": "path of code of this repository (released script name); frozen md5 lists of this repository (released names)"
+  },
+  {
+   "file": "checker/score_batch_sanitized.sh",
+   "run": "md5sum $K/ve_sinh_luoi.py $K/cham_lo_vs.sh $K/cham_lo.sh >> $NK",
+   "release": "md5sum $K/mesh_sanitation.py $K/score_batch_sanitized.sh $K/score_batch.sh >> $NK",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/score_batch_sanitized.sh",
+   "run": "    ${VS_LOI:+taskset -c $VS_LOI} env OMP_NUM_THREADS=1 PYTHONNOUSERSITE=1 $P $K/ve_sinh_luoi.py \"$d/mesh_vo_bao.npz\" \"$o/mesh_vo_bao.npz\" \\",
+   "release": "    ${VS_LOI:+taskset -c $VS_LOI} env OMP_NUM_THREADS=1 PYTHONNOUSERSITE=1 $P $K/mesh_sanitation.py \"$d/mesh_vo_bao.npz\" \"$o/mesh_vo_bao.npz\" \\",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "checker/score_batch_sanitized.sh",
+   "run": "       --nhat_ky \"$o/ve_sinh.json\" --nen $NEN >> $NK 2>&1 || { echo \"LOI ve sinh $d (rc=$?)\" >> $NK; touch $VS/LOI_VE_SINH; exit 1; }",
+   "release": "       --log \"$o/ve_sinh.json\" --compress $NEN >> $NK 2>&1 || { echo \"LOI ve sinh $d (rc=$?)\" >> $NK; touch $VS/LOI_VE_SINH; exit 1; }",
+   "reason": "options of the released script called (RENAME_MAP.tsv, kind flag)"
+  },
+  {
+   "file": "checker/score_batch_sanitized.sh",
+   "run": "exec bash $K/cham_lo.sh \"$DS2\" \"$N\" \"$GB\"",
+   "release": "exec bash $K/score_batch.sh \"$DS2\" \"$N\" \"$GB\"",
+   "reason": "path of code of this repository (released script name)"
+  },
+  {
+   "file": "parpack/tools/run_dhat_ribbed.sh",
+   "run": "cd /home/thainq97/Vision_team_data_189/sonhh20/ch3_tebao_dep",
+   "release": "HERE=$(dirname \"$(readlink -f \"$0\")\"); REPO=$(dirname \"$(dirname \"$HERE\")\")\nR=${PARPACK_ROOT:-$HOME/Vision_team_data_189/sonhh20/ch3_tebao_dep}; cd $R",
+   "reason": "project root on the server through $PARPACK_ROOT; code of this repository through $HERE/$REPO"
+  },
+  {
+   "file": "parpack/tools/run_dhat_ribbed.sh",
+   "run": "env CUDA_VISIBLE_DEVICES= PYTHONNOUSERSITE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 nice -n 19 taskset -c $c ~/miniforge3/envs/b2demo/bin/python bo_dung_chung/e7mini/chay_cpu.py bo_dung_chung/ma3/botri_chung_v122u5g_e7.py --dac_ta bo_dung_chung/e7mini/dac_ta_e7mini_tl0.65.json --seed $s --K 4 --cach tu_dong --u5 --u5_lambda 1.0 --u5_kappa 0 --u5_chon gc --u5_tam --so chi_tiet=60 --thu_vien T --khong_tu_do --eval_dung --hd_truoc_sau --rut_co_dinh --tu_the_tu $E/kq/e7_ed_${a}_${s}/tu_the_cac_k.json --k_nap $k --chi_du_bao --out $O > $O/log.txt 2>&1",
+   "release": "env CUDA_VISIBLE_DEVICES= PYTHONNOUSERSITE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 nice -n 19 taskset -c $c ${PYTHON:-python3} $REPO/parpack/cpu_runner.py $REPO/parpack/place_ribbed.py --dac_ta bo_dung_chung/e7mini/dac_ta_e7mini_tl0.65.json --seed $s --K 4 --method tu_dong --u5 --u5_lambda 1.0 --u5_kappa 0 --u5_select gc --u5_tam --so chi_tiet=60 --thu_vien T --no_self_measure --eval_fixed --hd_before_after --draw_fixed --pose_from $E/kq/e7_ed_${a}_${s}/tu_the_cac_k.json --k_load $k --predict_only --out $O > $O/log.txt 2>&1",
+   "reason": "interpreter through $PYTHON / $CELLPACK_PYTHON; options of the released script called (RENAME_MAP.tsv, kind flag); released script names"
+  },
+  {
+   "file": "baselines/cellpack/queue_cellpack_n1.sh",
+   "run": "  echo \"--dac_ta dac_ta/v12/dong_vat_v12.json --seed $2 --N1 128 --K 4 --thu_vien $TV $SO --tang2 --khong_tu_do --eval_dung_tu_dau --out $3\"",
+   "release": "  echo \"--dac_ta dac_ta/v12/dong_vat_v12.json --seed $2 --N1 128 --K 4 --thu_vien $TV $SO --tang2 --no_self_measure --eval_fixed_from_start --out $3\"",
+   "reason": "argument of the release builder, emitted via echo (output of bd_args, passed to the released bridge)"
+  },
+  {
+   "file": "baselines/packmol/queue_packmol_n1.sh",
+   "run": "  echo \"--dac_ta dac_ta/v12/dong_vat_v12.json --seed $2 --N1 128 --K 4 --thu_vien $TV $SO --tang2 --khong_tu_do --eval_dung_tu_dau --out $3\"; }",
+   "release": "  echo \"--dac_ta dac_ta/v12/dong_vat_v12.json --seed $2 --N1 128 --K 4 --thu_vien $TV $SO --tang2 --no_self_measure --eval_fixed_from_start --out $3\"; }",
+   "reason": "argument of the release builder, emitted via echo (output of bd_args, passed to the released bridge)"
+  }
+ ]
+}
